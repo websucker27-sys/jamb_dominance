@@ -5,7 +5,7 @@ Adds over v2: per-question SRS scheduling (SM-2 lite), Rasch ability estimator,
 disputed-key workflow, per-question timing + slow-topic analytics, progress
 export/import (device migration), and exam-mock helpers.
 """
-import json, math, random, sqlite3, sys
+import json, math, random, sqlite3, sys, os, re
 from datetime import date, datetime, timezone, timedelta
 from pathlib import Path
 
@@ -49,14 +49,78 @@ def norm(s):
     return re.sub(r'[^a-z0-9]', '', (s or '').lower())
 
 
-# ---------------- db ----------------
+# ---------------- persistent database ----------------
+# Vercel uses DATABASE_URL (Supabase Postgres). Local development keeps SQLite.
+DATABASE_URL = os.getenv("DATABASE_URL", "").strip()
+USE_POSTGRES = bool(DATABASE_URL)
+
+
+def _pg_sql(sql):
+    """Translate the small SQLite dialect used by this app to PostgreSQL."""
+    q = sql.strip()
+    # PostgreSQL serial columns replace SQLite AUTOINCREMENT primary keys.
+    q = re.sub(r"INTEGER\s+PRIMARY\s+KEY\s+AUTOINCREMENT", "BIGSERIAL PRIMARY KEY", q, flags=re.I)
+    q = re.sub(r"\bts\s+TEXT\s+DEFAULT\s+CURRENT_TIMESTAMP", "ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP", q, flags=re.I)
+    # SQLite's INSERT OR REPLACE becomes a deterministic upsert on the natural key.
+    m = re.match(r"INSERT\s+OR\s+REPLACE\s+INTO\s+(srs|flags)\s*\(([^)]+)\)\s*VALUES\s*\(([^)]+)\)", q, re.I)
+    if m:
+        table, cols = m.group(1).lower(), [x.strip() for x in m.group(2).split(',')]
+        conflict = 'qid'
+        updates = [c for c in cols if c != conflict]
+        q = (f"INSERT INTO {table} ({', '.join(cols)}) VALUES ({m.group(3)}) "
+             f"ON CONFLICT ({conflict}) DO UPDATE SET " + ', '.join(f"{c}=EXCLUDED.{c}" for c in updates))
+    # SQLite datetime('now', '-7 days') / datetime('now', ?) intervals.
+    q = re.sub(r"datetime\('now',\s*'-(\d+) days'\)", r"(CURRENT_TIMESTAMP - INTERVAL '\1 days')", q, flags=re.I)
+    q = re.sub(r"datetime\('now',\s*\?\)", "(CURRENT_TIMESTAMP + (?::interval))", q, flags=re.I)
+    # All remaining question marks in app SQL are DB-API placeholders.
+    q = q.replace('?', '%s')
+    return q
+
+
+class _PgConnection:
+    def __init__(self, conn): self.conn = conn
+    def __enter__(self): return self
+    def __exit__(self, typ, value, tb):
+        try:
+            if typ is None: self.conn.commit()
+            else: self.conn.rollback()
+        finally: self.conn.close()
+        return False
+    def execute(self, sql, params=()):
+        return self.conn.execute(_pg_sql(sql), tuple(params or ()))
+
+
 def db():
+    if USE_POSTGRES:
+        import psycopg
+        from psycopg.rows import dict_row
+        return _PgConnection(psycopg.connect(DATABASE_URL, row_factory=dict_row, connect_timeout=10, sslmode="require", prepare_threshold=None))
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
     return conn
 
 
 def init_db():
+    if USE_POSTGRES:
+        with db() as c:
+            c.execute("""CREATE TABLE IF NOT EXISTS attempts(
+                id BIGSERIAL PRIMARY KEY, qid TEXT, subject TEXT, topic TEXT,
+                correct INTEGER, chosen TEXT, time_ms INTEGER, ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)""")
+            c.execute("""CREATE TABLE IF NOT EXISTS flags(
+                qid TEXT PRIMARY KEY, flag INTEGER DEFAULT 1, kind TEXT DEFAULT 'redrill',
+                note TEXT DEFAULT '', ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)""")
+            c.execute("""CREATE TABLE IF NOT EXISTS srs(
+                qid TEXT PRIMARY KEY, ease DOUBLE PRECISION DEFAULT 2.0, interval DOUBLE PRECISION DEFAULT 1.0,
+                due TEXT, reps INTEGER DEFAULT 0, ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)""")
+            c.execute("""CREATE TABLE IF NOT EXISTS mock_results(
+                id BIGSERIAL PRIMARY KEY, score DOUBLE PRECISION, correct INTEGER, total INTEGER,
+                minutes_used INTEGER, detail TEXT DEFAULT '', ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)""")
+            c.execute("""CREATE TABLE IF NOT EXISTS study_log(
+                id BIGSERIAL PRIMARY KEY, subject TEXT, topic TEXT,
+                minutes DOUBLE PRECISION, ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)""")
+            c.execute("""CREATE TABLE IF NOT EXISTS mistake_causes(
+                id BIGSERIAL PRIMARY KEY, qid TEXT, cause TEXT, ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)""")
+        return
     with db() as c:
         c.execute("""CREATE TABLE IF NOT EXISTS attempts(
             id INTEGER PRIMARY KEY AUTOINCREMENT, qid TEXT, subject TEXT, topic TEXT,
@@ -68,15 +132,11 @@ def init_db():
             qid TEXT PRIMARY KEY, ease REAL DEFAULT 2.0, interval REAL DEFAULT 1.0,
             due TEXT, reps INTEGER DEFAULT 0, ts TEXT DEFAULT CURRENT_TIMESTAMP)""")
         for col in ("time_ms",):
-            try:
-                c.execute(f"ALTER TABLE attempts ADD COLUMN {col} INTEGER")
-            except sqlite3.OperationalError:
-                pass
+            try: c.execute(f"ALTER TABLE attempts ADD COLUMN {col} INTEGER")
+            except sqlite3.OperationalError: pass
         for col, typ in (("kind", "TEXT DEFAULT 'redrill'"), ("note", "TEXT DEFAULT ''")):
-            try:
-                c.execute(f"ALTER TABLE flags ADD COLUMN {col} {typ}")
-            except sqlite3.OperationalError:
-                pass
+            try: c.execute(f"ALTER TABLE flags ADD COLUMN {col} {typ}")
+            except sqlite3.OperationalError: pass
         c.execute("""CREATE TABLE IF NOT EXISTS mock_results(
             id INTEGER PRIMARY KEY AUTOINCREMENT, score REAL, correct INTEGER, total INTEGER,
             minutes_used INTEGER, detail TEXT DEFAULT '', ts TEXT DEFAULT CURRENT_TIMESTAMP)""")
