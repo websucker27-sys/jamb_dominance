@@ -1,0 +1,992 @@
+{
+  "subjects": {
+    "english": {
+      "total": 2407,
+      "keyed": 381,
+      "exam_questions": 60,
+      "marks_per_question": 1.67,
+      "topics": [
+        {
+          "topic": "General / mixed",
+          "n": 721,
+          "share": 0.2995,
+          "n_keyed": 285
+        },
+        {
+          "topic": "Lexis And Structure",
+          "n": 651,
+          "share": 0.2705,
+          "n_keyed": 1
+        },
+        {
+          "topic": "Comprehension",
+          "n": 245,
+          "share": 0.1018,
+          "n_keyed": 0
+        },
+        {
+          "topic": "Synonyms",
+          "n": 179,
+          "share": 0.0744,
+          "n_keyed": 16
+        },
+        {
+          "topic": "Antonyms",
+          "n": 162,
+          "share": 0.0673,
+          "n_keyed": 1
+        },
+        {
+          "topic": "Sentence completion",
+          "n": 106,
+          "share": 0.044,
+          "n_keyed": 0
+        },
+        {
+          "topic": "Oral forms",
+          "n": 72,
+          "share": 0.0299,
+          "n_keyed": 11
+        },
+        {
+          "topic": "Comprehension & summary",
+          "n": 66,
+          "share": 0.0274,
+          "n_keyed": 42
+        },
+        {
+          "topic": "Sentence Interpretation",
+          "n": 66,
+          "share": 0.0274,
+          "n_keyed": 1
+        },
+        {
+          "topic": "Lexis & structure",
+          "n": 59,
+          "share": 0.0245,
+          "n_keyed": 1
+        },
+        {
+          "topic": "Novel / reading text",
+          "n": 47,
+          "share": 0.0195,
+          "n_keyed": 14
+        },
+        {
+          "topic": "Sentence interpretation",
+          "n": 19,
+          "share": 0.0079,
+          "n_keyed": 9
+        },
+        {
+          "topic": "Meaning And Interpretation",
+          "n": 13,
+          "share": 0.0054,
+          "n_keyed": 0
+        },
+        {
+          "topic": "Spelling",
+          "n": 1,
+          "share": 0.0004,
+          "n_keyed": 0
+        }
+      ],
+      "years": {
+        "1978": 4,
+        "1979": 28,
+        "1980": 13,
+        "1981": 1,
+        "1982": 15,
+        "1983": 88,
+        "1984": 81,
+        "1985": 46,
+        "1986": 54,
+        "1987": 75,
+        "1988": 66,
+        "1989": 57,
+        "1990": 70,
+        "1991": 88,
+        "1992": 64,
+        "1993": 67,
+        "1994": 63,
+        "1995": 41,
+        "1997": 37,
+        "1998": 35,
+        "1999": 55,
+        "2000": 49,
+        "2001": 64,
+        "2002": 48,
+        "2003": 36,
+        "2004": 37,
+        "2005": 40,
+        "2006": 42,
+        "2007": 44,
+        "2008": 50,
+        "2009": 21,
+        "2010": 48,
+        "2011": 52,
+        "2012": 18,
+        "2013": 31,
+        "2014": 44,
+        "2015": 61,
+        "2016": 23,
+        "2017": 31,
+        "2018": 51,
+        "2019": 44,
+        "2020": 17,
+        "2021": 56,
+        "2022": 41,
+        "2023": 31,
+        "2024": 43
+      }
+    },
+    "mathematics": {
+      "total": 1464,
+      "keyed": 159,
+      "exam_questions": 40,
+      "marks_per_question": 2.5,
+      "topics": [
+        {
+          "topic": "General / mixed",
+          "n": 414,
+          "share": 0.2828,
+          "n_keyed": 55
+        },
+        {
+          "topic": "Algebraic processes",
+          "n": 189,
+          "share": 0.1291,
+          "n_keyed": 16
+        },
+        {
+          "topic": "Mensuration",
+          "n": 141,
+          "share": 0.0963,
+          "n_keyed": 19
+        },
+        {
+          "topic": "Number bases & fractions",
+          "n": 129,
+          "share": 0.0881,
+          "n_keyed": 16
+        },
+        {
+          "topic": "Plane geometry",
+          "n": 89,
+          "share": 0.0608,
+          "n_keyed": 14
+        },
+        {
+          "topic": "Statistics",
+          "n": 76,
+          "share": 0.0519,
+          "n_keyed": 5
+        },
+        {
+          "topic": "Trigonometry",
+          "n": 58,
+          "share": 0.0396,
+          "n_keyed": 2
+        },
+        {
+          "topic": "Indices, Logs & Surds",
+          "n": 55,
+          "share": 0.0376,
+          "n_keyed": 7
+        },
+        {
+          "topic": "Interest & financial maths",
+          "n": 48,
+          "share": 0.0328,
+          "n_keyed": 6
+        },
+        {
+          "topic": "Probability",
+          "n": 46,
+          "share": 0.0314,
+          "n_keyed": 0
+        },
+        {
+          "topic": "Rates & time",
+          "n": 35,
+          "share": 0.0239,
+          "n_keyed": 0
+        },
+        {
+          "topic": "Matrices & vectors",
+          "n": 29,
+          "share": 0.0198,
+          "n_keyed": 1
+        },
+        {
+          "topic": "Sequences & series",
+          "n": 28,
+          "share": 0.0191,
+          "n_keyed": 1
+        },
+        {
+          "topic": "Coordinate geometry",
+          "n": 27,
+          "share": 0.0184,
+          "n_keyed": 7
+        },
+        {
+          "topic": "Sets & Venn",
+          "n": 26,
+          "share": 0.0178,
+          "n_keyed": 5
+        },
+        {
+          "topic": "Inequalities",
+          "n": 25,
+          "share": 0.0171,
+          "n_keyed": 2
+        },
+        {
+          "topic": "Approximation & standard form",
+          "n": 18,
+          "share": 0.0123,
+          "n_keyed": 2
+        },
+        {
+          "topic": "Variation",
+          "n": 16,
+          "share": 0.0109,
+          "n_keyed": 1
+        },
+        {
+          "topic": "Number theory",
+          "n": 14,
+          "share": 0.0096,
+          "n_keyed": 0
+        },
+        {
+          "topic": "Change of subject",
+          "n": 1,
+          "share": 0.0007,
+          "n_keyed": 0
+        }
+      ],
+      "years": {
+        "1978": 31,
+        "1979": 20,
+        "1980": 23,
+        "1981": 35,
+        "1982": 27,
+        "1983": 20,
+        "1984": 21,
+        "1985": 20,
+        "1986": 18,
+        "1987": 23,
+        "1988": 28,
+        "1989": 26,
+        "1990": 26,
+        "1991": 20,
+        "1992": 25,
+        "1993": 14,
+        "1994": 14,
+        "1995": 29,
+        "1996": 36,
+        "1997": 26,
+        "1998": 23,
+        "1999": 5,
+        "2000": 30,
+        "2001": 20,
+        "2002": 37,
+        "2003": 29,
+        "2004": 26,
+        "2005": 19,
+        "2006": 24,
+        "2007": 16,
+        "2008": 35,
+        "2009": 36,
+        "2010": 36,
+        "2011": 16,
+        "2012": 15,
+        "2013": 10,
+        "2014": 12,
+        "2015": 44,
+        "2016": 10,
+        "2017": 14,
+        "2018": 28,
+        "2019": 36,
+        "2020": 29,
+        "2021": 16,
+        "2022": 36,
+        "2023": 36,
+        "2024": 33,
+        "2025": 37
+      }
+    },
+    "physics": {
+      "total": 1166,
+      "keyed": 305,
+      "exam_questions": 40,
+      "marks_per_question": 2.5,
+      "topics": [
+        {
+          "topic": "Motion & kinematics",
+          "n": 201,
+          "share": 0.1724,
+          "n_keyed": 46
+        },
+        {
+          "topic": "Forces & Newton's laws",
+          "n": 163,
+          "share": 0.1398,
+          "n_keyed": 49
+        },
+        {
+          "topic": "Electricity & magnetism",
+          "n": 148,
+          "share": 0.1269,
+          "n_keyed": 45
+        },
+        {
+          "topic": "Light & optics",
+          "n": 134,
+          "share": 0.1149,
+          "n_keyed": 31
+        },
+        {
+          "topic": "Heat & thermodynamics",
+          "n": 119,
+          "share": 0.1021,
+          "n_keyed": 25
+        },
+        {
+          "topic": "Work, energy & power",
+          "n": 110,
+          "share": 0.0943,
+          "n_keyed": 33
+        },
+        {
+          "topic": "General / mixed",
+          "n": 85,
+          "share": 0.0729,
+          "n_keyed": 27
+        },
+        {
+          "topic": "Waves & sound",
+          "n": 70,
+          "share": 0.06,
+          "n_keyed": 18
+        },
+        {
+          "topic": "Fluids & elasticity",
+          "n": 44,
+          "share": 0.0377,
+          "n_keyed": 13
+        },
+        {
+          "topic": "Atomic & nuclear physics",
+          "n": 31,
+          "share": 0.0266,
+          "n_keyed": 5
+        },
+        {
+          "topic": "Measurement & units",
+          "n": 21,
+          "share": 0.018,
+          "n_keyed": 5
+        },
+        {
+          "topic": "Gas laws",
+          "n": 15,
+          "share": 0.0129,
+          "n_keyed": 2
+        },
+        {
+          "topic": "Electronics",
+          "n": 15,
+          "share": 0.0129,
+          "n_keyed": 2
+        },
+        {
+          "topic": "Simple harmonic motion",
+          "n": 7,
+          "share": 0.006,
+          "n_keyed": 2
+        },
+        {
+          "topic": "Gravitation & astronomy",
+          "n": 3,
+          "share": 0.0026,
+          "n_keyed": 2
+        }
+      ],
+      "years": {
+        "1978": 20,
+        "1979": 11,
+        "1980": 17,
+        "1981": 15,
+        "1982": 10,
+        "1983": 18,
+        "1984": 12,
+        "1985": 13,
+        "1986": 11,
+        "1987": 13,
+        "1988": 17,
+        "1989": 10,
+        "1990": 8,
+        "1991": 8,
+        "1992": 13,
+        "1993": 11,
+        "1994": 11,
+        "1995": 14,
+        "1996": 22,
+        "1997": 12,
+        "1998": 11,
+        "2000": 26,
+        "2001": 28,
+        "2002": 17,
+        "2003": 14,
+        "2004": 23,
+        "2005": 19,
+        "2006": 31,
+        "2007": 22,
+        "2008": 38,
+        "2009": 34,
+        "2010": 37,
+        "2011": 11,
+        "2012": 11,
+        "2013": 12,
+        "2014": 14,
+        "2015": 27,
+        "2016": 15,
+        "2017": 15,
+        "2018": 27,
+        "2019": 36,
+        "2020": 28,
+        "2021": 24,
+        "2022": 38,
+        "2023": 32,
+        "2024": 38
+      }
+    },
+    "chemistry": {
+      "total": 1291,
+      "keyed": 273,
+      "exam_questions": 40,
+      "marks_per_question": 2.5,
+      "topics": [
+        {
+          "topic": "General / mixed",
+          "n": 204,
+          "share": 0.158,
+          "n_keyed": 44
+        },
+        {
+          "topic": "Acids, bases & salts",
+          "n": 169,
+          "share": 0.1309,
+          "n_keyed": 36
+        },
+        {
+          "topic": "Atomic structure",
+          "n": 164,
+          "share": 0.127,
+          "n_keyed": 36
+        },
+        {
+          "topic": "Kinetic theory & gas laws",
+          "n": 129,
+          "share": 0.0999,
+          "n_keyed": 22
+        },
+        {
+          "topic": "Separation techniques",
+          "n": 103,
+          "share": 0.0798,
+          "n_keyed": 14
+        },
+        {
+          "topic": "Stoichiometry & mole",
+          "n": 90,
+          "share": 0.0697,
+          "n_keyed": 20
+        },
+        {
+          "topic": "Organic chemistry",
+          "n": 76,
+          "share": 0.0589,
+          "n_keyed": 18
+        },
+        {
+          "topic": "Transition metals & alloys",
+          "n": 74,
+          "share": 0.0573,
+          "n_keyed": 18
+        },
+        {
+          "topic": "Redox & electrochemistry",
+          "n": 72,
+          "share": 0.0558,
+          "n_keyed": 10
+        },
+        {
+          "topic": "Solutions & concentration",
+          "n": 58,
+          "share": 0.0449,
+          "n_keyed": 14
+        },
+        {
+          "topic": "Chemical bonding",
+          "n": 39,
+          "share": 0.0302,
+          "n_keyed": 8
+        },
+        {
+          "topic": "Chemical equilibrium",
+          "n": 27,
+          "share": 0.0209,
+          "n_keyed": 6
+        },
+        {
+          "topic": "Rates of reaction",
+          "n": 24,
+          "share": 0.0186,
+          "n_keyed": 8
+        },
+        {
+          "topic": "Periodic table",
+          "n": 23,
+          "share": 0.0178,
+          "n_keyed": 8
+        },
+        {
+          "topic": "Industrial chemistry",
+          "n": 11,
+          "share": 0.0085,
+          "n_keyed": 6
+        },
+        {
+          "topic": "Energetics",
+          "n": 11,
+          "share": 0.0085,
+          "n_keyed": 2
+        },
+        {
+          "topic": "Nuclear chemistry",
+          "n": 9,
+          "share": 0.007,
+          "n_keyed": 1
+        },
+        {
+          "topic": "Water & environment",
+          "n": 8,
+          "share": 0.0062,
+          "n_keyed": 2
+        }
+      ],
+      "years": {
+        "1978": 28,
+        "1979": 16,
+        "1980": 17,
+        "1981": 14,
+        "1982": 13,
+        "1983": 5,
+        "1984": 7,
+        "1985": 9,
+        "1986": 11,
+        "1987": 7,
+        "1988": 8,
+        "1989": 12,
+        "1990": 12,
+        "1991": 12,
+        "1992": 17,
+        "1993": 8,
+        "1994": 14,
+        "1995": 13,
+        "1997": 11,
+        "1998": 8,
+        "1999": 14,
+        "2000": 38,
+        "2001": 40,
+        "2002": 38,
+        "2003": 36,
+        "2004": 40,
+        "2005": 40,
+        "2006": 38,
+        "2007": 37,
+        "2008": 36,
+        "2009": 30,
+        "2010": 37,
+        "2011": 13,
+        "2012": 16,
+        "2013": 5,
+        "2014": 15,
+        "2015": 25,
+        "2016": 12,
+        "2017": 12,
+        "2018": 29,
+        "2019": 39,
+        "2020": 31,
+        "2021": 40,
+        "2022": 39,
+        "2023": 40,
+        "2024": 38
+      }
+    }
+  },
+  "overall": {
+    "option_bias_keyed": {
+      "english": {
+        "n": 381,
+        "a": 0.2913,
+        "b": 0.2388,
+        "c": 0.2467,
+        "d": 0.2231
+      },
+      "mathematics": {
+        "n": 159,
+        "a": 0.195,
+        "b": 0.2956,
+        "c": 0.2642,
+        "d": 0.2453
+      },
+      "physics": {
+        "n": 305,
+        "a": 0.3016,
+        "b": 0.2098,
+        "c": 0.2754,
+        "d": 0.2131
+      },
+      "chemistry": {
+        "n": 273,
+        "a": 0.2015,
+        "b": 0.2894,
+        "c": 0.2381,
+        "d": 0.2711
+      },
+      "ALL": {
+        "n": 1118,
+        "a": 0.2585,
+        "b": 0.2513,
+        "c": 0.2549,
+        "d": 0.2352
+      }
+    },
+    "repeat_clusters": 75,
+    "repeat_examples": [
+      {
+        "example": "Choose the option nearest in meaning to the underlined statement or words: Had she asked me earlier,",
+        "subject": "english",
+        "topic": "Synonyms",
+        "years": [
+          1979,
+          1999,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2014,
+          2017,
+          2018,
+          2024
+        ],
+        "count": 159
+      },
+      {
+        "example": "Choose the option opposite in meaning to the underlined word(s). My father's advice to me was quite ",
+        "subject": "english",
+        "topic": "Antonyms",
+        "years": [
+          1999,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2014,
+          2017,
+          2018,
+          2024
+        ],
+        "count": 117
+      },
+      {
+        "example": "Choose the option that best completes the gap(s). I shall find time for my ..... when I get ....... ",
+        "subject": "english",
+        "topic": "General / mixed",
+        "years": [
+          2004,
+          2005,
+          2006,
+          2008,
+          2009,
+          2010,
+          2011,
+          2014,
+          2018
+        ],
+        "count": 114
+      },
+      {
+        "example": "In the question below choose the word(s) or phrase which best fills the gap:\\nAfter the accused was ",
+        "subject": "english",
+        "topic": "Lexis & structure",
+        "years": [
+          1986,
+          1987,
+          1988,
+          1989,
+          1990,
+          1991
+        ],
+        "count": 44
+      },
+      {
+        "example": "Choose the option that has the same vowel sound as the one represented by the letters underlined.\\nb",
+        "subject": "english",
+        "topic": "General / mixed",
+        "years": [
+          2000,
+          2007,
+          2010,
+          2023,
+          2024
+        ],
+        "count": 7
+      },
+      {
+        "example": "Which of the following statements are true about the spring balance and the chemical balance? i. bot",
+        "subject": "physics",
+        "topic": "Forces & Newton's laws",
+        "years": [
+          1985,
+          1990,
+          1991,
+          1995
+        ],
+        "count": 4
+      },
+      {
+        "example": "Fill each gap with the most appropriate option from the list following the gap. The Emir and conquer",
+        "subject": "english",
+        "topic": "Sentence completion",
+        "years": [
+          1997,
+          2001,
+          2002,
+          2003
+        ],
+        "count": 27
+      },
+      {
+        "example": "Choose the option that has a different stress pattern from the other.",
+        "subject": "english",
+        "topic": "Oral forms",
+        "years": [
+          2004,
+          2005,
+          2007,
+          2018
+        ],
+        "count": 4
+      },
+      {
+        "example": "Which of the following statements is true about liquid pressure is NOT correct? The pressure",
+        "subject": "physics",
+        "topic": "Fluids & elasticity",
+        "years": [
+          1983,
+          2012,
+          2016
+        ],
+        "count": 3
+      },
+      {
+        "example": "Which of the following statements is CORRECT about a long-sighted boy who does not put on glasses?",
+        "subject": "physics",
+        "topic": "Light & optics",
+        "years": [
+          1992,
+          2001,
+          2018
+        ],
+        "count": 5
+      },
+      {
+        "example": "A lead bullet of mass 0.05kg is fired with a velocity of 200ms\\(^{-1}\\) into a lead block of mass 0.",
+        "subject": "physics",
+        "topic": "Motion & kinematics",
+        "years": [
+          1996,
+          2018,
+          2021
+        ],
+        "count": 4
+      },
+      {
+        "example": "In the question below, choose the option nearest in meaning to the underlined: Solo has resigned his",
+        "subject": "english",
+        "topic": "Synonyms",
+        "years": [
+          1983,
+          1985,
+          1986
+        ],
+        "count": 4
+      },
+      {
+        "example": "In the question below choose the option opposite in meaning to the word underlined: The chief was ge",
+        "subject": "english",
+        "topic": "Antonyms",
+        "years": [
+          1985,
+          1987,
+          2012
+        ],
+        "count": 3
+      },
+      {
+        "example": "Choose the most appropriate option opposite in meaning to the underlined word. As soon as the headma",
+        "subject": "english",
+        "topic": "Antonyms",
+        "years": [
+          1994,
+          1995,
+          1998
+        ],
+        "count": 4
+      },
+      {
+        "example": "Choose the option that has the same consonant sound as the one represented by the underlined letter(",
+        "subject": "english",
+        "topic": "General / mixed",
+        "years": [
+          2002,
+          2017,
+          2024
+        ],
+        "count": 3
+      },
+      {
+        "example": "Choose the appropriate stress pattern from the options. The syllables are written in capital letters",
+        "subject": "english",
+        "topic": "Oral forms",
+        "years": [
+          2005,
+          2006,
+          2023
+        ],
+        "count": 3
+      },
+      {
+        "example": "Choose the option that rhymes with the given word. Fuel?",
+        "subject": "english",
+        "topic": "Oral forms",
+        "years": [
+          2011,
+          2014,
+          2024
+        ],
+        "count": 7
+      },
+      {
+        "example": "choose the most appropriate stress pattern from the options.\\nValedictory.",
+        "subject": "english",
+        "topic": "Oral forms",
+        "years": [
+          2014,
+          2017,
+          2024
+        ],
+        "count": 4
+      },
+      {
+        "example": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented",
+        "subject": "english",
+        "topic": "General / mixed",
+        "years": [
+          2015,
+          2020,
+          2022
+        ],
+        "count": 7
+      },
+      {
+        "example": "If (x + 2) and (x - 1) are factors of the expression \\(Lx^{3} + 2kx^{2} + 24\\), find the values of L",
+        "subject": "mathematics",
+        "topic": "General / mixed",
+        "years": [
+          1983,
+          2021
+        ],
+        "count": 2
+      },
+      {
+        "example": "List all integers satisfying the inequality -2 \\(\\leq\\) 2 x -6 < 4",
+        "subject": "mathematics",
+        "topic": "Number theory",
+        "years": [
+          1985,
+          2021
+        ],
+        "count": 2
+      },
+      {
+        "example": "Find the probability that a number selected at random from 40 to 50 is a prime",
+        "subject": "mathematics",
+        "topic": "Probability",
+        "years": [
+          1986,
+          1990
+        ],
+        "count": 2
+      },
+      {
+        "example": "Simplify and express in standard form \\(\\frac{0.00275 \\times 0.0064}{0.025 \\times 0.08}\\)",
+        "subject": "mathematics",
+        "topic": "Algebraic processes",
+        "years": [
+          1990,
+          2021
+        ],
+        "count": 2
+      },
+      {
+        "example": "Three brothers in a business deal share the profit at the end of a contact. The first received \\(\\fr",
+        "subject": "mathematics",
+        "topic": "Interest & financial maths",
+        "years": [
+          1990,
+          2021
+        ],
+        "count": 2
+      },
+      {
+        "example": "A cylinder pipe, made of metal is 3cm thick.If the internal radius of the pope is 10cm.Find the volu",
+        "subject": "mathematics",
+        "topic": "Mensuration",
+        "years": [
+          1990,
+          2021
+        ],
+        "count": 2
+      }
+    ],
+    "repeat_by_subject": {
+      "english": 32,
+      "physics": 14,
+      "mathematics": 16,
+      "chemistry": 13
+    },
+    "total_questions": 6328,
+    "total_keyed": 1118,
+    "year_range": "1978-2025"
+  }
+}

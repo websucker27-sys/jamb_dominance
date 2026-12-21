@@ -1,0 +1,298 @@
+{
+  "generated_for": "JAMB 2027 (exam 15-25 March 2027)",
+  "method": "X-learner (GBM base) over student-week panel; treatment = \u22651.5h focused study on topic; outcome = mixed-quiz score",
+  "mode": "simulated_prior",
+  "note": "Simulated prior panel calibrated to JAMB topic frequencies and learning curves. The drill app logs every attempt; rerun with --real to refit on her actual data.",
+  "roi_leaderboard": [
+    {
+      "subject": "english",
+      "topic": "General / mixed",
+      "cate": 0.1346,
+      "sd": 0.058,
+      "n_obs": 1784,
+      "freq_share": 0.2995,
+      "mode": "simulated_prior",
+      "rank": 1
+    },
+    {
+      "subject": "chemistry",
+      "topic": "General / mixed",
+      "cate": 0.1099,
+      "sd": 0.0386,
+      "n_obs": 1794,
+      "freq_share": 0.158,
+      "mode": "simulated_prior",
+      "rank": 2
+    },
+    {
+      "subject": "physics",
+      "topic": "Motion & kinematics",
+      "cate": 0.1026,
+      "sd": 0.0426,
+      "n_obs": 1761,
+      "freq_share": 0.1724,
+      "mode": "simulated_prior",
+      "rank": 3
+    },
+    {
+      "subject": "english",
+      "topic": "Lexis And Structure",
+      "cate": 0.0964,
+      "sd": 0.0322,
+      "n_obs": 1778,
+      "freq_share": 0.2705,
+      "mode": "simulated_prior",
+      "rank": 4
+    },
+    {
+      "subject": "english",
+      "topic": "Synonyms",
+      "cate": 0.0879,
+      "sd": 0.0504,
+      "n_obs": 1798,
+      "freq_share": 0.0744,
+      "mode": "simulated_prior",
+      "rank": 5
+    },
+    {
+      "subject": "physics",
+      "topic": "Forces & Newton's laws",
+      "cate": 0.0813,
+      "sd": 0.0378,
+      "n_obs": 1792,
+      "freq_share": 0.1398,
+      "mode": "simulated_prior",
+      "rank": 6
+    },
+    {
+      "subject": "mathematics",
+      "topic": "Algebraic processes",
+      "cate": 0.0796,
+      "sd": 0.0581,
+      "n_obs": 1780,
+      "freq_share": 0.1291,
+      "mode": "simulated_prior",
+      "rank": 7
+    },
+    {
+      "subject": "chemistry",
+      "topic": "Kinetic theory & gas laws",
+      "cate": 0.0708,
+      "sd": 0.0608,
+      "n_obs": 1770,
+      "freq_share": 0.0999,
+      "mode": "simulated_prior",
+      "rank": 8
+    },
+    {
+      "subject": "chemistry",
+      "topic": "Organic chemistry",
+      "cate": 0.0707,
+      "sd": 0.0433,
+      "n_obs": 1738,
+      "freq_share": 0.0589,
+      "mode": "simulated_prior",
+      "rank": 9
+    },
+    {
+      "subject": "chemistry",
+      "topic": "Acids, bases & salts",
+      "cate": 0.0671,
+      "sd": 0.0436,
+      "n_obs": 1835,
+      "freq_share": 0.1309,
+      "mode": "simulated_prior",
+      "rank": 10
+    },
+    {
+      "subject": "physics",
+      "topic": "General / mixed",
+      "cate": 0.064,
+      "sd": 0.0696,
+      "n_obs": 1735,
+      "freq_share": 0.0729,
+      "mode": "simulated_prior",
+      "rank": 11
+    },
+    {
+      "subject": "mathematics",
+      "topic": "Plane geometry",
+      "cate": 0.0636,
+      "sd": 0.0607,
+      "n_obs": 1759,
+      "freq_share": 0.0608,
+      "mode": "simulated_prior",
+      "rank": 12
+    },
+    {
+      "subject": "physics",
+      "topic": "Work, energy & power",
+      "cate": 0.0611,
+      "sd": 0.0575,
+      "n_obs": 1775,
+      "freq_share": 0.0943,
+      "mode": "simulated_prior",
+      "rank": 13
+    },
+    {
+      "subject": "chemistry",
+      "topic": "Redox & electrochemistry",
+      "cate": 0.0563,
+      "sd": 0.0526,
+      "n_obs": 1771,
+      "freq_share": 0.0558,
+      "mode": "simulated_prior",
+      "rank": 14
+    },
+    {
+      "subject": "chemistry",
+      "topic": "Separation techniques",
+      "cate": 0.0429,
+      "sd": 0.0362,
+      "n_obs": 1811,
+      "freq_share": 0.0798,
+      "mode": "simulated_prior",
+      "rank": 15
+    },
+    {
+      "subject": "mathematics",
+      "topic": "General / mixed",
+      "cate": 0.0403,
+      "sd": 0.0377,
+      "n_obs": 1781,
+      "freq_share": 0.2828,
+      "mode": "simulated_prior",
+      "rank": 16
+    },
+    {
+      "subject": "physics",
+      "topic": "Light & optics",
+      "cate": 0.0367,
+      "sd": 0.0477,
+      "n_obs": 1791,
+      "freq_share": 0.1149,
+      "mode": "simulated_prior",
+      "rank": 17
+    },
+    {
+      "subject": "mathematics",
+      "topic": "Mensuration",
+      "cate": 0.035,
+      "sd": 0.0341,
+      "n_obs": 1817,
+      "freq_share": 0.0963,
+      "mode": "simulated_prior",
+      "rank": 18
+    },
+    {
+      "subject": "mathematics",
+      "topic": "Interest & financial maths",
+      "cate": 0.0272,
+      "sd": 0.0489,
+      "n_obs": 1790,
+      "freq_share": 0.0328,
+      "mode": "simulated_prior",
+      "rank": 19
+    },
+    {
+      "subject": "mathematics",
+      "topic": "Number bases & fractions",
+      "cate": 0.0209,
+      "sd": 0.061,
+      "n_obs": 1698,
+      "freq_share": 0.0881,
+      "mode": "simulated_prior",
+      "rank": 20
+    },
+    {
+      "subject": "physics",
+      "topic": "Fluids & elasticity",
+      "cate": 0.0176,
+      "sd": 0.0469,
+      "n_obs": 1788,
+      "freq_share": 0.0377,
+      "mode": "simulated_prior",
+      "rank": 21
+    },
+    {
+      "subject": "physics",
+      "topic": "Heat & thermodynamics",
+      "cate": 0.0062,
+      "sd": 0.0412,
+      "n_obs": 1698,
+      "freq_share": 0.1021,
+      "mode": "simulated_prior",
+      "rank": 22
+    },
+    {
+      "subject": "mathematics",
+      "topic": "Probability",
+      "cate": -0.0006,
+      "sd": 0.0349,
+      "n_obs": 1775,
+      "freq_share": 0.0314,
+      "mode": "simulated_prior",
+      "rank": 23
+    },
+    {
+      "subject": "english",
+      "topic": "Oral forms",
+      "cate": -0.0016,
+      "sd": 0.0413,
+      "n_obs": 1781,
+      "freq_share": 0.0299,
+      "mode": "simulated_prior",
+      "rank": 24
+    }
+  ],
+  "weekly_allocation": [
+    {
+      "subject": "english",
+      "topic": "General / mixed",
+      "hours_per_week": 2.0,
+      "expected_gain": 0.1346
+    },
+    {
+      "subject": "chemistry",
+      "topic": "General / mixed",
+      "hours_per_week": 2.0,
+      "expected_gain": 0.1099
+    },
+    {
+      "subject": "physics",
+      "topic": "Motion & kinematics",
+      "hours_per_week": 2.0,
+      "expected_gain": 0.1026
+    },
+    {
+      "subject": "english",
+      "topic": "Lexis And Structure",
+      "hours_per_week": 1.9,
+      "expected_gain": 0.0925
+    },
+    {
+      "subject": "physics",
+      "topic": "Forces & Newton's laws",
+      "hours_per_week": 1.2,
+      "expected_gain": 0.0496
+    },
+    {
+      "subject": "mathematics",
+      "topic": "Algebraic processes",
+      "hours_per_week": 2.0,
+      "expected_gain": 0.0796
+    },
+    {
+      "subject": "chemistry",
+      "topic": "Kinetic theory & gas laws",
+      "hours_per_week": 1.1,
+      "expected_gain": 0.0382
+    },
+    {
+      "subject": "mathematics",
+      "topic": "Plane geometry",
+      "hours_per_week": 1.8,
+      "expected_gain": 0.0566
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+ "generated_from": "data/focus.json",
+ "week1_start": "2026-12-14",
+ "exam_date": "2027-03-15",
+ "weeks_total": 13,
+ "hours_total": 201.8,
+ "weekly_hours_learn": 18.3,
+ "speed_pace_seconds": 40,
+ "weeks": [
+  {
+   "week": 1,
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "phase": "learn+master",
+   "hours_target": 18.8,
+   "topics": [
+    {
+     "subject": "english",
+     "topic": "Lexis And Structure",
+     "hours": 4.7,
+     "n_q": 644,
+     "rank": 1
+    },
+    {
+     "subject": "mathematics",
+     "topic": "General / mixed",
+     "hours": 4.7,
+     "n_q": 339,
+     "rank": 1
+    },
+    {
+     "subject": "physics",
+     "topic": "Motion & kinematics",
+     "hours": 4.7,
+     "n_q": 188,
+     "rank": 1
+    },
+    {
+     "subject": "english",
+     "topic": "General / mixed",
+     "hours": 4.7,
+     "n_q": 534,
+     "rank": 2
+    }
+   ],
+   "mock": null,
+   "milestones": [
+    {
+     "date": "2026-12-20",
+     "text": "Mock opt-in CLOSES — register the 20 Feb practice slot"
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "phase": "learn+master",
+   "hours_target": 18.8,
+   "topics": [
+    {
+     "subject": "chemistry",
+     "topic": "General / mixed",
+     "hours": 4.7,
+     "n_q": 193,
+     "rank": 1
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Algebraic processes",
+     "hours": 4.7,
+     "n_q": 171,
+     "rank": 2
+    },
+    {
+     "subject": "physics",
+     "topic": "Forces & Newton's laws",
+     "hours": 4.7,
+     "n_q": 151,
+     "rank": 2
+    },
+    {
+     "subject": "chemistry",
+     "topic": "Acids, bases & salts",
+     "hours": 4.7,
+     "n_q": 165,
+     "rank": 2
+    }
+   ],
+   "mock": {
+    "date": "2026-12-26",
+    "kind": "half",
+    "label": "Half mock — 90 questions / 60 min (pacing baseline)"
+   },
+   "milestones": []
+  },
+  {
+   "week": 3,
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "phase": "learn+master",
+   "hours_target": 18.8,
+   "topics": [
+    {
+     "subject": "physics",
+     "topic": "Light & optics",
+     "hours": 4.7,
+     "n_q": 128,
+     "rank": 3
+    },
+    {
+     "subject": "physics",
+     "topic": "Electricity & magnetism",
+     "hours": 4.7,
+     "n_q": 137,
+     "rank": 4
+    },
+    {
+     "subject": "chemistry",
+     "topic": "Atomic structure",
+     "hours": 4.7,
+     "n_q": 149,
+     "rank": 3
+    },
+    {
+     "subject": "physics",
+     "topic": "Heat & thermodynamics",
+     "hours": 4.7,
+     "n_q": 114,
+     "rank": 5
+    }
+   ],
+   "mock": null,
+   "milestones": []
+  },
+  {
+   "week": 4,
+   "start": "2027-01-04",
+   "end": "2027-01-10",
+   "phase": "learn+master",
+   "hours_target": 18.8,
+   "topics": [
+    {
+     "subject": "chemistry",
+     "topic": "Kinetic theory & gas laws",
+     "hours": 4.7,
+     "n_q": 115,
+     "rank": 4
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Number bases & fractions",
+     "hours": 4.7,
+     "n_q": 115,
+     "rank": 3
+    },
+    {
+     "subject": "english",
+     "topic": "Synonyms",
+     "hours": 4.7,
+     "n_q": 177,
+     "rank": 3
+    },
+    {
+     "subject": "english",
+     "topic": "Antonyms",
+     "hours": 4.7,
+     "n_q": 160,
+     "rank": 4
+    }
+   ],
+   "mock": {
+    "date": "2027-01-09",
+    "kind": "full",
+    "label": "Full mock 1 — 180 questions / 120 min"
+   },
+   "milestones": []
+  },
+  {
+   "week": 5,
+   "start": "2027-01-11",
+   "end": "2027-01-17",
+   "phase": "learn+master",
+   "hours_target": 18.8,
+   "topics": [
+    {
+     "subject": "mathematics",
+     "topic": "Mensuration",
+     "hours": 4.7,
+     "n_q": 117,
+     "rank": 4
+    },
+    {
+     "subject": "chemistry",
+     "topic": "Separation techniques",
+     "hours": 4.7,
+     "n_q": 98,
+     "rank": 5
+    },
+    {
+     "subject": "physics",
+     "topic": "Work, energy & power",
+     "hours": 4.7,
+     "n_q": 103,
+     "rank": 6
+    },
+    {
+     "subject": "chemistry",
+     "topic": "Stoichiometry & mole",
+     "hours": 4.7,
+     "n_q": 86,
+     "rank": 6
+    }
+   ],
+   "mock": null,
+   "milestones": [
+    {
+     "date": "2027-01-17",
+     "text": "CBT registration closes (₦7,200/₦8,700)"
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "start": "2027-01-18",
+   "end": "2027-01-24",
+   "phase": "learn+master",
+   "hours_target": 20.9,
+   "topics": [
+    {
+     "subject": "physics",
+     "topic": "General / mixed",
+     "hours": 4.5,
+     "n_q": 75,
+     "rank": 7
+    },
+    {
+     "subject": "physics",
+     "topic": "Waves & sound",
+     "hours": 4.3,
+     "n_q": 67,
+     "rank": 8
+    },
+    {
+     "subject": "chemistry",
+     "topic": "Transition metals & alloys",
+     "hours": 4.7,
+     "n_q": 73,
+     "rank": 7
+    },
+    {
+     "subject": "chemistry",
+     "topic": "Redox & electrochemistry",
+     "hours": 4.7,
+     "n_q": 71,
+     "rank": 8
+    },
+    {
+     "subject": "physics",
+     "topic": "Measurement & units",
+     "hours": 2.7,
+     "n_q": 21,
+     "rank": 11
+    }
+   ],
+   "mock": {
+    "date": "2027-01-23",
+    "kind": "full",
+    "label": "Full mock 2 — 180 questions / 120 min"
+   },
+   "milestones": []
+  },
+  {
+   "week": 7,
+   "start": "2027-01-25",
+   "end": "2027-01-31",
+   "phase": "learn+master",
+   "hours_target": 20.9,
+   "topics": [
+    {
+     "subject": "english",
+     "topic": "Sentence completion",
+     "hours": 4.7,
+     "n_q": 103,
+     "rank": 5
+    },
+    {
+     "subject": "chemistry",
+     "topic": "Organic chemistry",
+     "hours": 4.6,
+     "n_q": 72,
+     "rank": 9
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Plane geometry",
+     "hours": 4.7,
+     "n_q": 72,
+     "rank": 5
+    },
+    {
+     "subject": "chemistry",
+     "topic": "Solutions & concentration",
+     "hours": 3.9,
+     "n_q": 56,
+     "rank": 10
+    },
+    {
+     "subject": "physics",
+     "topic": "Atomic & nuclear physics",
+     "hours": 3.0,
+     "n_q": 27,
+     "rank": 10
+    }
+   ],
+   "mock": null,
+   "milestones": []
+  },
+  {
+   "week": 8,
+   "start": "2027-02-01",
+   "end": "2027-02-07",
+   "phase": "learn+master",
+   "hours_target": 19.7,
+   "topics": [
+    {
+     "subject": "physics",
+     "topic": "Fluids & elasticity",
+     "hours": 3.4,
+     "n_q": 41,
+     "rank": 9
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Trigonometry",
+     "hours": 4.0,
+     "n_q": 50,
+     "rank": 6
+    },
+    {
+     "subject": "english",
+     "topic": "Wounds to Wings (2027 Novel)",
+     "hours": 4.7,
+     "n_q": 82,
+     "rank": 6
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Indices, Logs & Surds",
+     "hours": 3.8,
+     "n_q": 49,
+     "rank": 7
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Statistics",
+     "hours": 3.8,
+     "n_q": 49,
+     "rank": 8
+    }
+   ],
+   "mock": {
+    "date": "2027-02-06",
+    "kind": "full",
+    "label": "Full mock 3 — 180 questions / 120 min"
+   },
+   "milestones": []
+  },
+  {
+   "week": 9,
+   "start": "2027-02-08",
+   "end": "2027-02-14",
+   "phase": "learn+master",
+   "hours_target": 21.0,
+   "topics": [
+    {
+     "subject": "chemistry",
+     "topic": "Chemical bonding",
+     "hours": 3.4,
+     "n_q": 38,
+     "rank": 11
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Interest & financial maths",
+     "hours": 3.6,
+     "n_q": 46,
+     "rank": 9
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Probability",
+     "hours": 3.5,
+     "n_q": 39,
+     "rank": 10
+    },
+    {
+     "subject": "english",
+     "topic": "Oral forms",
+     "hours": 4.7,
+     "n_q": 70,
+     "rank": 7
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Rates & time",
+     "hours": 3.4,
+     "n_q": 32,
+     "rank": 11
+    },
+    {
+     "subject": "english",
+     "topic": "Sentence interpretation",
+     "hours": 2.4,
+     "n_q": 16,
+     "rank": 12
+    }
+   ],
+   "mock": null,
+   "milestones": []
+  },
+  {
+   "week": 10,
+   "start": "2027-02-15",
+   "end": "2027-02-21",
+   "phase": "learn+master",
+   "hours_target": 20.2,
+   "topics": [
+    {
+     "subject": "english",
+     "topic": "Sentence Interpretation",
+     "hours": 4.7,
+     "n_q": 64,
+     "rank": 8
+    },
+    {
+     "subject": "chemistry",
+     "topic": "Chemical equilibrium",
+     "hours": 3.0,
+     "n_q": 26,
+     "rank": 12
+    },
+    {
+     "subject": "english",
+     "topic": "Comprehension",
+     "hours": 4.7,
+     "n_q": 60,
+     "rank": 9
+    },
+    {
+     "subject": "mathematics",
+     "topic": "Matrices & vectors",
+     "hours": 3.2,
+     "n_q": 27,
+     "rank": 12
+    },
+    {
+     "subject": "english",
+     "topic": "Lexis & structure",
+     "hours": 4.6,
+     "n_q": 58,
+     "rank": 10
+    }
+   ],
+   "mock": {
+    "date": "2027-02-19",
+    "kind": "official",
+    "label": "Official JAMB mock (Saturday)"
+   },
+   "milestones": [
+    {
+     "date": "2027-02-20",
+     "text": "Official JAMB MOCK exam day"
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "start": "2027-02-22",
+   "end": "2027-02-28",
+   "phase": "learn+master",
+   "hours_target": 5.1,
+   "topics": [
+    {
+     "subject": "physics",
+     "topic": "Electronics",
+     "hours": 2.6,
+     "n_q": 14,
+     "rank": 12
+    },
+    {
+     "subject": "english",
+     "topic": "Meaning And Interpretation",
+     "hours": 2.5,
+     "n_q": 12,
+     "rank": 11
+    }
+   ],
+   "mock": {
+    "date": "2027-02-27",
+    "kind": "full",
+    "label": "Full mock 4 — 180 questions / 120 min"
+   },
+   "milestones": []
+  },
+  {
+   "week": 12,
+   "start": "2027-03-01",
+   "end": "2027-03-07",
+   "phase": "weak-sprint + mocks",
+   "hours_target": 12.0,
+   "topics": [],
+   "mock": {
+    "date": "2027-03-06",
+    "kind": "full",
+    "label": "Full mock 5 — final full simulation"
+   },
+   "milestones": []
+  },
+  {
+   "week": 13,
+   "start": "2027-03-08",
+   "end": "2027-03-14",
+   "phase": "taper",
+   "hours_target": 8.0,
+   "topics": [],
+   "mock": {
+    "date": "2027-03-08",
+    "kind": "half",
+    "label": "Light half mock — pace rehearsal, then taper"
+   },
+   "milestones": [
+    {
+     "date": "2027-03-15",
+     "text": "UTME 2027 — exam day"
+    }
+   ]
+  }
+ ]
+}

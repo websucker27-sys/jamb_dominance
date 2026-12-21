@@ -1,0 +1,472 @@
+[
+ {
+  "id": "C1",
+  "kind": "comprehension",
+  "title": "Digital Classrooms and the Nigerian Reality",
+  "subject": "english",
+  "topic": "Comprehension sets",
+  "passage": "The proliferation of digital technology has transformed teaching across the world, yet its integration into Nigerian classrooms remains uneven. In urban private schools, interactive boards and learning applications are now commonplace; in many rural public schools, a single functional projector may serve an entire block of classrooms. The disparity is not merely a matter of enthusiasm. Erratic electricity supply, the high cost of devices, and limited teacher training combine to slow adoption where it is needed most.\n\nYet the pandemic years proved that technology, where it exists, is no longer a luxury. Schools that migrated lessons online within days preserved an academic calendar that others lost entirely. The lesson of those years is not that every child needs a laptop today, but that no school system can afford to treat digital literacy as an optional decoration on the curriculum. Governments that invest in solar power for rural schools, in teacher training, and in shared device libraries will find that the returns are measured not only in examination results but in the resilience of the entire system.\n\nTechnology is a tool, not a panacea. Placed in the hands of a prepared teacher, it multiplies effort; placed in the hands of an unprepared one, it multiplies confusion. The wise investment, therefore, is not in gadgets alone but in the people who must use them.",
+  "questions": [
+   {
+    "question": "As used in the first sentence, 'proliferation' means:",
+    "options": [
+     "Rapid increase",
+     "Decline",
+     "Regulation",
+     "Standardization"
+    ],
+    "answer": "a",
+    "explanation": "Proliferation means rapid multiplication or spread — digital technology has spread quickly across education.",
+    "qid": "Q06649"
+   },
+   {
+    "question": "According to the passage, the major obstacle to digital adoption in rural schools is:",
+    "options": [
+     "Teacher enthusiasm",
+     "Erratic electricity and cost",
+     "Parental interference",
+     "Student resistance"
+    ],
+    "answer": "b",
+    "explanation": "The passage names erratic electricity, high device costs, and limited teacher training as the combined obstacles.",
+    "qid": "Q06650"
+   },
+   {
+    "question": "The writer suggests that the pandemic demonstrated that digital tools are:",
+    "options": [
+     "A luxury for rich schools",
+     "Harmful to learning",
+     "Essential to system resilience",
+     "Only useful in cities"
+    ],
+    "answer": "c",
+    "explanation": "Schools online within days preserved their calendar — technology proved essential to resilience, not a luxury.",
+    "qid": "Q06651"
+   },
+   {
+    "question": "In the final paragraph, technology is described as:",
+    "options": [
+     "A complete solution",
+     "A replacement for teachers",
+     "An unnecessary expense",
+     "A tool, not a panacea"
+    ],
+    "answer": "d",
+    "explanation": "The writer calls technology 'a tool, not a panacea' — its value depends on the preparedness of the teacher using it.",
+    "qid": "Q06652"
+   },
+   {
+    "question": "The writer's attitude to educational technology can best be described as:",
+    "options": [
+     "Analytical and balanced",
+     "Sarcastic",
+     "Alarmist",
+     "Uncritical"
+    ],
+    "answer": "a",
+    "explanation": "The writer weighs both the gains and the limits — analytical and balanced, neither alarmist nor uncritical.",
+    "qid": "Q06653"
+   }
+  ]
+ },
+ {
+  "id": "C2",
+  "kind": "comprehension",
+  "title": "Coastal Cities and the Rising Sea",
+  "subject": "english",
+  "topic": "Comprehension sets",
+  "passage": "Climate change poses an existential threat to many of the world's coastal megacities, and few illustrate the danger more vividly than Lagos. Built partly on lagoons and reclaimed land, the city faces rising sea levels, stronger storm surges, and the slow salinization of the freshwater table that sustains its wells. Engineers speak of sea walls and drainage channels, but such defences are expensive, and they can themselves worsen flooding by pushing water into neighbouring communities.\n\nThe most equitable responses are those that combine hard engineering with softer measures: restoring mangrove belts that absorb wave energy, enforcing building codes on wetlands, and upgrading drainage in the poorest districts first rather than last. The temptation to protect commercial districts while neglecting informal settlements is politically convenient and strategically foolish, because floodwater observes no property boundaries.\n\nWhat is at stake is not merely infrastructure. It is the permanence of the idea that a great city can remain where it stands. If the poorest residents are left to absorb the first and worst of the water, the city will not only fail them; it will eventually fail itself.",
+  "questions": [
+   {
+    "question": "By 'existential threat' the writer means a danger to the city's:",
+    "options": [
+     "Very survival",
+     "Economy only",
+     "Tourist trade",
+     "Population growth"
+    ],
+    "answer": "a",
+    "explanation": "Existential means relating to existence itself — the threat is to the city's survival, not just its economy.",
+    "qid": "Q06654"
+   },
+   {
+    "question": "According to the passage, hard sea defences can be counterproductive because they may:",
+    "options": [
+     "Cost too little",
+     "Push flooding into neighbouring communities",
+     "Attract tourists",
+     "Reduce salinization"
+    ],
+    "answer": "b",
+    "explanation": "The passage warns that defences can worsen flooding by displacing water into neighbouring communities.",
+    "qid": "Q06655"
+   },
+   {
+    "question": "The writer argues that flood protection should begin with:",
+    "options": [
+     "Commercial districts",
+     "Government buildings",
+     "Informal settlements",
+     "Industrial zones"
+    ],
+    "answer": "c",
+    "explanation": "Upgrading the poorest districts first is the equitable strategy — floodwater observes no property boundaries.",
+    "qid": "Q06656"
+   },
+   {
+    "question": "The statement 'floodwater observes no property boundaries' illustrates:",
+    "options": [
+     "Personification",
+     "Hyperbole",
+     "Irony",
+     "Metaphor"
+    ],
+    "answer": "d",
+    "explanation": "The line attributes observation-like behaviour to floodwater — a metaphor for how flooding spreads without regard to ownership.",
+    "qid": "Q06657"
+   },
+   {
+    "question": "The passage as a whole suggests that the future of coastal cities depends on:",
+    "options": [
+     "Equitable and combined planning",
+     "Ignoring the problem",
+     "Relocation of all residents",
+     "Technology alone"
+    ],
+    "answer": "a",
+    "explanation": "The writer advocates combining hard engineering with softer, fair measures — equitable, combined planning.",
+    "qid": "Q06658"
+   }
+  ]
+ },
+ {
+  "id": "C3",
+  "kind": "comprehension",
+  "title": "The Quiet Triumph of Preventive Medicine",
+  "subject": "english",
+  "topic": "Comprehension sets",
+  "passage": "Modern hospitals command attention and budgets, yet the greatest advances in human health have often been quiet ones. Clean water, routine vaccination, and food safety have saved more lives than the most celebrated surgical wards. Smallpox, once a scourge that killed millions, was erased not by an operating theatre but by a coordinated campaign of vaccination and surveillance that lasted decades.\n\nPreventive medicine suffers, however, from a political handicap: its successes are invisible. When an epidemic does not happen, there is no ceremony to attend, no ribbon to cut. Governments therefore tend to fund the visible — a new trauma centre wins photographs; a vaccination cold chain does not — even when the evidence overwhelmingly favours the latter.\n\nThe lesson for public policy is uncomfortable but clear. A naira spent on prevention usually returns many more in treatment avoided, productivity preserved, and grief averted. Societies that internalise this arithmetic stop confusing the hospital with health itself.",
+  "questions": [
+   {
+    "question": "The main idea of the passage is that:",
+    "options": [
+     "Preventive medicine saves more lives than treatment",
+     "Hospitals are unnecessary",
+     "Smallpox was a minor disease",
+     "Surgery is unimportant"
+    ],
+    "answer": "a",
+    "explanation": "The passage argues that quiet prevention — water, vaccines, food safety — outperforms celebrated treatment.",
+    "qid": "Q06659"
+   },
+   {
+    "question": "The writer states that preventive medicine suffers because its successes are:",
+    "options": [
+     "Too expensive",
+     "Invisible",
+     "Over-publicised",
+     "Unscientific"
+    ],
+    "answer": "b",
+    "explanation": "When an epidemic does not happen, there is no ceremony — the success is invisible, which is politically unattractive.",
+    "qid": "Q06660"
+   },
+   {
+    "question": "Smallpox was eradicated mainly through:",
+    "options": [
+     "A new surgical technique",
+     "Clean water alone",
+     "Vaccination and surveillance",
+     "Hospital construction"
+    ],
+    "answer": "c",
+    "explanation": "The passage credits 'a coordinated campaign of vaccination and surveillance that lasted decades.'",
+    "qid": "Q06661"
+   },
+   {
+    "question": "'Societies... stop confusing the hospital with health itself' means that societies come to see that:",
+    "options": [
+     "Buildings produce health",
+     "Doctors are unimportant",
+     "Hospitals should be closed",
+     "Health is more than treatment facilities"
+    ],
+    "answer": "d",
+    "explanation": "The sentence warns against equating the building (treatment) with the outcome (health).",
+    "qid": "Q06662"
+   },
+   {
+    "question": "The writer's tone towards health policy is:",
+    "options": [
+     "Persuasive and evidence-based",
+     "Dismissive",
+     "Humorous",
+     "Nostalgic"
+    ],
+    "answer": "a",
+    "explanation": "The writer argues from evidence (smallpox, cost arithmetic) for a policy shift — persuasive and evidence-based.",
+    "qid": "Q06663"
+   }
+  ]
+ },
+ {
+  "id": "L1",
+  "kind": "cloze",
+  "title": "Cloze Passage — Cooperative Societies",
+  "subject": "english",
+  "topic": "Cloze tests",
+  "passage": "Cooperative societies have (1)______ an important role in community development across West Africa. By (2)______ small savings from members, they provide loans at rates (3)______ than those of commercial banks. A well-run cooperative does not merely lend money; it teaches members the discipline of (4)______ planning. In many towns, it is the cooperative — (5)______ the government — that first builds a grain store or a health clinic. The movement has faced setbacks, of course: poor record-keeping and (6)______ leadership have destroyed some societies. Yet when members are trained and leaders are held (7)______ account, the results are remarkable. Savings grow, loans are repaid, and the community develops a confidence that no outside donor can supply. It is (8)______ surprise, then, that the most resilient communities are often those (9)______ cooperative traditions are strongest. Development experts now agree that the cooperative model deserves not charity but (10)______ support.",
+  "questions": [
+   {
+    "question": "Choose the option that best fills gap (1).",
+    "options": [
+     "played",
+     "playing",
+     "play",
+     "plays"
+    ],
+    "answer": "a",
+    "explanation": "'Have played' — the present perfect requires the past participle 'played' after 'have'.",
+    "qid": "Q06664"
+   },
+   {
+    "question": "Choose the option that best fills gap (2).",
+    "options": [
+     "pooled",
+     "pooling",
+     "pools",
+     "pool"
+    ],
+    "answer": "b",
+    "explanation": "After the preposition 'by', the gerund 'pooling' (gathering together) is required.",
+    "qid": "Q06665"
+   },
+   {
+    "question": "Choose the option that best fills gap (3).",
+    "options": [
+     "more low",
+     "lowest",
+     "lower",
+     "low"
+    ],
+    "answer": "c",
+    "explanation": "The comparative 'lower than' is required for the comparison with bank rates.",
+    "qid": "Q06666"
+   },
+   {
+    "question": "Choose the option that best fills gap (4).",
+    "options": [
+     "finances",
+     "finance",
+     "financing",
+     "financial"
+    ],
+    "answer": "d",
+    "explanation": "The adjective 'financial' modifies the noun 'planning' — financial planning.",
+    "qid": "Q06667"
+   },
+   {
+    "question": "Choose the option that best fills gap (5).",
+    "options": [
+     "not",
+     "and",
+     "but",
+     "with"
+    ],
+    "answer": "a",
+    "explanation": "'Not the government' — the construction is 'the cooperative — not the government — that...'. The contrast is exclusion.",
+    "qid": "Q06668"
+   },
+   {
+    "question": "Choose the option that best fills gap (6).",
+    "options": [
+     "apt",
+     "inept",
+     "expert",
+     "honest"
+    ],
+    "answer": "b",
+    "explanation": "'Inept' (incompetent) leadership destroys societies — the sentence describes setbacks, so a negative adjective is needed.",
+    "qid": "Q06669"
+   },
+   {
+    "question": "Choose the option that best fills gap (7).",
+    "options": [
+     "for",
+     "on",
+     "to",
+     "at"
+    ],
+    "answer": "c",
+    "explanation": "'Held to account' is the fixed expression — accountable to those one serves.",
+    "qid": "Q06670"
+   },
+   {
+    "question": "Choose the option that best fills gap (8).",
+    "options": [
+     "any",
+     "not",
+     "little",
+     "no"
+    ],
+    "answer": "d",
+    "explanation": "'It is no surprise' is the idiomatic construction.",
+    "qid": "Q06671"
+   },
+   {
+    "question": "Choose the option that best fills gap (9).",
+    "options": [
+     "whose",
+     "which",
+     "who",
+     "whom"
+    ],
+    "answer": "a",
+    "explanation": "'Whose' shows possession: communities whose traditions are strongest.",
+    "qid": "Q06672"
+   },
+   {
+    "question": "Choose the option that best fills gap (10).",
+    "options": [
+     "sustain",
+     "sustained",
+     "sustaining",
+     "sustains"
+    ],
+    "answer": "b",
+    "explanation": "The adjective 'sustained' (continuous, long-term) modifies 'support'.",
+    "qid": "Q06673"
+   }
+  ]
+ },
+ {
+  "id": "L2",
+  "kind": "cloze",
+  "title": "Cloze Passage — The Library at Midnight",
+  "subject": "english",
+  "topic": "Cloze tests",
+  "passage": "The old library stood at the end of the street, (1)______ its paint peeling but its doors open to all. Every evening, students arrived (2)______ the lamps were lit; some came to read, others merely to escape the heat of crowded homes. The librarian, a woman (3)______ patience was legendary, never turned anyone away. She believed that a library was not a warehouse for books but a workshop for minds. When the municipal council threatened to close the building, it was the students — (4)______ the councillors — who marched to save it. Petitions were (5)______, letters were written, and a local newspaper took up the cause. The council, (6)______ by the strength of public feeling, reversed its decision. Today the building stands (7)______ than ever, its membership has doubled, and a new wing is being built. The lesson is simple: institutions survive not by the grace of budgets (8)______ by the love of those who use them. A community that reads is a community that (9)______, and the library remains the most democratic room in any town — (10)______ to all, owned by all.",
+  "questions": [
+   {
+    "question": "Choose the option that best fills gap (1).",
+    "options": [
+     "with",
+     "and",
+     "but",
+     "for"
+    ],
+    "answer": "a",
+    "explanation": "'With its paint peeling' is the absolute construction describing condition; the contrast 'but its doors open' follows.",
+    "qid": "Q06664"
+   },
+   {
+    "question": "Choose the option that best fills gap (2).",
+    "options": [
+     "after",
+     "before",
+     "until",
+     "unless"
+    ],
+    "answer": "b",
+    "explanation": "They arrived before the lamps were lit — early, in anticipation.",
+    "qid": "Q06665"
+   },
+   {
+    "question": "Choose the option that best fills gap (3).",
+    "options": [
+     "who",
+     "which",
+     "whose",
+     "whom"
+    ],
+    "answer": "c",
+    "explanation": "'Whose' shows possession: a woman whose patience was legendary.",
+    "qid": "Q06666"
+   },
+   {
+    "question": "Choose the option that best fills gap (4).",
+    "options": [
+     "or",
+     "and",
+     "but",
+     "not"
+    ],
+    "answer": "d",
+    "explanation": "'The students — not the councillors — who marched': the contrast excludes the councillors.",
+    "qid": "Q06667"
+   },
+   {
+    "question": "Choose the option that best fills gap (5).",
+    "options": [
+     "signed",
+     "signing",
+     "signs",
+     "sign"
+    ],
+    "answer": "a",
+    "explanation": "The passive voice needs the past participle: petitions were signed.",
+    "qid": "Q06668"
+   },
+   {
+    "question": "Choose the option that best fills gap (6).",
+    "options": [
+     "moving",
+     "moved",
+     "moves",
+     "move"
+    ],
+    "answer": "b",
+    "explanation": "Moved (past participle) — the council was moved by public feeling.",
+    "qid": "Q06669"
+   },
+   {
+    "question": "Choose the option that best fills gap (7).",
+    "options": [
+     "strongest",
+     "strong",
+     "stronger",
+     "more strong"
+    ],
+    "answer": "c",
+    "explanation": "'Than ever' requires the comparative: stronger than ever.",
+    "qid": "Q06670"
+   },
+   {
+    "question": "Choose the option that best fills gap (8).",
+    "options": [
+     "so",
+     "and",
+     "or",
+     "but"
+    ],
+    "answer": "d",
+    "explanation": "'Not by the grace of budgets but by the love' — 'not... but...' pairs correctly.",
+    "qid": "Q06671"
+   },
+   {
+    "question": "Choose the option that best fills gap (9).",
+    "options": [
+     "grows",
+     "grow",
+     "growing",
+     "grew"
+    ],
+    "answer": "a",
+    "explanation": "Singular subject 'a community that reads' takes the singular verb 'grows'.",
+    "qid": "Q06672"
+   },
+   {
+    "question": "Choose the option that best fills gap (10).",
+    "options": [
+     "opened",
+     "open",
+     "opening",
+     "opens"
+    ],
+    "answer": "b",
+    "explanation": "'Open to all' is the adjective complement after 'a room... open to all'.",
+    "qid": "Q06673"
+   }
+  ]
+ }
+]

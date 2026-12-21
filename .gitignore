@@ -1,0 +1,26 @@
+# Local Python/runtime artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local user state — provision persistent Postgres in production instead
+data/attempts.db
+*.sqlite
+*.sqlite3
+
+# Source/reference downloads used to build the question bank; not needed at runtime
+data/raw/
+
+# Duplicated, generated single-file offline export (ship only when explicitly needed)
+dist/
+netlify/index.html
+jamb-dominance-offline.html
+
+# Local deployment/tooling state
+.netlify/
+.vercel/
+node_modules/

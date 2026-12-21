@@ -1,0 +1,6886 @@
+{
+ "0ed0c886814ba182": {
+  "options": [
+   "Basic Oxide",
+   "Acidic Oxide",
+   "Amphoteric Oxide",
+   "Neutral Oxide"
+  ],
+  "answer": "c",
+  "explanation": "Zinc oxide reacts with both acids and bases: an amphoteric oxide."
+ },
+ "25bcf1a0e0a1e990": {
+  "options": [
+   "both processes are exothermic",
+   "both processes are endothermic",
+   "the dissolution of metallic sodium is endothermic",
+   "the dissolution of metallic sodium is exothermic"
+  ],
+  "answer": "d",
+  "explanation": "Sodium metal reacting with water is strongly exothermic (NaCl dissolving is slightly endothermic)."
+ },
+ "901fab81188727c8": {
+  "options": [
+   "Atomic Weights",
+   "Molecular Weights",
+   "Atomic Numbers",
+   "Atomic Masses"
+  ],
+  "answer": "c",
+  "explanation": "The periodic table arranges elements by increasing atomic number."
+ },
+ "d542e318b3b7bc1d": {
+  "options": [
+   "5cm3",
+   "10cm3",
+   "25cm3",
+   "50cm3"
+  ],
+  "answer": "d",
+  "explanation": "10 cm^3 of 1.25 M H2SO4 = 12.5 mmol, needing 25 mmol NaOH = 50 cm^3 of 0.5 M."
+ },
+ "4900b65c7e72ac9e": {
+  "options": [
+   "distillation",
+   "sublimation",
+   "evaporation",
+   "decomposition"
+  ],
+  "answer": "b",
+  "explanation": "The syllabus describes NH4Cl's vaporisation and re-deposition on the cooler part as sublimation (chemically it is decomposition into NH3 and HCl then recombination)."
+ },
+ "3787f8df000a1378": {
+  "options": [
+   "P will form an electrovalent bond with R",
+   "Q will form a covalent bond with S",
+   "R will form an electrovalent bond with S",
+   "Q will form an electrovalent bond with S"
+  ],
+  "answer": "d",
+  "explanation": "Q (11 = Na, a metal) and S (17 = Cl, a non-metal) form an ionic (electrovalent) bond."
+ },
+ "265c0f78fc4b6d73": {
+  "options": [
+   "law of multiple proportions",
+   "law of chemical proportions",
+   "law of simple proportions",
+   "law of definite proportions"
+  ],
+  "answer": "a",
+  "explanation": "One element combining with another in several ratios illustrates the law of multiple proportions."
+ },
+ "f0bea5932fe30022": {
+  "options": [
+   "+1",
+   "+2",
+   "+3",
+   "+5"
+  ],
+  "answer": "d",
+  "explanation": "In KClO3: +1 + x + 3(-2) = 0, so chlorine is +5."
+ },
+ "4837973c8bc128eb": {
+  "options": [
+   "nitrogen and carbondioxide",
+   "the rare gases",
+   "nitrogen and oxygen",
+   "nitrogen and the rare gases"
+  ],
+  "answer": "d",
+  "explanation": "Alkaline pyrogallol removes O2 and quicklime removes CO2/water vapour, leaving nitrogen and the rare gases."
+ },
+ "32b4d43c52a97cf5": {
+  "options": [
+   "disintegration",
+   "polymerization",
+   "cracking",
+   "distillation"
+  ],
+  "answer": "c",
+  "explanation": "Breaking large hydrocarbons into smaller ones with heat and a catalyst is cracking."
+ },
+ "7046cd5b5a0cfdf3": {
+  "options": [
+   "all the nitrates decompose to their oxides",
+   "the nitrate of magnesium gives the nitrite and oxygen",
+   "the nitrates of magnesium and iron give the oxides",
+   "the nitrate of iron gives the nitrite and oxygen"
+  ],
+  "answer": "c",
+  "explanation": "Mg and Fe nitrates decompose to their oxides (KNO3 gives the nitrite and oxygen)."
+ },
+ "2ee8f05cb955031b": {
+  "options": [
+   "Sodium",
+   "Magnesium",
+   "Iron",
+   "Copper"
+  ],
+  "answer": "d",
+  "explanation": "Copper lies below hydrogen and cannot displace it from water or steam."
+ },
+ "5adb57b87c75148f": {
+  "options": [
+   "the litmus turns blue but no gas is evolved",
+   "the litmus turns blue and oxygen is evolved",
+   "the litmus turns red and oxygen is evolved",
+   "the litmus turns red and then becomes colourless"
+  ],
+  "answer": "c",
+  "explanation": "At the anode, OH- discharges as oxygen and the compartment turns acidic, reddening litmus."
+ },
+ "b85b0cfb173f6f7c": {
+  "options": [
+   "saponification",
+   "dehydration",
+   "esterification",
+   "hydrolysis"
+  ],
+  "answer": "c",
+  "explanation": "Acid + alcohol with an acid catalyst gives an ester: esterification."
+ },
+ "42e5a62fe97108d5": {
+  "options": [
+   "acetic acid and ethene",
+   "methanoic acid and ethene",
+   "ethanol and ethene",
+   "acetic acid and ethylene"
+  ],
+  "answer": "a",
+  "explanation": "CH3COOH is (ethanoic/acetic) acid and CH2=CH2 is ethene; acetic acid is an accepted IUPAC-retained name."
+ },
+ "f70b5a7d3f9c062e": {
+  "options": [
+   "9.3 sec",
+   "14 sec",
+   "21 sec",
+   "28 sec"
+  ],
+  "answer": "c",
+  "explanation": "t proportional to V x sqrt(d): (60/30) x sqrt(36/16) = 3, so t = 7 x 3 = 21 s."
+ },
+ "d020c289ebf85e39": {
+  "options": [
+   "CaCO3(s) -> CaO(s) + CO2(g)",
+   "C(s) + O2(g) -> CO2(g)",
+   "3Fe(s) + 2O2(g) -> Fe3O4(s)",
+   "SiO2(s) + CaO(s) -> CaSiO3(s)"
+  ],
+  "answer": "c",
+  "explanation": "Iron is produced by reduction in the blast furnace - iron metal is never burned in oxygen there, so this reaction does not occur."
+ },
+ "306a42a0b3e4ab57": {
+  "options": [
+   "C3H8",
+   "C5H12",
+   "C7H16",
+   "C24H48"
+  ],
+  "answer": "d",
+  "explanation": "Alkanes follow CnH(2n+2); C24H48 has the alkene formula."
+ },
+ "6b01256b13ca6e5e": {
+  "options": [
+   "ionic bond",
+   "electrovalent bond",
+   "covalent bond",
+   "co-ordinate bond"
+  ],
+  "answer": "d",
+  "explanation": "NH3 donates its lone pair to H+: a co-ordinate (dative) bond."
+ },
+ "9d7a11f0d56c1ee2": {
+  "options": [
+   "protons only",
+   "neutrons only",
+   "protons and neutrons",
+   "protons and electrons"
+  ],
+  "answer": "c",
+  "explanation": "The nucleus holds protons and neutrons."
+ },
+ "143f53d2d4764bcb": {
+  "options": [
+   "the temperature at which its vapour pressure equals the atmospheric pressure",
+   "the temperature at which bubbles begin to form",
+   "the temperature at which the rate of condensation of vapour equals the rate of vaporisation of the liquid",
+   "the temperature at which the space above the liquid is saturated"
+  ],
+  "answer": "a",
+  "explanation": "The normal boiling point is where the liquid's vapour pressure equals standard atmospheric pressure."
+ },
+ "0563c8cf68ca4d94": {
+  "options": [
+   "Na2CO3.10H2O",
+   "NaNO3",
+   "CuSO4",
+   "CaCl2"
+  ],
+  "answer": "d",
+  "explanation": "Calcium chloride is deliquescent - it absorbs water from air and dissolves."
+ },
+ "a6e2eff9e7dd7d2a": {
+  "options": [
+   "both zinc and copper are metals",
+   "the sulphate radical and the zinc ion are divalent",
+   "zinc is more electropositive than copper",
+   "zinc is a reducing agent"
+  ],
+  "answer": "c",
+  "explanation": "Zinc displaces copper because it is more electropositive; colourless ZnSO4 remains."
+ },
+ "86de2d705e5b8e38": {
+  "options": [
+   "barium chloride solution",
+   "dilute hydrochloric acid",
+   "lead nitrate solution",
+   "sodium hydroxide solution"
+  ],
+  "answer": "c",
+  "explanation": "Lead nitrate gives a black ppt with sulphide (unique) while carbonate and sulphate give white precipitates - it identifies just the sulphide."
+ },
+ "64abc4a7f9e94843": {
+  "options": [
+   "Fe2+",
+   "Cl2",
+   "Fe3+",
+   "Cl-"
+  ],
+  "answer": "b",
+  "explanation": "Cl2 gains electrons (reduced to Cl-), so it is the oxidising agent."
+ },
+ "c3df5db5b0b7e025": {
+  "options": [
+   "potassium nitrate",
+   "sand",
+   "lead nitrate",
+   "sugar (glucose)"
+  ],
+  "answer": "b",
+  "explanation": "Sand is insoluble - filtering the aqueous mixture gives pure sand."
+ },
+ "fcf1c7699299a2cc": {
+  "options": [
+   "in the beaker",
+   "in the conical flask",
+   "in a burette",
+   "in the standard flask"
+  ],
+  "answer": "b",
+  "explanation": "In the standard arrangement the base sits in the conical flask and the acid runs from the burette."
+ },
+ "35f54937ec1f2591": {
+  "options": [
+   "Methyl methanoate and ethene",
+   "Metanoic acid and ethyne",
+   "Ethyl methanoate and ethyne",
+   "Methyl methanoate and ethyne"
+  ],
+  "answer": "d",
+  "explanation": "H-CO2CH3 is methyl methanoate (an ester) and CH=CH is ethyne."
+ },
+ "3b3c07f4aa25a981": {
+  "options": [
+   "fractional distillation",
+   "filtration followed by distillation",
+   "neutralization with sodium hydroxide followed by distillation",
+   "esterification with ethanol followed by distillation"
+  ],
+  "answer": "c",
+  "explanation": "With nearly equal boiling points the acid cannot be distilled from water; neutralising it leaves a non-volatile salt so distillation gives pure water."
+ },
+ "a0d83060fcb045df": {
+  "options": [
+   "Na+ ions are discharged at the cathode",
+   "Hydrogen ions are discharged at the cathode",
+   "the concentration of sodium hydroxide increases at the cathode only",
+   "the concentration of sodium hydroxide increases at the anode only"
+  ],
+  "answer": "b",
+  "explanation": "Water's H+ ions discharge at the cathode in preference to Na+."
+ },
+ "1f591f23fc480b7d": {
+  "options": [
+   "50 cm3",
+   "10 cm3",
+   "40 cm3",
+   "30 cm3"
+  ],
+  "answer": "a",
+  "explanation": "20 cm3 O2 reacts with 40 cm3 H2 leaving 10 cm3 H2 plus 40 cm3 steam at 100 C: 50 cm3 total."
+ },
+ "318901737d467998": {
+  "options": [
+   "none of them will decompose",
+   "each of them will decompose to give carbondioxide and the respective oxide",
+   "ammonium carbonate and potassium carbonate will not decompose",
+   "ammonium carbonate will decompose to give carbondioxide, water and ammonia"
+  ],
+  "answer": "d",
+  "explanation": "Ammonium carbonate decomposes to NH3, CO2 and water (K2CO3 does not decompose; CaCO3 gives the oxide and CO2)."
+ },
+ "f80ec57db9058038": {
+  "options": [
+   "the solution will give out chlorine gas and hydrogen chloride gas",
+   "the solution will produce chlorine gas and oxygen",
+   "the solution is decomposed giving out oxygen, hydrogen and chlorine",
+   "the solution will give out oxygen gas leaving behind aqueous hydrochloric acid"
+  ],
+  "answer": "d",
+  "explanation": "Sunlight decomposes chlorine water: 2Cl2 + 2H2O -> 4HCl + O2."
+ },
+ "defb5efd6d348752": {
+  "options": [
+   "66",
+   "33",
+   "10",
+   "30"
+  ],
+  "answer": "d",
+  "explanation": "12 g solute in 40 g water at saturation: (12/40) x 100 = 30 g per 100 g water."
+ },
+ "f8947ff352beae8c": {
+  "options": [
+   "Sulphur and hydrogen",
+   "Hydrogen and oxygen",
+   "Oxygen and Hydrogen",
+   "Sulphur and oxygen"
+  ],
+  "answer": "c",
+  "explanation": "Electrolysis of dilute H2SO4 gives oxygen at the anode and hydrogen at the cathode."
+ },
+ "1908e2fb3576fad7": {
+  "options": [
+   "Manganese dioxide",
+   "Hydrogen peroxide",
+   "Zinc nitrate",
+   "Ammonium nitrate"
+  ],
+  "answer": "d",
+  "explanation": "Ammonium nitrate gives N2O and water on heating - no oxygen gas (the nitrates and peroxide all liberate O2)."
+ },
+ "0541ab0f04b0751f": {
+  "options": [
+   "Cl2 is reduced because it has lost electrons",
+   "Cl2 is reduced because its oxidation number has decreased",
+   "Cl2 is reduced because its molecule is changed to two ions",
+   "Fe2+ is reduced because it has lost electrons"
+  ],
+  "answer": "b",
+  "explanation": "Chlorine's oxidation number falls from 0 to -1: it is reduced."
+ },
+ "8901294d75bef828": {
+  "options": [
+   "a compound which has no water of crystallization",
+   "an oxide whose solution in water has a pH greater than 7",
+   "an oxide whose solution in water has a pH less than 7",
+   "an amphoteric oxide"
+  ],
+  "answer": "c",
+  "explanation": "An acid anhydride is an oxide that dissolves to give an acidic solution."
+ },
+ "352a28e32f358b0c": {
+  "options": [
+   "Z is efflorescent",
+   "Y and Z are efflorescent",
+   "Y and Z are deliquescent",
+   "Y and Z are hygroscopic"
+  ],
+  "answer": "d",
+  "explanation": "Both absorbed atmospheric moisture (hygroscopic); Z took up enough to dissolve (deliquescent)."
+ },
+ "248a6c54f8445b67": {
+  "options": [
+   "an increase in the temperature of a given mass of gas increases the number of gas molecules",
+   "an increase in the pressure of the gas is proportional to the increase in volume",
+   "an increase in the pressure of a gas is proportional to the decrease in volume at constant temperature",
+   "a decrease in the pressure of the gas decreases the number of gas molecules present"
+  ],
+  "answer": "c",
+  "explanation": "Boyle's law: at constant temperature pressure is inversely proportional to volume."
+ },
+ "19e47376eb5d7960": {
+  "options": [
+   "20.20",
+   "11.20",
+   "2.24",
+   "6.20"
+  ],
+  "answer": "b",
+  "explanation": "12.4 g P = 0.4 mol atoms = 0.1 mol P4; needs 0.5 mol O2 = 11.2 L at s.t.p."
+ },
+ "d7cf9f9dba041110": {
+  "options": [
+   "SO2 (g) + FeS (s)",
+   "SO3 (g) + FeS (s)",
+   "SO2 (g) + SO3 (g)",
+   "SO3 (g) + H2S (g)"
+  ],
+  "answer": "c",
+  "explanation": "2FeSO4 -> Fe2O3 + SO2 + SO3 on strong heating."
+ },
+ "b156fb011fb92476": {
+  "options": [
+   "Fractional distillation",
+   "crystallization",
+   "Filtration followed by evaporation",
+   "Evaporation followed by sublimation"
+  ],
+  "answer": "d",
+  "explanation": "Evaporate the mixture to dryness, then heat: the ammonium chloride sublimes away from the sugar."
+ },
+ "9c55a356d314a91d": {
+  "options": [
+   "90cm3",
+   "100cm3",
+   "105cm3",
+   "110cm3"
+  ],
+  "answer": "c",
+  "explanation": "10 cm3 CO uses 5 cm3 O2 and forms 10 cm3 CO2; remaining: 79 N2 + 16 O2 + 10 CO2 = 105 cm3."
+ },
+ "7b53b7e8c2f355b1": {
+  "options": [
+   "XO3",
+   "X2O3",
+   "X3O2",
+   "XO2"
+  ],
+  "answer": "a",
+  "explanation": "1 volume monoatomic X combines with 1.5 volumes O2 = 3 oxygen atoms per X atom: XO3."
+ },
+ "88fda10297c39d2e": {
+  "options": [
+   "2.2 M",
+   "1.1 M",
+   "0.22 M",
+   "0.20 M"
+  ],
+  "answer": "d",
+  "explanation": "2.2 mol in 11 L total = 0.20 M."
+ },
+ "02cabe6e88305f30": {
+  "options": [
+   "have become more energetic",
+   "have become less energetic",
+   "decompose into atoms",
+   "start repelling each other"
+  ],
+  "answer": "d",
+  "explanation": "At very high pressure molecules are so close that intermolecular repulsion makes the ideal-gas law fail."
+ },
+ "edd3716c4332e920": {
+  "options": [
+   "Gases are composed of many elastic particles",
+   "The particles are of negligible size",
+   "The particles are in constant random motion",
+   "The particles are of negligible mass"
+  ],
+  "answer": "d",
+  "explanation": "Kinetic theory assumes negligible volume - not negligible mass; that statement is the exception."
+ },
+ "505871a59b23eafa": {
+  "options": [
+   "dissolve in alkalis",
+   "react violently with hydrogen without heating",
+   "displace each other from solutions of their salts",
+   "are gases"
+  ],
+  "answer": "a",
+  "explanation": "All the halogens react with alkali solutions (disproportionate), so they dissolve in them."
+ },
+ "18da0f1f273b16d2": {
+  "options": [
+   "When exposed to air, it slowly changes to liquid",
+   "its solution in water conducts electricity",
+   "Its solution in water, on evaporation gives a white solid",
+   "Its oxide, when strongly heated, regenerates the element X"
+  ],
+  "answer": "d",
+  "explanation": "Heating potassium oxide cannot regenerate potassium metal - that statement is false (X = K, 19 electrons)."
+ },
+ "861792e0e3040100": {
+  "options": [
+   "All alkali metal salts dissolve with dissociation in water",
+   "Most ionic substances are easily vaporized",
+   "Ionic substances exist only as liquid",
+   "Nitrogen exists in a trivalent state in ammonium salts"
+  ],
+  "answer": "d",
+  "explanation": "Nitrogen in ammonium salts is trivalent (oxidation state -3); 'all' alkali salts dissolve is false (Li2CO3, LiF barely do)."
+ },
+ "943097ffbc7bee5a": {
+  "options": [
+   "acidic with a molarity of 0.50 M H2SO4",
+   "acidic with a molarity of 0.25 M H2SO4",
+   "neutral",
+   "alkaline with a molarity of 0.25 M NaOH"
+  ],
+  "answer": "b",
+  "explanation": "20 mmol H2SO4 (40 mmol H+) neutralises only 20 mmol OH-; 10 mmol H2SO4 remains in 40 cm3 = 0.25 M, acidic."
+ },
+ "52094559b1c10fae": {
+  "options": [
+   "Ethyl ethanoate",
+   "Methyl ethanoate",
+   "Ethyl methyl ketone",
+   "Butanol"
+  ],
+  "answer": "a",
+  "explanation": "Ethanoic acid + ethanol gives ethyl ethanoate (esterification)."
+ },
+ "f25a589261b47924": {
+  "options": [
+   "turn moist red litmus paper blue",
+   "turn lime water milky",
+   "blacken lead acetate paper",
+   "rekindle a glowing splint"
+  ],
+  "answer": "c",
+  "explanation": "FeS + HCl gives H2S, which blackens lead acetate paper."
+ },
+ "653e39b46bb8883a": {
+  "options": [
+   "sodium hydroxide solution",
+   "chlorine water",
+   "pure water",
+   "sodium hypochlorite solution"
+  ],
+  "answer": "d",
+  "explanation": "Stirring lets the anode chlorine react with the cathode's NaOH, forming sodium hypochlorite (bleach)."
+ },
+ "56b4f663f507a087": {
+  "options": [
+   "by downward displacement of air",
+   "by upward displacement of air",
+   "over water",
+   "over mercury"
+  ],
+  "answer": "a",
+  "explanation": "Chlorine is denser than air and soluble in water, so it is collected by downward displacement of air."
+ },
+ "5a7e6be227ec4090": {
+  "options": [
+   "Acids react with some metals, liberating hydrogen",
+   "Acids react with carbonates, liberating carbondioxide",
+   "Acids conduct electricity and are decomposed by the current, liberating hydrogen at the anode",
+   "Acids change the colour of indicators"
+  ],
+  "answer": "c",
+  "explanation": "False: hydrogen is liberated at the CATHODE, not the anode."
+ },
+ "4c71ffd5b7885bc7": {
+  "options": [
+   "sulphur dioxide is reduced to sulphur",
+   "the chlorine is oxidized to hydrochloric acid",
+   "dilute sulphuric acid and hydrochloric acid are produced",
+   "sulphur trioxide is the only product"
+  ],
+  "answer": "c",
+  "explanation": "Cl2 + SO2 + 2H2O -> H2SO4 + 2HCl."
+ },
+ "10a2af1bc68ed4a8": {
+  "options": [
+   "methane",
+   "hydrogen chloride",
+   "hydrogen",
+   "carbondioxide"
+  ],
+  "answer": "d",
+  "explanation": "CO2 extinguishes a splint and gives a white precipitate with barium hydroxide."
+ },
+ "13ae7db55c1ef349": {
+  "options": [
+   "gain of electrons",
+   "loss of electrons",
+   "gain of hydrogen",
+   "loss of oxygen"
+  ],
+  "answer": "b",
+  "explanation": "Oxidation is loss of electrons."
+ },
+ "8f8dd8d4e2f82c10": {
+  "options": [
+   "heating the acid",
+   "bubbling air through the acid",
+   "cooling the acid",
+   "adding a decolorizing agent"
+  ],
+  "answer": "b",
+  "explanation": "Bubbling air sweeps out the dissolved NO2 that causes the brown colour."
+ },
+ "fbd81f3217369f46": {
+  "options": [
+   "Positive ions are discharged at the anode by gaining sufficient electrons to become neutral",
+   "Negative ions are discharged at the anode by gaining sufficient electrons to become neutral",
+   "Positive ions are discharged at the anode by losing sufficient electrons to become neutral",
+   "Nothing happens"
+  ],
+  "answer": "d",
+  "explanation": "At the anode, negative ions are discharged by LOSING electrons to become neutral."
+ },
+ "cc10b630084dd1a0": {
+  "options": [
+   "C2H4",
+   "C4H10",
+   "C3H8",
+   "C2H6"
+  ],
+  "answer": "b",
+  "explanation": "C4H10 has two isomers (butane and 2-methylpropane)."
+ },
+ "6249b571fb266911": {
+  "options": [
+   "different physical but the same chemical properties",
+   "different chemical but the same physical properties",
+   "the same chemical and physical properties",
+   "different atomic structure"
+  ],
+  "answer": "a",
+  "explanation": "Allotropes are physical forms of the same element with the same chemical properties."
+ },
+ "2d53ab9d7fa69cd8": {
+  "options": [
+   "One atom of hydrogen reacts with two atoms of oxygen to give one molecule of water",
+   "Two atoms of hydrogen react with two atoms of oxygen to give two molecules of water",
+   "One molecule of oxygen reacts with one molecule of hydrogen to give two molecules of water",
+   "One molecule of oxygen reacts with two molecules of hydrogen to give two molecules of water"
+  ],
+  "answer": "d",
+  "explanation": "O2 + 2H2 -> 2H2O: one molecule of oxygen with two of hydrogen gives two of water."
+ },
+ "01215c1791b1b318": {
+  "options": [
+   "its density decreases",
+   "it solidifies",
+   "its temperature decreases",
+   "its temperature increases"
+  ],
+  "answer": "d",
+  "explanation": "Compression heats the gas (work done on it)."
+ },
+ "da0ada2cbd0b516d": {
+  "options": [
+   "Phosphorus is a solid mineral",
+   "Phosphorus is obtained by oxidation reaction of phosphate",
+   "Phosphorus exists in two allotropic forms",
+   "Yellow phosphorus ignites when rubbed on a rough surface"
+  ],
+  "answer": "b",
+  "explanation": "False: phosphorus is obtained by REDUCTION of phosphate rock in the electric furnace."
+ },
+ "b62375ff7982f6ed": {
+  "options": [
+   "Na2SO4 + SO2 + O2 + H2O",
+   "Na2SO3 + SO3 + O2 + H2O",
+   "Na2SO4 + SO2 + S + H2O",
+   "Na2SO4 + SO3 + S + H2O"
+  ],
+  "answer": "c",
+  "explanation": "Na2S2O3 + H2SO4 -> Na2SO4 + SO2 + S + H2O (the sulphur precipitate turns the mixture milky)."
+ },
+ "c3d10c3fdc33a8db": {
+  "options": [
+   "CO2 + C -> 2CO",
+   "2Fe2O3 + 3C -> 4Fe + 3CO2",
+   "Fe2O3 + 3C -> 2Fe + 3CO2",
+   "CaO + SiO2 -> CaSiO3"
+  ],
+  "answer": "c",
+  "explanation": "This equation is not balanced and is not a furnace reaction; the real reductions use CO (and the balanced carbon form in option B)."
+ },
+ "f617b5d8f42680a5": {
+  "options": [
+   "20.0 cm3",
+   "26.6 cm3",
+   "30.0 cm3",
+   "36.6 cm3"
+  ],
+  "answer": "b",
+  "explanation": "Concentrated H2SO4 (d = 1.84) is about 18.8 M; 2.0 M x 250 cm3 needs 0.5 mol = 49 g = 26.6 cm3."
+ },
+ "d943cf0911e05854": {
+  "options": [
+   "Substitution",
+   "Polymerization",
+   "Addition",
+   "Saponification"
+  ],
+  "answer": "a",
+  "explanation": "Ethane reacts with halogens by free-radical substitution."
+ },
+ "9749eac89161c9e3": {
+  "options": [
+   "sodium",
+   "chlorine",
+   "hydrogen",
+   "sodium hydroxide"
+  ],
+  "answer": "c",
+  "explanation": "In brine electrolysis H+ (from water) discharges at the cathode as hydrogen."
+ },
+ "d6144d8aa62a26a8": {
+  "options": [
+   "an electron transferred from NH3 to H+",
+   "an electron pair donated by NH3",
+   "an electron pair equally shared",
+   "an electron pair donated by H+"
+  ],
+  "answer": "b",
+  "explanation": "NH3 donates its lone pair to H+: a dative covalent bond."
+ },
+ "e4a594e2ce4ea85c": {
+  "options": [
+   "Ether",
+   "Methane",
+   "Butane",
+   "Ethene"
+  ],
+  "answer": "a",
+  "explanation": "Ether is not a petroleum fraction; methane, butane and ethene are all obtained from petroleum processing."
+ },
+ "1945b00be8dce7f5": {
+  "options": [
+   "cause less nitrogen to be produced in the equilibrium mixture",
+   "cause less nitric oxide to be produced in the equilibrium mixture",
+   "cause more nitric oxide to be produced in the equilibrium mixture",
+   "have no effect"
+  ],
+  "answer": "d",
+  "explanation": "Equal moles of gas on both sides (2 -> 2): total pressure has no effect on the equilibrium position."
+ },
+ "4989f006e1159940": {
+  "options": [
+   "SO2 + 2HNO2 -> H2SO4 + 2NO2",
+   "2SO2 + 2H2O + O2 -> 2H2SO4",
+   "SO2 + 2H2S -> 3S + 2H2O",
+   "K2Cr2O7 + H2SO4 + 3SO2 -> K2SO4 + Cr2(SO4)3 + H2O"
+  ],
+  "answer": "c",
+  "explanation": "Here SO2 is reduced to sulphur by H2S - SO2 acts as the oxidising agent."
+ },
+ "01d1e1a03130773f": {
+  "options": [
+   "six atoms of X will combine with one of Y",
+   "two atoms of X will combine with six of Y",
+   "one atom of X will combine with two of Y",
+   "one atom of X will combine with six of Y"
+  ],
+  "answer": "c",
+  "explanation": "X needs two electrons (group 6) and each Y gives one: XY2."
+ },
+ "10001732c51f0158": {
+  "options": [
+   "CH4",
+   "C2H2",
+   "C2H4",
+   "C2H6"
+  ],
+  "answer": "c",
+  "explanation": "0.07 g in 56 cm3 at s.t.p. gives M = 28; 14.29% H fits C2H4 (4/28)."
+ },
+ "2f5afa95bbc09758": {
+  "options": [
+   "20.5",
+   "21.0",
+   "21.5",
+   "22.0"
+  ],
+  "answer": "c",
+  "explanation": "RAM = (20 x 1 + 22 x 3)/4 = 21.5."
+ },
+ "f898835f8ddf02e4": {
+  "options": [
+   "i and ii",
+   "i and iii",
+   "ii and iii",
+   "ii and iv"
+  ],
+  "answer": "b",
+  "explanation": "36,000 C = 0.373 mol electrons = 0.186 mol Cu deposited AND (with copper electrodes) 0.186 mol dissolved, keeping the Cu2+ concentration constant."
+ },
+ "8aa7420d9965daeb": {
+  "options": [
+   "0.5",
+   "1.0",
+   "2.0",
+   "3.0"
+  ],
+  "answer": "c",
+  "explanation": "8 g Br2 = 0.1 mol; propyne adds 2Br2, needing 0.05 mol = 2.0 g."
+ },
+ "a8375440c53e697f": {
+  "options": [
+   "40 g",
+   "20 g",
+   "10 g",
+   "4 g"
+  ],
+  "answer": "d",
+  "explanation": "500 cm3 of 0.2 M = 0.1 mol NaOH = 4 g."
+ },
+ "7810916634e3d9d6": {
+  "options": [
+   "Decrease in temperature, increase in concentration of the reactants",
+   "Increase in temperature, addition of a catalyst, decrease in the surface area",
+   "Increase in temperature, increase in concentration, addition of a catalyst and increase in the surface area",
+   "Addition of a catalyst and in the absence of light"
+  ],
+  "answer": "c",
+  "explanation": "Higher temperature, concentration, surface area and a catalyst all raise the rate."
+ },
+ "79165c8d6da42ea6": {
+  "options": [
+   "heating the affected parts in order to boil off the petroleum",
+   "mechanically stirring to dissolve the petroleum in water",
+   "pouring organic solvents to dissolve the petroleum",
+   "spraying the water with detergents"
+  ],
+  "answer": "d",
+  "explanation": "Detergent dispersants emulsify the oil slick."
+ },
+ "1fd7dcecc9429d54": {
+  "options": [
+   "Fractional distillation without a dehydrant",
+   "simple distillation with a dehydrant",
+   "fractional distillation with a dehydrant",
+   "column chromatography"
+  ],
+  "answer": "c",
+  "explanation": "Ethanol water forms a 95% azeotrope; fractional distillation with a dehydrant exceeds it."
+ },
+ "7755da57674d534a": {
+  "options": [
+   "10",
+   "7",
+   "5",
+   "2"
+  ],
+  "answer": "d",
+  "explanation": "0.37 g water = 0.0206 mol vs 2.13/208 = 0.0102 mol salt: ratio 2."
+ },
+ "f17641a9b5866b89": {
+  "options": [
+   "5.0 moles dm3",
+   "3.0 moles dm3",
+   "2.5 moles dm3",
+   "1.0 moles dm3"
+  ],
+  "answer": "c",
+  "explanation": "3.06 g KClO3 = 0.025 mol in 10 cm3 = 2.5 mol/dm3."
+ },
+ "c5091acffa5573cb": {
+  "options": [
+   "40 cm3",
+   "20 cm3",
+   "30 cm3",
+   "10 cm3"
+  ],
+  "answer": "d",
+  "explanation": "20 cm3 H2 uses 10 cm3 O2; cooling condenses the steam and CaCl2 dries it - 10 cm3 O2 remains."
+ },
+ "386ebe1785a92bb9": {
+  "options": [
+   "2.24 dm3",
+   "2.24 cm3",
+   "1.12 cm3",
+   "1.12 dm3"
+  ],
+  "answer": "d",
+  "explanation": "3.2 g NH4NO2 = 0.05 mol gives 0.05 mol N2 = 1.12 dm3 at s.t.p."
+ },
+ "b4f6f093eef01ab2": {
+  "options": [
+   "40 g NaOH in 100 g of water",
+   "40 g NaOH in 1000 g of water",
+   "20 g NaOH in 500 cm3 of solution",
+   "20 g NaOH in 1000 g of solution"
+  ],
+  "answer": "c",
+  "explanation": "A molar solution has 1 mol per dm3 of SOLUTION: 20 g (0.5 mol) in 500 cm3 of solution is exactly 1 M."
+ },
+ "f8e987f80528d6d1": {
+  "options": [
+   "C3H6O2N",
+   "C5H6O2N",
+   "(C5H7O2N)1/2",
+   "C5H7O2N"
+  ],
+  "answer": "d",
+  "explanation": "M = 2 x 56.5 = 113; the percentages give C5H7O2N (M = 113)."
+ },
+ "c198c7c8d225e935": {
+  "options": [
+   "N10.00",
+   "N27.00",
+   "N44.44",
+   "N66.67"
+  ],
+  "answer": "d",
+  "explanation": "1 g Mg uses 2/24 F (cost N5 -> N60/F); 10 g Al uses 30/27 = 1.111 F = N66.67."
+ },
+ "4031f3a2c0cd4753": {
+  "options": [
+   "a polymerization reaction",
+   "an isomerization reaction",
+   "an addition reaction",
+   "a substitution reaction"
+  ],
+  "answer": "d",
+  "explanation": "Alkanes react with chlorine in sunlight by free-radical substitution."
+ },
+ "453e37011fc178d5": {
+  "options": [
+   "22.4 dm3",
+   "11.2 dm3",
+   "6.5 dm3",
+   "5.6 dm3"
+  ],
+  "answer": "d",
+  "explanation": "0.25 mol H2SO4 gives 0.25 mol H2 = 5.6 dm3 at s.t.p."
+ },
+ "f25fd22ad8b38fe3": {
+  "options": [
+   "NaGaO3",
+   "Na2Ga(OH)3",
+   "NaGa(OH)3",
+   "NaGa(OH)4"
+  ],
+  "answer": "d",
+  "explanation": "Ga(III) in alkali forms the tetrahydroxogallate ion: NaGa(OH)4."
+ },
+ "deeea76252effe97": {
+  "options": [
+   "Al and Mg",
+   "Zn and Fe",
+   "Zn and Pb",
+   "Au and Hg"
+  ],
+  "answer": "a",
+  "explanation": "The correct order is K, Na, Ca, Mg, Al, Zn ... - Al and Mg must be interchanged."
+ },
+ "d77100bf142fcd59": {
+  "options": [
+   "Adding argon to the system",
+   "Lowering the temperature",
+   "Adding hydrogen to the system",
+   "Increasing the temperature"
+  ],
+  "answer": "a",
+  "explanation": "An inert gas at constant volume changes no partial pressure: no effect on the equilibrium position."
+ },
+ "343da03bc4c539e8": {
+  "options": [
+   "NaOH.H2O",
+   "NaOH.N2",
+   "Na2CO3",
+   "NaHCO3"
+  ],
+  "answer": "c",
+  "explanation": "NaOH absorbs CO2 from air, forming Na2CO3."
+ },
+ "fd2072e4c5a721ae": {
+  "options": [
+   "an alkene",
+   "an alkane",
+   "an alkyne",
+   "tetrachloromethane"
+  ],
+  "answer": "b",
+  "explanation": "X does not decolourise bromine and burns to CO2 (milky lime) and water (blue anhydrous CuSO4): a saturated hydrocarbon - an alkane."
+ },
+ "569620cde4aa0246": {
+  "options": [
+   "Calcium oxide (CaO)",
+   "Sodium oxide (Na2O)",
+   "Copper (II) oxide (CuO)",
+   "Tri-iron tetroxide (Fe3O4)"
+  ],
+  "answer": "b",
+  "explanation": "Sodium burns in air to give sodium PEROXIDE (Na2O2), not Na2O."
+ },
+ "0b6bf7499ee3492c": {
+  "options": [
+   "16",
+   "18",
+   "20",
+   "22"
+  ],
+  "answer": "c",
+  "explanation": "The cation has 18 electrons, so the atom has 20: calcium."
+ },
+ "926fd703c74e08f8": {
+  "options": [
+   "hydrogenation",
+   "condensation",
+   "pyrolysis",
+   "dehydration"
+  ],
+  "answer": "a",
+  "explanation": "Oil is hardened to margarine by catalytic hydrogenation."
+ },
+ "65b4b2b8ab9bbda6": {
+  "options": [
+   "Na+",
+   "Ca2+",
+   "Zn2+",
+   "Pb2+"
+  ],
+  "answer": "d",
+  "explanation": "Pb2+ gives PbCl2 with HCl, Pb(OH)2 soluble in excess NaOH and insoluble in excess ammonia."
+ },
+ "84ac49e2a41cdc47": {
+  "options": [
+   "Fe",
+   "Al",
+   "Zn",
+   "Pb"
+  ],
+  "answer": "b",
+  "explanation": "Aluminium trioxocarbonate(IV) does not exist (Al3+ hydrolyses carbonate); the others form stable carbonates."
+ },
+ "4768c1711478d6e7": {
+  "options": [
+   "i and ii",
+   "i and iii",
+   "ii and iii",
+   "iii and iv"
+  ],
+  "answer": "b",
+  "explanation": "Oxy-ethyne (i) and oxy-hydrogen (iii) flames are both used for welding."
+ },
+ "c5e9a071c679a4c8": {
+  "options": [
+   "nitrogen",
+   "hydrogen",
+   "chlorine",
+   "sulphur"
+  ],
+  "answer": "a",
+  "explanation": "Air dissolved in natural water contains nitrogen alongside oxygen and carbon(IV) oxide."
+ },
+ "a424a2e727eda6b7": {
+  "options": [
+   "(CH3)2CH-CH(CH3)CH2CH3",
+   "(CH3)3C-CH2CH2CH3",
+   "CH3CH2CH2CH2CH2CH2CH3",
+   "CH3(CH2)5CH3"
+  ],
+  "answer": "a",
+  "explanation": "Branching raises the octane rating; 2,3-dimethylbutane is the most branched, best anti-knock of the set."
+ },
+ "04fee68b2a6eaa72": {
+  "options": [
+   "M = It",
+   "M = EQ",
+   "M = E/Q",
+   "M = Q/E"
+  ],
+  "answer": "b",
+  "explanation": "Faraday's first law: M = E x Q, with E the electrochemical equivalent."
+ },
+ "df4c97a14f47dc3e": {
+  "options": [
+   "insoluble sodium compounds",
+   "soluble sodium compounds",
+   "insoluble calcium compounds",
+   "soluble potassium compounds"
+  ],
+  "answer": "b",
+  "explanation": "Hard water is softened with soluble sodium salts such as washing soda (Na2CO3) and Na3PO4."
+ },
+ "e1a5183d9c811227": {
+  "options": [
+   "plotting their solubility curves",
+   "measuring their melting points",
+   "comparing their densities",
+   "noting their colours"
+  ],
+  "answer": "a",
+  "explanation": "Solubility curves plotted on one graph compare solubilities at any temperature."
+ },
+ "c5f41aeca334b103": {
+  "options": [
+   "C3H8O",
+   "C2H6O",
+   "C3H6O",
+   "C4H10O"
+  ],
+  "answer": "a",
+  "explanation": "Moles C:H:O = 5 : 13.3 : 1.67 = 3 : 8 : 1: C3H8O."
+ },
+ "49cfcb859cb39a81": {
+  "options": [
+   "-log [OH-]",
+   "log [H3O+]",
+   "-log [H3O+]",
+   "-log [H2O]"
+  ],
+  "answer": "c",
+  "explanation": "pH = -log [H3O+]."
+ },
+ "88aef2c7986f649f": {
+  "options": [
+   "20.5",
+   "21.0",
+   "21.5",
+   "22.0"
+  ],
+  "answer": "c",
+  "explanation": "RAM = (20 x 1 + 22 x 3)/4 = 21.5."
+ },
+ "87d04ba0e06b155d": {
+  "options": [
+   "+7",
+   "+6",
+   "+5",
+   "+4"
+  ],
+  "answer": "b",
+  "explanation": "In K2Cr2O7 chromium is +6."
+ },
+ "19910c2bf2433f9c": {
+  "options": [
+   "y X + 1 n -> y-1 X",
+   "y X + 1 n -> y+1 X",
+   "y X + 1 n -> y X",
+   "y X + 1 n -> y+2 X"
+  ],
+  "answer": "b",
+  "explanation": "Neutron capture raises the mass number by 1 at unchanged atomic number."
+ },
+ "0a83978d1e30663e": {
+  "options": [
+   "electrovalent with a valency of 1",
+   "electrovalent with a valency of 2",
+   "covalent with a valency of 2",
+   "covalent with a valency of 3"
+  ],
+  "answer": "b",
+  "explanation": "Atomic number 12 is magnesium: electrovalent with valency 2."
+ },
+ "25e15486d4317aa0": {
+  "options": [
+   "y X + 1 n -> y-1 X",
+   "y X + 1 n -> y+1 X",
+   "y X + 1 n -> y X",
+   "y X + 1 n -> y+2 X"
+  ],
+  "answer": "b",
+  "explanation": "Neutron capture raises the mass number by 1 at unchanged atomic number."
+ },
+ "106d8d97b36493d8": {
+  "options": [
+   "the mass of a unit volume of the gas relative to an equal volume of hydrogen",
+   "the mass of a given volume of gas at s.t.p.",
+   "the mass of one mole of the gas",
+   "the density of the gas relative to air"
+  ],
+  "answer": "a",
+  "explanation": "Vapour density compares a unit volume of the gas with the same volume of hydrogen."
+ },
+ "45669e9d1ee668f7": {
+  "options": [
+   "5",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": "c",
+  "explanation": "3p3 holds three unpaired electrons (Hund's rule)."
+ },
+ "a13c5fa886b0f2f0": {
+  "options": [
+   "An increase in temperature and concentration",
+   "A decrease in temperature and concentration",
+   "An increase in temperature and a decrease in concentration",
+   "A decrease in temperature and an increase in concentration"
+  ],
+  "answer": "a",
+  "explanation": "Rising temperature and rising concentration both speed up the reaction."
+ },
+ "e337e11765aaa0ff": {
+  "options": [
+   "sodium dioxonitrate (III) and ammonium chloride",
+   "sodium trioxonitrate (V) and ammonium chloride",
+   "sodium chloride and ammonium trioxonitrate (V)",
+   "sodium chloride and calcium hydroxide"
+  ],
+  "answer": "a",
+  "explanation": "Nitrogen is made by warming ammonium chloride with sodium dioxonitrate(III) solution."
+ },
+ "047ec0c6817a5091": {
+  "options": [
+   "CH2",
+   "CH3",
+   "C2H4",
+   "C2H2"
+  ],
+  "answer": "a",
+  "explanation": "Consecutive alkanes differ by CH2."
+ },
+ "22801694b0993ab1": {
+  "options": [
+   "100\u00b0C",
+   "1\u00b0C",
+   "-4\u00b0C",
+   "-300\u00b0K"
+  ],
+  "answer": "b",
+  "explanation": "Water's anomalous expansion (expansion on cooling below 4 C) occurs between 0 and 4 C - 1 C is the only choice in that range."
+ },
+ "9f8cdd67b7d59c70": {
+  "options": [
+   "exists only when there is relative motion or tendency for motion",
+   "acts so as to oppose the motion",
+   "depends on the normal reaction between the two surfaces",
+   "has all of these characteristics"
+  ],
+  "answer": "d",
+  "explanation": "Friction has all three characteristics listed."
+ },
+ "b8ec4bd979beaf55": {
+  "options": [
+   "838m",
+   "3350m",
+   "670m",
+   "1675m"
+  ],
+  "answer": "d",
+  "explanation": "Distance = speed x time = 335 x 5 = 1675 m."
+ },
+ "d3d54569236f6c31": {
+  "options": [
+   "The water level remains the same",
+   "there is a drop in the level of water due to condensation on its outside",
+   "the water in the glass overflows",
+   "the level of water drops because melted ice occupies less volume"
+  ],
+  "answer": "a",
+  "explanation": "Floating ice displaces exactly its own weight of water, so the level is unchanged when it melts."
+ },
+ "c2cc0d32016b2fd5": {
+  "options": [
+   "i and ii only",
+   "i, ii and iii only",
+   "iii and iv only",
+   "iv and v only"
+  ],
+  "answer": "b",
+  "explanation": "Mercury needs no colouring, is far denser than water and does not wet glass; its vapour pressure is LOW (not high)."
+ },
+ "7c6b3a305afc7e7b": {
+  "options": [
+   "use a beam balance",
+   "use a spring balance",
+   "use a string and pulley",
+   "use none of these methods"
+  ],
+  "answer": "b",
+  "explanation": "A spring balance reads weight directly (a beam balance compares masses)."
+ },
+ "456a34d770410cfe": {
+  "options": [
+   "mass of the solid compared to the mass of an equal volume of water",
+   "weight per unit volume of the solid",
+   "volume per unit mass of the solid",
+   "mass per unit volume of the solid"
+  ],
+  "answer": "d",
+  "explanation": "Density = mass per unit volume."
+ },
+ "703e6a109c954948": {
+  "options": [
+   "36\u00b0F",
+   "68\u00b0F",
+   "11.1\u00b0F",
+   "43.1\u00b0F"
+  ],
+  "answer": "b",
+  "explanation": "F = (20 x 9/5) + 32 = 68\u00b0F."
+ },
+ "9ee7f73bd7d8e179": {
+  "options": [
+   "80 cal",
+   "10 cal",
+   "8 cal",
+   "800 cal"
+  ],
+  "answer": "d",
+  "explanation": "Q = mL = 10 x 80 = 800 cal."
+ },
+ "310fe70bc3dcd19c": {
+  "options": [
+   "0.85 P",
+   "0.86 P",
+   "1.16 P",
+   "2.85 P"
+  ],
+  "answer": "c",
+  "explanation": "Constant volume: P2 = P x 350/300 = 1.16 P."
+ },
+ "53bb59b9014db591": {
+  "options": [
+   "less than R1",
+   "greater than R2",
+   "the sum of R1 and R2",
+   "greater than R1 but less than R2"
+  ],
+  "answer": "a",
+  "explanation": "A parallel combination is always less than the smallest resistor."
+ },
+ "881c4dd282e9418c": {
+  "options": [
+   "a low resistance shunt is connected in parallel",
+   "a low resistance shunt is connected in series",
+   "a high resistance shunt is connected in parallel",
+   "a high resistance shunt is connected in series"
+  ],
+  "answer": "a",
+  "explanation": "An ammeter is a galvanometer with a low-resistance shunt in parallel."
+ },
+ "451c4f9b02e06aa3": {
+  "options": [
+   "field magnet",
+   "commutator",
+   "armature",
+   "slip rings"
+  ],
+  "answer": "b",
+  "explanation": "A commutator belongs to d.c. machines; an a.c. generator uses slip rings."
+ },
+ "4373bbe51f918007": {
+  "options": [
+   "like charges repel each other",
+   "a charged particle is deflected by an electric field",
+   "like charges are arranged on the same line of force",
+   "a positively charged particle can travel in only one direction at any time"
+  ],
+  "answer": "d",
+  "explanation": "The field at a point has a single direction, so a charge there has one direction of travel - lines can never cross."
+ },
+ "37abb5afdab419f0": {
+  "options": [
+   "75cm",
+   "150cm",
+   "37.5cm",
+   "112cm"
+  ],
+  "answer": "b",
+  "explanation": "Fundamental on a string: wavelength = 2L = 150 cm."
+ },
+ "1c7cb098f2b264ac": {
+  "options": [
+   "170ms-1",
+   "136ms-1",
+   "340ms-1",
+   "680ms-1"
+  ],
+  "answer": "c",
+  "explanation": "Echo: v = 2d/t = 2 x 680/4 = 340 m/s."
+ },
+ "82dd569cace97254": {
+  "options": [
+   "red, indigo, infra-red, violet, yellow, green and blue",
+   "red, green, blue, violet, indigo, orange and yellow",
+   "blue, ultra-violet, infra-red, red, yellow, indigo, violet, green and orange",
+   "infra-red and ultra-violet"
+  ],
+  "answer": "b",
+  "explanation": "The visible spectrum is red, orange, yellow, green, blue, indigo, violet - only option B lists exactly those."
+ },
+ "d9f975fa5a7c425a": {
+  "options": [
+   "the index of refraction only",
+   "the angle of incidence as well as the index of refraction",
+   "the angle of incidence only",
+   "the prism angle"
+  ],
+  "answer": "d",
+  "explanation": "Angular dispersion = A(mu_v - mu_r): it is proportional to the refracting (prism) angle."
+ },
+ "65192dc0f4a9a61a": {
+  "options": [
+   "the polished vessel will cool faster because a polished surface is a good radiator",
+   "the black vessel will cool faster because it is a better conductor of heat",
+   "the polished vessel will cool faster because it reflects heat better",
+   "the black vessel will cool faster because a black surface radiates heat faster than a polished one"
+  ],
+  "answer": "d",
+  "explanation": "A black surface is a better radiator, so the blackened vessel cools faster."
+ },
+ "4b2555d554e8eae0": {
+  "options": [
+   "sound waves",
+   "light waves",
+   "x-radiation",
+   "radio waves"
+  ],
+  "answer": "a",
+  "explanation": "Sound is mechanical and needs a medium; the others are electromagnetic."
+ },
+ "07e7e73fa02aa744": {
+  "options": [
+   "6s",
+   "3.6s",
+   "0.17s",
+   "0.61s"
+  ],
+  "answer": "c",
+  "explanation": "T = lambda/v = 60/360 = 0.167 s."
+ },
+ "7fe46b9f5bbf5737": {
+  "options": [
+   "a larger number of turns in the coil",
+   "a thinner suspension with a small torsional control",
+   "a special alloy permanent magnet which gives a high magnetic flux",
+   "a light source with a greater intensity"
+  ],
+  "answer": "d",
+  "explanation": "INCORRECT statement: source intensity does not affect the sensitivity of the optical lever (the others all increase it)."
+ },
+ "c9fa311488d9b47a": {
+  "options": [
+   "the thick tumbler is less likely to crack because it is stronger",
+   "the thick tumbler is less likely to crack because it insulates the heat better",
+   "Both tumblers are equally likely to crack",
+   "the thick tumbler is more likely to crack because uneven expansion persists for a longer time within the thicker glass"
+  ],
+  "answer": "d",
+  "explanation": "Thick glass sustains steeper temperature gradients and uneven expansion for longer - it cracks more easily."
+ },
+ "d6c65252688f7e16": {
+  "options": [
+   "twice the e.m.f of the accumulator",
+   "less than the e.m.f by the potential drop across the resistor",
+   "zero",
+   "the same as the e.m.f."
+  ],
+  "answer": "d",
+  "explanation": "At steady state no current flows, so no voltage is lost across the resistor and the capacitor charges to the full e.m.f."
+ },
+ "ba040d3f4fc4d9a3": {
+  "options": [
+   "proportional to its length",
+   "inversely proportional to the tension within it",
+   "proportional to the amplitude of vibration",
+   "proportional to the square root of the tension within it"
+  ],
+  "answer": "d",
+  "explanation": "f = (1/2L)sqrt(T/mu): frequency is proportional to the square root of the tension."
+ },
+ "bc99fcb1ded83b7d": {
+  "options": [
+   "a little above half of its initial energy",
+   "a little below half of its initial energy",
+   "a half of its initial energy",
+   "a little below its initial energy"
+  ],
+  "answer": "c",
+  "explanation": "At mid-height exactly half the potential energy has become kinetic energy."
+ },
+ "f3b3c3141db2a062": {
+  "options": [
+   "50cm",
+   "20cm",
+   "10cm",
+   "30cm"
+  ],
+  "answer": "a",
+  "explanation": "Moments: 1000 x 20 = 500 x 20 + 200x, giving x = 50 cm."
+ },
+ "70045cac121fc57e": {
+  "options": [
+   "a microphone",
+   "a television camera",
+   "an antenna",
+   "coaxial cables"
+  ],
+  "answer": "c",
+  "explanation": "Electrons oscillate rapidly in the antenna, radiating the carrier waves."
+ },
+ "4fb06e26ea1994c1": {
+  "options": [
+   "100cm",
+   "60cm",
+   "60/7",
+   "None of the above"
+  ],
+  "answer": "d",
+  "explanation": "For a concave lens with m = 1/2: u = -20 cm (the focal length), which is not listed - none of the above."
+ },
+ "d8e064da0bee72c7": {
+  "options": [
+   "atoms are indestructible",
+   "all atoms of a pure substance, or elements are identical",
+   "atoms of different substances have different weights",
+   "all of the above"
+  ],
+  "answer": "c",
+  "explanation": "Only C is true: atoms of different elements have different masses (atoms can be split, and isotopes differ)."
+ },
+ "9953fcf2cdd0c8c7": {
+  "options": [
+   "it consists of two opposite poles - the north and south poles",
+   "the earth's magnetic field has a south pole near the geographical north pole",
+   "the force of attraction and repulsion between poles obeys a law like that for electrostatic charges",
+   "A and C only"
+  ],
+  "answer": "d",
+  "explanation": "Both A and C describe the similarity: two opposite poles and an inverse-square force law."
+ },
+ "d7cd4e6592306971": {
+  "options": [
+   "temperature is a measure of the average kinetic energy of the molecules",
+   "heat is a measure of the total kinetic energy of the molecules in a system",
+   "different materials require different amounts of heat for a given change in temperature",
+   "all of the above"
+  ],
+  "answer": "d",
+  "explanation": "All three statements are correct."
+ },
+ "84d728fe5a523db2": {
+  "options": [
+   "translational",
+   "random",
+   "rotational",
+   "oscillatory"
+  ],
+  "answer": "d",
+  "explanation": "The drum skin vibrates back and forth: oscillatory motion."
+ },
+ "0a588fbb8390480f": {
+  "options": [
+   "potential energy raises the water temperature",
+   "water absorbs latent heat from the atmosphere",
+   "kinetic energy is changed into internal energy",
+   "A and C above"
+  ],
+  "answer": "d",
+  "explanation": "Both descriptions capture the conversion of mechanical energy into internal energy at the bottom."
+ },
+ "06b06e1e435d3af8": {
+  "options": [
+   "boiling point of water is raised",
+   "pressure is constant",
+   "heat is completely trapped",
+   "temperature is evenly distributed"
+  ],
+  "answer": "a",
+  "explanation": "The raised pressure raises water's boiling point, so food cooks at a higher temperature."
+ },
+ "773b6a1f4033f51c": {
+  "options": [
+   "the same size as the object",
+   "laterally inverted",
+   "virtual",
+   "magnified"
+  ],
+  "answer": "d",
+  "explanation": "A plane mirror never magnifies - that statement is NOT true."
+ },
+ "b57d150ebd8ce79e": {
+  "options": [
+   "wave length",
+   "wave crest",
+   "wave trough",
+   "wave front"
+  ],
+  "answer": "d",
+  "explanation": "A surface (line in 2D) of particles in the same phase is a wave front."
+ },
+ "0695635cd1ed5e07": {
+  "options": [
+   "magnetization",
+   "paramagnetism",
+   "diamagnetism",
+   "ferromagnetism"
+  ],
+  "answer": "c",
+  "explanation": "Diamagnetic substances set themselves perpendicular (across) a strong field."
+ },
+ "9e9d6dcb7ef51369": {
+  "options": [
+   "in hospitals to obtain photographs of tissues and bones",
+   "for the treatment of malignant growths like cancer cells",
+   "in detecting fingerprints",
+   "to reveal hidden flaws in metal castings"
+  ],
+  "answer": "c",
+  "explanation": "Incorrect: X-rays are not used to detect fingerprints."
+ },
+ "8ae0106614e9d847": {
+  "options": [
+   "36.87\u00b0",
+   "53.13\u00b0",
+   "90\u00b0",
+   "143.13\u00b0"
+  ],
+  "answer": "b",
+  "explanation": "Heading straight across: still-water speed 16 knots with 12-knot current gives resultant angle arctan(16/12) = 53.13\u00b0 to the flow."
+ },
+ "c51486311d5a2c65": {
+  "options": [
+   "95\u03a9",
+   "110\u03a9",
+   "595\u03a9",
+   "995\u03a9"
+  ],
+  "answer": "d",
+  "explanation": "R_total = 50/0.05 = 1000 \u03a9; multiplier = 1000 - 5 = 995 \u03a9."
+ },
+ "f948d1236a6110eb": {
+  "options": [
+   "is inversely proportional to its centigrade temperature",
+   "is directly proportional to its centigrade temperature",
+   "is directly proportional to its absolute temperature",
+   "remains constant also"
+  ],
+  "answer": "c",
+  "explanation": "Gay-Lussac: at constant volume, pressure is proportional to absolute temperature."
+ },
+ "d04c9d0517ebed92": {
+  "options": [
+   "sound is a longitudinal wave",
+   "sound can be reflected and refracted like light",
+   "sound travels through a vacuum",
+   "sound moves faster in a steel wire than in air"
+  ],
+  "answer": "c",
+  "explanation": "NOT true: sound needs a medium."
+ },
+ "14c697926c9ca9ee": {
+  "options": [
+   "there is only one lens",
+   "the objective lens has a shorter focal length than the eyepiece which is convex",
+   "the objective lens has a longer focal length than the eyepiece",
+   "the objective and the eyepiece are both convex and have the same focal length"
+  ],
+  "answer": "b",
+  "explanation": "A compound microscope uses a short-focal-length objective and a longer-focal-length convex eyepiece."
+ },
+ "23a32062b55e66a5": {
+  "options": [
+   "V2/I",
+   "V1/I",
+   "(V1 + V2)/I",
+   "(V1 - V2)/I"
+  ],
+  "answer": "d",
+  "explanation": "Ir = V1 - V2, so r = (V1 - V2)/I."
+ },
+ "5d32d97f569fe81d": {
+  "options": [
+   "temperature and purity",
+   "temperature and age",
+   "purity and age",
+   "age, purity and temperature"
+  ],
+  "answer": "c",
+  "explanation": "Activity = lambda x N: it depends on how much pure substance remains (purity and age), not temperature."
+ },
+ "967cb1d0337abed4": {
+  "options": [
+   "32\u00b0C",
+   "48\u00b0C",
+   "56\u00b0C",
+   "65\u00b0C"
+  ],
+  "answer": "c",
+  "explanation": "16 cm spans 100 C from 3 cm; 12 cm reads (12-3)/16 x 100 = 56 C."
+ },
+ "c4e7fb15d4d38deb": {
+  "options": [
+   "Archimedes' principle",
+   "Flotation Principle",
+   "Newton's laws",
+   "Pascal's law"
+  ],
+  "answer": "d",
+  "explanation": "Pascal's law: pressure applied to a confined fluid is transmitted equally in all directions."
+ },
+ "4a44aba7dc3b2832": {
+  "options": [
+   "average number per unit volume",
+   "average kinetic energy",
+   "average speed",
+   "average separation"
+  ],
+  "answer": "d",
+  "explanation": "At constant temperature the energies are fixed; expansion increases the mean separation."
+ },
+ "88a8f26d578ff749": {
+  "options": [
+   "velocity",
+   "weight",
+   "electric charge",
+   "momentum"
+  ],
+  "answer": "c",
+  "explanation": "Electric charge has magnitude only - a scalar."
+ },
+ "3f2955f97a8111f0": {
+  "options": [
+   "the car will stop immediately",
+   "the car will stop 30m after hitting the dog",
+   "the car will stop 20m in front of the dog",
+   "the car will stop 5m beyond the dog"
+  ],
+  "answer": "b",
+  "explanation": "Deceleration = 2000/800 = 2.5 m/s2; stopping distance = 20^2/(2 x 2.5) = 80 m - it hits the dog at 50 m and stops 30 m beyond."
+ },
+ "84a059192a57f439": {
+  "options": [
+   "1/2",
+   "8/9",
+   "9/8",
+   "2"
+  ],
+  "answer": "c",
+  "explanation": "water to glass: n = (3/2)/(4/3) = 9/8."
+ },
+ "2316ead0a7e341b5": {
+  "options": [
+   "78.4ms-1",
+   "80ms-1",
+   "39.2ms-1",
+   "27.7ms-1"
+  ],
+  "answer": "d",
+  "explanation": "Fall distance = 39.2 m; v = sqrt(2 x 9.8 x 39.2) = 27.7 m/s."
+ },
+ "550eebf5382fc81b": {
+  "options": [
+   "ripple value",
+   "varying magnetic field",
+   "weaker magnetic field than direct current",
+   "high peak value"
+  ],
+  "answer": "b",
+  "explanation": "A changing magnetic field is what induces the voltage."
+ },
+ "fce603845e238864": {
+  "options": [
+   "1/2",
+   "2/sqrt2",
+   "1/sqrt2",
+   "4"
+  ],
+  "answer": "c",
+  "explanation": "s = at^2/2 with equal s: t is inversely proportional to sqrt(a); a_X = 2a_Y gives t_X/t_Y = 1/sqrt2."
+ },
+ "7d3182f8b5de5ab4": {
+  "options": [
+   "temperature",
+   "volume",
+   "heat content",
+   "temperature and volume"
+  ],
+  "answer": "c",
+  "explanation": "A change of state involves latent heat - a change in heat content at constant temperature."
+ },
+ "4e818e5a9583daf5": {
+  "options": [
+   "an alpha-particle",
+   "a beta-particle",
+   "a gamma-ray",
+   "a neutron"
+  ],
+  "answer": "d",
+  "explanation": "Proton and neutron masses are nearly equal."
+ },
+ "2eac19a1f1db0b77": {
+  "options": [
+   "30cm",
+   "25cm",
+   "20cm",
+   "15cm"
+  ],
+  "answer": "a",
+  "explanation": "Real image, m = 2: 1/10 = 1/30 + 1/15 gives v = 30 cm."
+ },
+ "4ad6e2477d331af3": {
+  "options": [
+   "is opaque",
+   "has high density",
+   "has regular expansion",
+   "has a high thermal conductivity"
+  ],
+  "answer": "d",
+  "explanation": "High thermal conductivity makes the liquid reach the bulb temperature quickly."
+ },
+ "0ef62711f8cfe497": {
+  "options": [
+   "all",
+   "only i and ii",
+   "only iii and iv",
+   "iii, iv and v"
+  ],
+  "answer": "d",
+  "explanation": "T^2 vs l (slope 4pi^2/g), T vs sqrt(l) and log T vs log l (slope 1/2) are all straight lines."
+ },
+ "acec811434af1739": {
+  "options": [
+   "5.15cm",
+   "5.165cm",
+   "5.0cm",
+   "5cm"
+  ],
+  "answer": "a",
+  "explanation": "Vernier callipers read to 0.01 cm - two decimal places: 5.15 cm."
+ },
+ "d773a266989bfe01": {
+  "options": [
+   "increased by 15.0cm Hg",
+   "decreased by 15.0cm Hg",
+   "increased by 22.50cm Hg",
+   "decreased by 22.50cm Hg"
+  ],
+  "answer": "a",
+  "explanation": "P2 = 150 x 330/300 = 165 cmHg: an increase of 15 cmHg."
+ },
+ "bb8490a5b3f601f0": {
+  "options": [
+   "1,750m",
+   "3,500m",
+   "1,400m",
+   "2,800m"
+  ],
+  "answer": "a",
+  "explanation": "depth = vt/2 = 1400 x 2.5/2 = 1750 m."
+ },
+ "8ec37589fa2f8d8d": {
+  "options": [
+   "pipette",
+   "burette",
+   "measuring cylinder",
+   "density bottle"
+  ],
+  "answer": "d",
+  "explanation": "A density bottle measures the volume of powders reliably."
+ },
+ "fb804b157d967cca": {
+  "options": [
+   "there is no upthrust on it when completely immersed",
+   "the upthrust on it when completely immersed is greater than its weight in air",
+   "the upthrust on it when completely immersed is less than its weight in air",
+   "its specific gravity is greater than that of water"
+  ],
+  "answer": "b",
+  "explanation": "Cork floats because its full-immersion upthrust exceeds its weight, so it rises until they balance."
+ },
+ "50b6ac0f45c0df26": {
+  "options": [
+   "45\u00b0",
+   "50\u00b012'",
+   "56\u00b025'",
+   "90\u00b0"
+  ],
+  "answer": "a",
+  "explanation": "sin c = 1/root2: c = 45 degrees."
+ },
+ "f2ed84a97cd06a35": {
+  "options": [
+   "10-2mm",
+   "10-3mm",
+   "10-4mm",
+   "10-5mm"
+  ],
+  "answer": "a",
+  "explanation": "m = ZIt = 0.0003 x 0.5 x 6000 = 0.9 g; t = m/(rho A) approx 10^-3 cm = 10^-2 mm."
+ },
+ "378c02bc6ec47984": {
+  "options": [
+   "x = 0, y = 0, z = 1",
+   "x = 1, y = 0, z = 0",
+   "x = 1, y = 1, z = 1",
+   "x = 1, y = 1, z = -1"
+  ],
+  "answer": "d",
+  "explanation": "The ideal gas law is PV/T = constant: x = 1, y = 1, z = -1."
+ },
+ "5f610c7b123d36e8": {
+  "options": [
+   "beta, beta, alpha",
+   "alpha, gamma, beta",
+   "gamma, alpha, beta",
+   "alpha, alpha, beta"
+  ],
+  "answer": "c",
+  "explanation": "235->235 with no Z change is gamma; 235->231 is alpha; 90->91 is beta: gamma, alpha, beta."
+ },
+ "a58900be3d82a3b5": {
+  "options": [
+   "8",
+   "3",
+   "2",
+   "1/3"
+  ],
+  "answer": "b",
+  "explanation": "Closed tube: successive resonances are f and 3f - ratio 3."
+ },
+ "a93268d01ee6f61a": {
+  "options": [
+   "The force of kinetic friction is less than the force of static friction",
+   "The force of kinetic friction is independent of the areas in contact",
+   "The force of rolling friction is less than sliding friction",
+   "The angle of friction is the angle between the normal reaction and the force of friction"
+  ],
+  "answer": "d",
+  "explanation": "NOT correct: the angle of friction is between the normal reaction and the RESULTANT contact force."
+ },
+ "61870c4c662783d3": {
+  "options": [
+   "acceleration",
+   "mass",
+   "gravity",
+   "weight"
+  ],
+  "answer": "d",
+  "explanation": "Weight is the force with which the earth attracts a body."
+ },
+ "5bf3e0a37860053b": {
+  "options": [
+   "1.5 x 108m/s",
+   "2.0 x 108m/s",
+   "3.0 x 108m/s",
+   "9.0 x 108m/s"
+  ],
+  "answer": "b",
+  "explanation": "v = c/n = 3.0 x 10^8/1.5 = 2.0 x 10^8 m/s."
+ },
+ "a91f5cfb740455e7": {
+  "options": [
+   "380g",
+   "400g",
+   "360g",
+   "180g"
+  ],
+  "answer": "a",
+  "explanation": "Density = 19 g/cm3; mass = 19 x 20 = 380 g (immersion changes apparent weight, not mass)."
+ },
+ "d1574184e0eaf0e0": {
+  "options": [
+   "at a point in a liquid is proportional to the depth",
+   "at any point in a liquid is the same at the same level",
+   "is exerted equally in all directions at any point",
+   "at a particular depth depends on the shape of the vessel"
+  ],
+  "answer": "d",
+  "explanation": "NOT correct: pressure at a depth is independent of the vessel's shape (Pascal's paradox)."
+ },
+ "3cc5bc57b0c38d41": {
+  "options": [
+   "i and ii",
+   "ii and iii",
+   "i and iii",
+   "iv and v"
+  ],
+  "answer": "b",
+  "explanation": "NOT correct: intensity goes as amplitude squared, and beats come from frequency difference - not speed difference."
+ },
+ "af330f1ea9a8a487": {
+  "options": [
+   "25cm3",
+   "50cm3",
+   "100cm3",
+   "200cm3"
+  ],
+  "answer": "a",
+  "explanation": "V2 = V x (1/2) x (1/2) = 25 cm3."
+ },
+ "18608b044e2e36fa": {
+  "options": [
+   "100W",
+   "200W",
+   "250W",
+   "500W"
+  ],
+  "answer": "d",
+  "explanation": "P = mgh/t = 50 x 10 x 5/5 = 500 W."
+ },
+ "253c018755eb8319": {
+  "options": [
+   "source, slit, converging lens, prism, converging lens, screen",
+   "source, slit, diverging lens, prism, diverging lens, screen",
+   "source, converging lens, prism, diverging lens, screen",
+   "source, slit, prism, diverging lens, screen"
+  ],
+  "answer": "a",
+  "explanation": "Slit, collimating converging lens, prism, focusing converging lens, screen gives a pure spectrum."
+ },
+ "acca5e840f141936": {
+  "options": [
+   "1A",
+   "4A",
+   "16A",
+   "36A"
+  ],
+  "answer": "b",
+  "explanation": "Each parallel resistor has 24 V across it: I = 24/6 = 4 A."
+ },
+ "4d1c6a3d149fa3ad": {
+  "options": [
+   "have the same wavelength",
+   "are longitudinal",
+   "cannot be reflected",
+   "can be refracted and diffracted"
+  ],
+  "answer": "d",
+  "explanation": "Both ripples and light show refraction and diffraction."
+ },
+ "9e619310e9105fbb": {
+  "options": [
+   "2 x 10-8m",
+   "2 x 10-9m",
+   "2 x 10-7m",
+   "2.8 x 10-8m"
+  ],
+  "answer": "b",
+  "explanation": "One drop = 5 x 10^-7 kg -> V = 10^-9 m3; t = V/A = 10^-9/0.5 = 2 x 10^-9 m."
+ },
+ "9f8cfc8983b7624e": {
+  "options": [
+   "1.8Jg-1C",
+   "0.6Jg-1C",
+   "0.18Jg-1C",
+   "0.06Jg-1C"
+  ],
+  "answer": "c",
+  "explanation": "I^2Rt = 1800 J = mc(dT) = 1000 x c x 10, so c = 0.18 J/g C."
+ },
+ "0ee6dd6bafaa6855": {
+  "options": [
+   "0.10 ohms",
+   "0.25 ohms",
+   "0.40 ohms",
+   "4.00 ohms"
+  ],
+  "answer": "c",
+  "explanation": "I = 2/4 = 0.5 A; Ir = 2.2 - 2 = 0.2 V gives r = 0.4 ohms."
+ },
+ "cf850d0767a35b60": {
+  "options": [
+   "less than its specific latent heat of fusion",
+   "greater than its specific latent heat of fusion",
+   "equal to its specific latent heat of fusion",
+   "none of the above"
+  ],
+  "answer": "b",
+  "explanation": "Vaporisation always needs far more latent heat than fusion."
+ },
+ "c21890bda8d3cfa1": {
+  "options": [
+   "i only",
+   "ii only",
+   "iii only",
+   "i and ii"
+  ],
+  "answer": "d",
+  "explanation": "Moment of a force and work both have units ML2T-2 (acceleration is LT-2)."
+ },
+ "81b5cb37b114c2e7": {
+  "options": [
+   "260Hz",
+   "252Hz",
+   "248Hz",
+   "264Hz"
+  ],
+  "answer": "b",
+  "explanation": "Loading lowers the fork's frequency: 256 - 4 = 252 Hz."
+ },
+ "9d7c52eab1188d0c": {
+  "options": [
+   "turns into steam",
+   "solidifies into ice pellets",
+   "first condenses into liquid form",
+   "has a relative humidity of fifty percent"
+  ],
+  "answer": "c",
+  "explanation": "The dew point is where atmospheric water vapour first condenses."
+ },
+ "bc446f68cea27ff4": {
+  "options": [
+   "i only",
+   "ii only",
+   "i and ii",
+   "i and iii"
+  ],
+  "answer": "d",
+  "explanation": "Surface tension (i) supports the needle; kerosene lowers the surface tension (iii) so it sinks."
+ },
+ "28a2eca16197b02e": {
+  "options": [
+   "0%",
+   "25%",
+   "75%",
+   "400%"
+  ],
+  "answer": "c",
+  "explanation": "V2 = V x (1/2)/2 = V/4: the volume falls by 75%."
+ },
+ "acb1e36e3b80f131": {
+  "options": [
+   "1/(t - mu)",
+   "t(mu - 1)/mu",
+   "t(1 + 1/mu)",
+   "mu t"
+  ],
+  "answer": "b",
+  "explanation": "Apparent shift = t(1 - 1/mu) = t(mu - 1)/mu."
+ },
+ "6629f20fbff136a5": {
+  "options": [
+   "increasing the cross-sectional area of the coil",
+   "winding the coil on a soft-iron armature so as to decrease the flux",
+   "increasing the speed of rotation",
+   "using low-resistance copper coils"
+  ],
+  "answer": "c",
+  "explanation": "Faraday: emf rises with the rate of rotation."
+ },
+ "055c5240474e5384": {
+  "options": [
+   "Red",
+   "Green",
+   "Yellow",
+   "Black"
+  ],
+  "answer": "d",
+  "explanation": "A red shirt absorbs green light: it appears black."
+ },
+ "4045e8ecb2e58a7e": {
+  "options": [
+   "i only",
+   "ii only",
+   "i and ii",
+   "iii only"
+  ],
+  "answer": "c",
+  "explanation": "NOT true: metals differ in photoelectric yield and most emit poorly in visible/infra-red - only iii is true."
+ },
+ "fd00ed0cf05337f4": {
+  "options": [
+   "5/9 ohms in parallel",
+   "9/5 ohms in series",
+   "45 ohms in parallel",
+   "9/5 ohms in parallel"
+  ],
+  "answer": "a",
+  "explanation": "Shunt = IgRg/(I - Ig) = 0.1 x 5/0.9 = 5/9 ohms in parallel."
+ },
+ "1056dbd59b50f929": {
+  "options": [
+   "Friction",
+   "Tension",
+   "Upthrust",
+   "Impulse"
+  ],
+  "answer": "d",
+  "explanation": "Impulse is force x time (a momentum change), not a force."
+ },
+ "f19e6aae9c43eea9": {
+  "options": [
+   "0.50",
+   "0.60",
+   "1.67",
+   "3.0"
+  ],
+  "answer": "c",
+  "explanation": "P1 = 30 m and P2 = 50 m of water: P2/P1 = 50/30 = 1.67."
+ },
+ "8a14be5abcc5b520": {
+  "options": [
+   "1/6",
+   "1/5",
+   "1/3",
+   "5/6"
+  ],
+  "answer": "a",
+  "explanation": "rho_wood = 2/3 g/cm3; submerged in RD 0.8 liquid = (2/3)/0.8 = 5/6, so 1/6 stands above."
+ },
+ "97fc6752f6f60373": {
+  "options": [
+   "1.503m2",
+   "1.500m2",
+   "1.498m2",
+   "1.497m2"
+  ],
+  "answer": "d",
+  "explanation": "A = A0(1 + 2 alpha dT) = 1.5(1 - 2 x 2.5e-5 x 40) = 1.497 m2."
+ },
+ "d8e3d8470a987626": {
+  "options": [
+   "573\u00b0C",
+   "327\u00b0C",
+   "300\u00b0C",
+   "27\u00b0C"
+  ],
+  "answer": "d",
+  "explanation": "T2 = 200 x (4.5/1.5) x (1/2) = 300 K = 27 C."
+ },
+ "29a970c2e8350a2c": {
+  "options": [
+   "boiling occurs when the saturated vapour pressure equals the external pressure",
+   "both the boiling point and the saturated vapour pressure depend on the external pressure",
+   "the saturated vapour pressure rises with increase in temperature",
+   "it is possible to boil water at a lower temperature than 100 C at high altitude"
+  ],
+  "answer": "b",
+  "explanation": "NOT correct: saturated vapour pressure depends on temperature alone, not on the external pressure."
+ },
+ "706f234571dce463": {
+  "options": [
+   "speed and frequency increase but wavelength stays the same",
+   "speed and wavelength increase but its frequency remains the same",
+   "speed remains the same but frequency and wavelength change",
+   "speed increases but frequency and wavelength decrease"
+  ],
+  "answer": "b",
+  "explanation": "Crossing into water the speed and wavelength rise; frequency is set by the source."
+ },
+ "d19319523b56498e": {
+  "options": [
+   "white light is an electromagnetic wave",
+   "the prism has all the colours of the white light",
+   "white light has undergone total internal reflection in the prism",
+   "different colours of white light travel with different speeds in glass"
+  ],
+  "answer": "d",
+  "explanation": "Dispersion happens because the refractive index differs with colour - different speeds in glass."
+ },
+ "585f781c674dbe83": {
+  "options": [
+   "0.05 ohm",
+   "1.00 ohm",
+   "1.50 ohm",
+   "2.00 ohm"
+  ],
+  "answer": "d",
+  "explanation": "0.15(8 + r) = 0.3(3 + r) gives r = 2 ohms."
+ },
+ "aacd8268c982cc79": {
+  "options": [
+   "i only",
+   "ii only",
+   "ii and iii only",
+   "i, ii and iii"
+  ],
+  "answer": "c",
+  "explanation": "A moving-coil meter works on the force on a current-carrying conductor in a magnetic field - the magnetic effect of the current (not induction)."
+ },
+ "941241819bc359c4": {
+  "options": [
+   "i and ii only",
+   "i and iii only",
+   "ii and iii only",
+   "i, ii, and iii"
+  ],
+  "answer": "a",
+  "explanation": "i and ii are correct; the vacuum prevents conduction AND convection - not convection only."
+ },
+ "09231c03fbe79720": {
+  "options": [
+   "reflection only",
+   "refraction only",
+   "diffraction and interference",
+   "reflection and refraction"
+  ],
+  "answer": "d",
+  "explanation": "The bright image reflects from the front surface; the faint one reflects from the back after refracting through the glass."
+ },
+ "3f6d0c3b7e5fcf93": {
+  "options": [
+   "5.0 x 1016 Hz",
+   "2.0 x 1016 Hz",
+   "5.0 x 1015 Hz",
+   "No correct option"
+  ],
+  "answer": "d",
+  "explanation": "f = E/h = 5.44e-19/6.6e-34 = 8.2 x 10^14 Hz - not among the values, so no correct option."
+ },
+ "923e37c379770fea": {
+  "options": [
+   "0.12 cm3",
+   "4.00 cm3",
+   "1.20 cm3",
+   "no correct option"
+  ],
+  "answer": "d",
+  "explanation": "dV = 3 x 2e-5 x 40 x 60 = 0.144 cm3 - not listed, so no correct option."
+ },
+ "135f836b816ad95a": {
+  "options": [
+   "15 cm",
+   "70 cm",
+   "40 cm",
+   "25 cm"
+  ],
+  "answer": "a",
+  "explanation": "v/u = hi/ho: v = 30 x 20/40 = 15 cm."
+ },
+ "8c31acce1bbddb25": {
+  "options": [
+   "4.13 x 105J",
+   "3.56 x 105J",
+   "3.56 x 104J",
+   "3.56 x 102J"
+  ],
+  "answer": "a",
+  "explanation": "Q = mc dT + mL = 2100 x 30 + 3.5e5 (exam values) = 4.13 x 10^5 J."
+ },
+ "c27e8103b9983fb9": {
+  "options": [
+   "60\u00b0C",
+   "80\u00b0C",
+   "50\u00b0C",
+   "30\u00b0C"
+  ],
+  "answer": "a",
+  "explanation": "Linear scale: (6.0 - 3.0)/(8.0 - 3.0) x 100 = 60 C."
+ },
+ "f5bfa85e875eeec5": {
+  "options": [
+   "12cm",
+   "24cm",
+   "48cm",
+   "108cm"
+  ],
+  "answer": "b",
+  "explanation": "f = 18 cm; real image 3x: v = 3u and 1/18 = 1/u + 1/3u gives u = 24 cm."
+ },
+ "30717e07ccbe8646": {
+  "options": [
+   "depth of water in a vessel",
+   "relative humidity of the air",
+   "relative density of a liquid by floatation",
+   "atmospheric pressure"
+  ],
+  "answer": "c",
+  "explanation": "A hydrometer measures relative density by floating."
+ },
+ "f4d94b3ff527b7e4": {
+  "options": [
+   "Erect",
+   "Laterally inverted",
+   "Same distance from the mirror as the object",
+   "Magnified"
+  ],
+  "answer": "d",
+  "explanation": "A plane-mirror image is never magnified."
+ },
+ "9c480e14b723ff77": {
+  "options": [
+   "white light is an electromagnetic wave",
+   "the prism has all the colours of the white light",
+   "different colours of white light travel with different speeds in glass",
+   "white light undergoes total internal reflection in the prism"
+  ],
+  "answer": "c",
+  "explanation": "Different colours travel at different speeds in glass - that is why the prism disperses them."
+ },
+ "bcd854ed0e63eb13": {
+  "options": [
+   "no charge and a zero potential",
+   "a positive charge and a zero potential",
+   "a negative charge and a zero potential",
+   "a negative charge and a non-zero potential"
+  ],
+  "answer": "c",
+  "explanation": "Earthing with the positive rod in place draws electrons from the ground; removing the finger leaves the sphere negative at zero potential."
+ },
+ "23b2b6190c7520c9": {
+  "options": [
+   "electron",
+   "photon",
+   "proton",
+   "neutron"
+  ],
+  "answer": "d",
+  "explanation": "Slow neutrons induce fission in a reactor."
+ },
+ "5305a7ac83003efc": {
+  "options": [
+   "15sq.cm",
+   "20sq.cm",
+   "13sq.cm",
+   "17sq.cm"
+  ],
+  "answer": "a",
+  "explanation": "Outer rectangle 7 x 9 = 63; picture 48; frame = 15 sq cm."
+ },
+ "715906dbf654dc54": {
+  "options": [
+   "3 2/3",
+   "5 1/4",
+   "6 1/2",
+   "8 1/8"
+  ],
+  "answer": "b",
+  "explanation": "Sum = 3 7/8 + 1 1/3 = 5 5/24; with the opening number reconstructed as 12 1/8, the difference 12 1/8 - 1 2/3 = 10 5/24 exceeds the sum by 5 1/4 (stem partially damaged - noted)."
+ },
+ "4e4fd354a2399c20": {
+  "options": [
+   "223",
+   "2228",
+   "2.235",
+   "0.2229"
+  ],
+  "answer": "a",
+  "explanation": "10^2.3482 = 222.9, i.e. 223."
+ },
+ "0c5aecdfce99e391": {
+  "options": [
+   "75 years",
+   "60 years",
+   "98 years",
+   "80 years"
+  ],
+  "answer": "d",
+  "explanation": "F - 5 = 3(S - 5) and F + S = 110 give F = 80."
+ },
+ "2941e3f05b1af715": {
+  "options": [
+   "1/12",
+   "6/35",
+   "19/300",
+   "7/200"
+  ],
+  "answer": "d",
+  "explanation": "New bill = 0.9 x 1.15 = 1.035: an increase of 35/1000 = 7/200."
+ },
+ "fd08906d1a06d80a": {
+  "options": [
+   "ac + ab + bc + b + c + 1",
+   "ac + ab + a + c + 2",
+   "ab + ac + a + b + 1",
+   "ab + ac + 2a + b + c + 1"
+  ],
+  "answer": "d",
+  "explanation": "a*b = ab + a + b and a diamond b = a + b + 1, so (a*b) diamond (a*c) = ab + ac + 2a + b + c + 1."
+ },
+ "036b95061b0bfc66": {
+  "options": [
+   "8 : 125",
+   "2 : 5",
+   "8 : 25",
+   "4 : 25"
+  ],
+  "answer": "d",
+  "explanation": "Areas go as the square of the linear scale: 2^2 : 5^2 = 4 : 25."
+ },
+ "35d1f3ea4b0a3bef": {
+  "options": [
+   "125",
+   "82",
+   "135",
+   "105"
+  ],
+  "answer": "b",
+  "explanation": "Angles sum to 360: (p+10)+(p-30)+(2p-45)+(p+15) = 5p - 50 = 360, p = 82."
+ },
+ "e176fceb1890196c": {
+  "options": [
+   "x > 1/3",
+   "x < 1/3",
+   "x < 1/4",
+   "x > 9/16"
+  ],
+  "answer": "d",
+  "explanation": "(1/4)^(-1/2) = 2, so 3x - 2 > 1/4 - x, giving x > 9/16."
+ },
+ "86e729fd835477f2": {
+  "options": [
+   "100000",
+   "1000000",
+   "120000",
+   "350000"
+  ],
+  "answer": "a",
+  "explanation": "Cross-section 0.1 m x 1 m at 1 m/min = 0.1 m3/min = 100,000 cm3 per minute."
+ },
+ "3c8d3ac57787c3c3": {
+  "options": [
+   "6 km/h",
+   "8 km/h",
+   "9 km/h",
+   "13 km/h"
+  ],
+  "answer": "b",
+  "explanation": "4/v + 5/(v+2) = 1 gives v^2 - 7v - 8 = 0: v = 8 km/h."
+ },
+ "59101eb7a1f8f42a": {
+  "options": [
+   "30",
+   "45",
+   "60",
+   "105"
+  ],
+  "answer": "b",
+  "explanation": "1 + tan^2 + tan^2 = 3 gives tan^2 = 1: theta = 45."
+ },
+ "a7589f283d1b09f6": {
+  "options": [
+   "two sides in one equal to two in the other",
+   "three sides in one equal to three in the other",
+   "two angles in one equal to two in the other",
+   "one side and the opposite angle equal in both"
+  ],
+  "answer": "b",
+  "explanation": "Equal in all three sides means congruent triangles - hence equal areas (none of the other conditions guarantees it)."
+ },
+ "48f9f50e18279abd": {
+  "options": [
+   "7",
+   "4",
+   "32",
+   "5"
+  ],
+  "answer": "b",
+  "explanation": "25^(x-1) = 5^(2x-2) and 64(5/2)^6 = 2^6 x 5^6/2^6 = 5^6, so 2x - 2 = 6 and x = 4."
+ },
+ "ab888330b7949872": {
+  "options": [
+   "0.5326",
+   "3.4958",
+   "0.4816",
+   "1.3594"
+  ],
+  "answer": "a",
+  "explanation": "ln(7/4) = ln 7.7 - ln 4.4 = 2.0142 - 1.4816 = 0.5326."
+ },
+ "442cd6c448813e8b": {
+  "options": [
+   "a^(2/3)",
+   "a^(-1/3)",
+   "a^2 + 1",
+   "a^(1/3)"
+  ],
+  "answer": "d",
+  "explanation": "Cancel (a - 1/a) with the difference of two squares; the rest simplifies to a^(1/3)."
+ },
+ "fdbbca3625de0f92": {
+  "options": [
+   "root3/2",
+   "-root3/2",
+   "root2/2",
+   "1/2"
+  ],
+  "answer": "d",
+  "explanation": "-1290 + 1440 = 150 degrees; sin 150 = 1/2."
+ },
+ "be6b287fd6e73906": {
+  "options": [
+   "5544m2",
+   "1386m2",
+   "264m2",
+   "693m2"
+  ],
+  "answer": "d",
+  "explanation": "Area = half x 22/7 x 21^2 = 693 m2."
+ },
+ "5dab3bcdbdb958bd": {
+  "options": [
+   "15",
+   "4",
+   "45",
+   "90"
+  ],
+  "answer": "c",
+  "explanation": "101101 base 2 = 32 + 8 + 4 + 1 = 45."
+ },
+ "15e48271d75b42bb": {
+  "options": [
+   "20sq.cm",
+   "100sq.cm",
+   "25sq.cm",
+   "36sq.cm"
+  ],
+  "answer": "c",
+  "explanation": "Perimeter 20 cm gives side 5 cm and area 25 sq cm."
+ },
+ "f6f3af5fec5ccf72": {
+  "options": [
+   "(12 + 4root5 + 7root6 + 6root30)/39",
+   "-(24 + 18root6 + 8root5 + 6root30)/38",
+   "(24 + 3root6 + 8root5 + 6root30)/19",
+   "-(12 + 4root5 + 9root6 + 3root30)/19"
+  ],
+  "answer": "b",
+  "explanation": "Multiplying by (4 + 3root6) gives denominator 16 - 54 = -38 and numerator 24 + 18root6 + 8root5 + 6root30."
+ },
+ "93d0ea191e72acbd": {
+  "options": [
+   "5^(2x+1)",
+   "5^(x+1)",
+   "5^(-5)",
+   "5^2"
+  ],
+  "answer": "c",
+  "explanation": "5^(x + 2(x-1) - 3(x+1)) = 5^(-5)."
+ },
+ "757584ff9e5983dc": {
+  "options": [
+   "44/3 pi cm3",
+   "12 pi cm3",
+   "38/3 pi cm3",
+   "32/33 pi cm3"
+  ],
+  "answer": "a",
+  "explanation": "Cylinder 16pi minus ball 4pi/3 = 44pi/3 cm3 of water."
+ },
+ "556f9f23a68672a9": {
+  "options": [
+   "1/6",
+   "13/20",
+   "11/30",
+   "5/3"
+  ],
+  "answer": "a",
+  "explanation": "29/12 - (15/8)(6/5) = 29/12 - 9/4 = 1/6."
+ },
+ "92c6a3839b13222f": {
+  "options": [
+   "1 2/3",
+   "2",
+   "5",
+   "10"
+  ],
+  "answer": "c",
+  "explanation": "2v/(v+1) = 5/3 gives v = 5 km/h."
+ },
+ "50de2159c25da7e4": {
+  "options": [
+   "x = -4 as a solution also",
+   "3 roots all different",
+   "3 roots with two equal and the third different",
+   "only one root"
+  ],
+  "answer": "c",
+  "explanation": "x^3 - 12x - 16 = (x+2)^2 (x-4): roots -2, -2, 4."
+ },
+ "46325be286393b1a": {
+  "options": [
+   "1",
+   "2",
+   "4",
+   "64"
+  ],
+  "answer": "d",
+  "explanation": "(4^(1/2))^6 = 2^6 = 64."
+ },
+ "27ec21729f4bb36a": {
+  "options": [
+   "24",
+   "18",
+   "12",
+   "8"
+  ],
+  "answer": "b",
+  "explanation": "12 x 9 = 108 man-days; 108/6 = 18 men."
+ },
+ "dc7641bc6ddc3d03": {
+  "options": [
+   "49^a/100",
+   "a/2 + 2",
+   "2a + 2",
+   "2a/2"
+  ],
+  "answer": "c",
+  "explanation": "log7(49^a) = 2a and log10(0.01) = -2, so the value is 2a + 2."
+ },
+ "51644efe8bbbedf0": {
+  "options": [
+   "x = 3, y = 3",
+   "x = 1, y = -3",
+   "x = 4, y = 1",
+   "x = 1, y = -4"
+  ],
+  "answer": "d",
+  "explanation": "y = (x-1)^2 - 4: least value -4 at x = 1."
+ },
+ "f081ba680339e43d": {
+  "options": [
+   "3/4",
+   "4/3",
+   "1/3",
+   "1/2"
+  ],
+  "answer": "d",
+  "explanation": "3^(1/x) = 9 = 3^2, so 1/x = 2 and x = 1/2."
+ },
+ "8bbb7f0353a982d9": {
+  "options": [
+   "205",
+   "647",
+   "2050",
+   "64.7"
+  ],
+  "answer": "a",
+  "explanation": "sqrt(41830) = 204.5, which is 205 to three significant figures."
+ },
+ "895b99acffa33ffc": {
+  "options": [
+   "0.005",
+   "0.0052",
+   "0.00520",
+   "5204"
+  ],
+  "answer": "c",
+  "explanation": "Three significant figures of 0.0052048 is 0.00520."
+ },
+ "4b4b4b9a352b090c": {
+  "options": [
+   "1/4",
+   "5/4",
+   "9/4",
+   "9"
+  ],
+  "answer": "c",
+  "explanation": "(1 + 1/2)^2 = 9/4."
+ },
+ "13e4abdf9ccae514": {
+  "options": [
+   "7",
+   "13",
+   "17",
+   "49"
+  ],
+  "answer": "d",
+  "explanation": "12^4 - 5^4 = 119 x 169 = 7 x 17 x 13^2 - 49 = 7^2 is not a factor."
+ },
+ "34329beb7c93ba2f": {
+  "options": [
+   "13",
+   "7",
+   "19/2",
+   "10"
+  ],
+  "answer": "c",
+  "explanation": "Ordered 4,4,7,9,10,13,14,17: median = (9+10)/2 = 19/2."
+ },
+ "79ac933c936f51cd": {
+  "options": [
+   "2cm",
+   "3cm",
+   "4cm",
+   "6cm"
+  ],
+  "answer": "b",
+  "explanation": "2pi(9) + 2pi(3)h = 36pi gives h = 3 cm."
+ },
+ "889d226fd78cc203": {
+  "options": [
+   "the ratio of the corresponding sides",
+   "the ratio of the squares of corresponding sides",
+   "the ratio of the corresponding heights",
+   "the ratio of bases to heights"
+  ],
+  "answer": "b",
+  "explanation": "Areas of similar figures go as the square of corresponding lengths."
+ },
+ "f9405ac1434b8501": {
+  "options": [
+   "A pair of straight lines parallel to PQ",
+   "The perpendicular bisector of PQ",
+   "An arc of a circle passing through P and Q",
+   "The bisector of angle PXQ"
+  ],
+  "answer": "c",
+  "explanation": "The constant-angle locus is an arc of the circle through P and Q."
+ },
+ "0e2af48ab35f5bea": {
+  "options": [
+   "N216",
+   "N200",
+   "N184",
+   "N100"
+  ],
+  "answer": "c",
+  "explanation": "Woman 40; man 40% of 360 = 144; total 184."
+ },
+ "f7c0e406bd4c2171": {
+  "options": [
+   "6 1/3",
+   "20",
+   "21",
+   "None of the above"
+  ],
+  "answer": "c",
+  "explanation": "y = 45 then z = 4(45)/9 + 1 = 21."
+ },
+ "f2b4ae025ae95e1c": {
+  "options": [
+   "4y + 9y2",
+   "4y - 9y2",
+   "-4y - 9y2",
+   "2y + y2"
+  ],
+  "answer": "b",
+  "explanation": "Cross terms cancel: 4y - 9y^2."
+ },
+ "da4f85322057dfee": {
+  "options": [
+   "x^(-a2)",
+   "x^(b2)",
+   "x^(a2 - b2)",
+   "x^(b2 - a2)"
+  ],
+  "answer": "c",
+  "explanation": "(x^(a-b))^(a+b) = x^(a^2 - b^2)."
+ },
+ "b013abc17349f231": {
+  "options": [
+   "(4, 16)",
+   "(2, 4)",
+   "(4, 1)",
+   "(16, 16)"
+  ],
+  "answer": "a",
+  "explanation": "With u = sqrt(x): u^2 + 2u - 8 = 0 gives u = 2 (x = 4). The listed pair reflects the squared root u = -4 (x = 16, extraneous) - noted."
+ },
+ "8deb6a0f4b028f84": {
+  "options": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": "d",
+  "explanation": "5^x(5 + 1) = 150 gives 5^x = 25: x = 2."
+ },
+ "6dc4dedb7f348100": {
+  "options": [
+   "(3, 2)",
+   "(-3, 2)",
+   "(3, -2)",
+   "(2, 2)"
+  ],
+  "answer": "a",
+  "explanation": "x + y = 5 and 3y - x = 3 give (3, 2): 2^5 = 32 and 3^3 = 27."
+ },
+ "1e492d54332067e5": {
+  "options": [
+   "-1",
+   "x - 1",
+   "1",
+   "3(1 - 5x)"
+  ],
+  "answer": "c",
+  "explanation": "Over the common denominator the numerator reduces to x - 1, so the fraction equals 1/(x+1): the missing numerator is 1."
+ },
+ "147ce681ac8c2cc6": {
+  "options": [
+   "c = 4 and d = -9",
+   "c = -4 and d = 9",
+   "c = -20 and d = -15",
+   "c = 20 and d = -15"
+  ],
+  "answer": "c",
+  "explanation": "f(-1) = 0 and f(-2) = 1 give d - c = 5 and d - 2c = 25: c = -20, d = -15."
+ },
+ "817e47f1950c33b1": {
+  "options": [
+   "4",
+   "6",
+   "8",
+   "9"
+  ],
+  "answer": "c",
+  "explanation": "f(0) needs x = -1: f(0) = 3(1) + 1 + 4 = 8."
+ },
+ "b7df28f63755b3ce": {
+  "options": [
+   "100111 base 2",
+   "110111 base 2",
+   "100101 base 2",
+   "19.5 base 2"
+  ],
+  "answer": "a",
+  "explanation": "39 = 32 + 4 + 2 + 1 = 100111 base 2."
+ },
+ "b9234caabafa2e1c": {
+  "options": [
+   "81",
+   "27",
+   "1/27",
+   "1/81"
+  ],
+  "answer": "a",
+  "explanation": "x = k/t^2 with k = 9; at t = 1/3, x = 81."
+ },
+ "4181f4b4caf64970": {
+  "options": [
+   "pi/2",
+   "pi/4",
+   "pi/6",
+   "pi/12"
+  ],
+  "answer": "b",
+  "explanation": "sin x = cos x gives tan x = 1: x = pi/4."
+ },
+ "a7c9e1f9c98b8475": {
+  "options": [
+   "40r:50t",
+   "44r : 50t",
+   "50r : 44t",
+   "55r:44t"
+  ],
+  "answer": "c",
+  "explanation": "1.25r : 1.1t = 125r : 110t = 50r : 44t."
+ },
+ "678fb6b385ee78c6": {
+  "options": [
+   "29",
+   "26",
+   "24",
+   "23"
+  ],
+  "answer": "b",
+  "explanation": "Ordered middle pair is 26 and 26: median 26."
+ },
+ "b9c99e0761b61123": {
+  "options": [
+   "22/63",
+   "4/11",
+   "15/46",
+   "33/98"
+  ],
+  "answer": "c",
+  "explanation": "15/46 = 0.326 is below 1/3 = 0.333; all the others exceed it."
+ },
+ "c82fcbc5fb7d29e2": {
+  "options": [
+   "9cm",
+   "root65 cm",
+   "7cm",
+   "6.5cm"
+  ],
+  "answer": "c",
+  "explanation": "81 = 16 + 16 + h^2 gives h = 7 cm."
+ },
+ "1f6a24e4c42b5336": {
+  "options": [
+   "8.8415",
+   "12.4127",
+   "124.1265",
+   "114.1265"
+  ],
+  "answer": "b",
+  "explanation": "827.51 x 0.015 = 12.41265, which is 12.4127 to four decimal places."
+ },
+ "f655c2931730c1ec": {
+  "options": [
+   "100pi",
+   "169pi",
+   "69pi",
+   "9pi"
+  ],
+  "answer": "c",
+  "explanation": "pi(13^2 - 10^2) = 69pi."
+ },
+ "d6fd3aafcd56b584": {
+  "options": [
+   "6",
+   "5",
+   "8",
+   "10"
+  ],
+  "answer": "b",
+  "explanation": "The marks sum to 100 over 20 pupils: mean 5."
+ },
+ "46dfb6944b2a0840": {
+  "options": [
+   "6",
+   "5",
+   "7",
+   "8"
+  ],
+  "answer": "c",
+  "explanation": "Weight 7 occurs most often (8 times): mode 7."
+ },
+ "88d47e8c61726199": {
+  "options": [
+   "root(b^2 - a^2)/b",
+   "-a/b",
+   "(b^2 - a^2)/b",
+   "root(b^2 - a^3)"
+  ],
+  "answer": "a",
+  "explanation": "sin(90 - x) = cos x = root(1 - a^2/b^2) = root(b^2 - a^2)/b."
+ },
+ "da55dcab2772a3eb": {
+  "options": [
+   "13years",
+   "13 years 5 months",
+   "13 years 10 months",
+   "11 years"
+  ],
+  "answer": "c",
+  "explanation": "Total age 350 - 84 + 66 = 332 over 24 pupils = 13 years 10 months."
+ },
+ "85fccea557d8cbd9": {
+  "options": [
+   "7 1/2 years",
+   "10 years",
+   "5 years",
+   "14 years"
+  ],
+  "answer": "b",
+  "explanation": "P = 285.20/1.15 = 248; 248(1 + 0.075t) = 434 gives t = 10 years."
+ },
+ "bce33b96dc3bf545": {
+  "options": [
+   "N180.00",
+   "N59.00",
+   "N63.00",
+   "N55.00"
+  ],
+  "answer": "d",
+  "explanation": "Cost price = 45/1.08 = 41.67; 41.67 x 1.32 = N55.00."
+ },
+ "85c79ab33a6419ea": {
+  "options": [
+   "7cm",
+   "12cm",
+   "8cm",
+   "6cm"
+  ],
+  "answer": "a",
+  "explanation": "R = abc/4A = (13 x 13 x 10)/(4 x 60) = 7 cm."
+ },
+ "227e023f8d4dcbf2": {
+  "options": [
+   "0.00012m",
+   "0.000012m",
+   "0.00000012m",
+   "0.000000012m"
+  ],
+  "answer": "b",
+  "explanation": "12,000 micrometres = 0.012 mm = 0.000012 m."
+ },
+ "0cf7ec4cde2c1d33": {
+  "options": [
+   "90",
+   "180",
+   "640",
+   "540"
+  ],
+  "answer": "d",
+  "explanation": "The minute hand turns 360 degrees per hour: 1.5 x 360 = 540."
+ },
+ "85fd624227b0822c": {
+  "options": [
+   "2root2 - root3",
+   "3(root6 - 1)",
+   "root6 - 3",
+   "-1/2"
+  ],
+  "answer": "b",
+  "explanation": "Rationalising both fractions gives (root6 + 2) - (5 - 2root6) = 3(root6 - 1)."
+ },
+ "f616341dbfe10725": {
+  "options": [
+   "x = -1 or 3",
+   "x = 1 or 3",
+   "x = 1 or -5",
+   "x = -1 or -3"
+  ],
+  "answer": "c",
+  "explanation": "(x+1)(x+3) = 8 gives x^2 + 4x - 5 = 0: x = 1 or -5."
+ },
+ "e9ab755e28a0d766": {
+  "options": [
+   "1.5cm",
+   "2.5cm",
+   "3cm",
+   "4cm"
+  ],
+  "answer": "a",
+  "explanation": "Angle bisector theorem: XW:WZ = 3:7, so XW = (3/10) x 5 = 1.5 cm."
+ },
+ "19a179cbfb84fd80": {
+  "options": [
+   "8",
+   "root65",
+   "3",
+   "1"
+  ],
+  "answer": "d",
+  "explanation": "log2 y = 3 - log2(4^1.5) = 3 - 3 = 0: y = 1."
+ },
+ "a00bb2666a216e22": {
+  "options": [
+   "-1.3010",
+   "-0.6990",
+   "0.6990",
+   "0.02"
+  ],
+  "answer": "b",
+  "explanation": "x = log 0.2 = -log 5 = -(1 - 0.3010) = -0.6990."
+ },
+ "32845b1648d7d34f": {
+  "options": [
+   "51 3/7 km/h",
+   "72km/h",
+   "37 1/2 km/h",
+   "75km/h"
+  ],
+  "answer": "b",
+  "explanation": "X takes 2 h 35 min: 150/2.0833 = 72 km/h.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "c0ee48ad3d349941": {
+  "options": [
+   "10011",
+   "111011",
+   "11001",
+   "110011"
+  ],
+  "answer": "c",
+  "explanation": "25 = 16 + 8 + 1 = 11001 base 2.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "5a978b2a6829d9cd": {
+  "options": [
+   "77.80",
+   "778.0",
+   "7.870",
+   "88.70"
+  ],
+  "answer": "a",
+  "explanation": "6.3e5/8.1e3 = 77.78 = 77.8 (3 s.f.).",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "9c3edac2dd6965b7": {
+  "options": [
+   "1.0622",
+   "0.1328",
+   "0.3218",
+   "2.0132"
+  ],
+  "answer": "b",
+  "explanation": "t = (-7 + root65)/8 = 0.1328.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "0aa6b106be906a13": {
+  "options": [
+   "25cm",
+   "18cm",
+   "15cm",
+   "27cm"
+  ],
+  "answer": "c",
+  "explanation": "w(w+6) = 135 gives w = 9 and length 15 cm."
+ },
+ "80a23b071bf93bfd": {
+  "options": [
+   "12.25kg",
+   "8.75kg",
+   "15.75kg",
+   "8.25kg"
+  ],
+  "answer": "b",
+  "explanation": "Sugar:flour = 5:9; sugar = 24.5 x 5/14 = 8.75 kg.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "5d6e492fdb3e7edd": {
+  "options": [
+   "50/56",
+   "23/28",
+   "27/28",
+   "48/56"
+  ],
+  "answer": "a",
+  "explanation": "69/28 - 44/28 = 25/28 = 50/56.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "3332421470810afd": {
+  "options": [
+   "36",
+   "72",
+   "120",
+   "360"
+  ],
+  "answer": "b",
+  "explanation": "Exterior angle of a regular pentagon = 360/5 = 72.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "4ab3c7aa71313568": {
+  "options": [
+   "(1/3)(root5 - root2)",
+   "root2/3 + root5/5",
+   "root2 - root5",
+   "(1/3)(root2 - root5)"
+  ],
+  "answer": "a",
+  "explanation": "Multiplying by (root5 - root2) gives (root5 - root2)/(5 - 2) = (root5 - root2)/3."
+ },
+ "a599aa0eef17567c": {
+  "options": [
+   "1 3/4",
+   "-1",
+   "1 3/10",
+   "1"
+  ],
+  "answer": "d",
+  "explanation": "3 - 2 x 5/4 + 1/2 = 3 - 2.5 + 0.5 = 1.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "ec44b25495bc7876": {
+  "options": [
+   "N392.49",
+   "N56.70",
+   "N113.40",
+   "N56.07"
+  ],
+  "answer": "d",
+  "explanation": "Smallest share = 560.70 x 1/10 = N56.07."
+ },
+ "949f9495a547c3e6": {
+  "options": [
+   "3y - x = 14; x - 2y = 6",
+   "3y - x = 0; 2y - x = 0",
+   "3y - x = 7; x - 2y = 6",
+   "y - 2x = 6; 3y - x = 7"
+  ],
+  "answer": "a",
+  "explanation": "x - 7 = 3(y - 7) gives 3y - x = 14; y + 6 = (x + 6)/2 gives x - 2y = 6.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "70c1dac8da8e568b": {
+  "options": [
+   "y = x3 and y = 3x2 + x - 28",
+   "y = x3 + 3x2 + 4x + 4 and y = 28/x",
+   "y = x2 + 3x + 4 and y = 28/x",
+   "y = x2 + 3x + 4 and y = 28x"
+  ],
+  "answer": "c",
+  "explanation": "Divide x^3 + 3x^2 + 4x = 28 by x: intersect y = x^2 + 3x + 4 with y = 28/x."
+ },
+ "d3680c4205962e3a": {
+  "options": [
+   "2x(1 + y) = 3",
+   "2x - x(1 + y) = 8",
+   "x^2 = 8(1 + y)",
+   "x^2 - (1 + y)^2 = 8"
+  ],
+  "answer": "c",
+  "explanation": "2log2 x - log2(1+y) = 3 gives log2(x^2/(1+y)) = 3, so x^2 = 8(1+y)."
+ },
+ "9097c9bc5af9a36f": {
+  "options": [
+   "3y + 2x - 7 = 0",
+   "9y + 6x + 17 = 0",
+   "24y + 16x + 19 = 0",
+   "15y + 10x - 13 = 0"
+  ],
+  "answer": "d",
+  "explanation": "3y - 2x + 7 = 0 has slope +2/3 - not parallel to the line of slope -2/3."
+ },
+ "94d245124090ca67": {
+  "options": [
+   "25%",
+   "20%",
+   "80%",
+   "30%"
+  ],
+  "answer": "b",
+  "explanation": "Loss 30 on 150 = 20%."
+ },
+ "089476610c8abac9": {
+  "options": [
+   "117.5",
+   "117",
+   "116",
+   "113"
+  ],
+  "answer": "b",
+  "explanation": "Ordered 110,113,113,116,117,118,118,119,127: median = fifth = 117.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "f6dbe5efce1b97e8": {
+  "options": [
+   "8",
+   "40",
+   "7",
+   "32"
+  ],
+  "answer": "b",
+  "explanation": "f(1) needs x = 3: 27 + 12 + 1 = 40."
+ },
+ "878e75c0412345f5": {
+  "options": [
+   "4:105",
+   "7:15",
+   "20:21",
+   "3:20"
+  ],
+  "answer": "b",
+  "explanation": "p:q = 2:3 and q:r = 7:10 give p:r = 7:15."
+ },
+ "307f59c9733faa46": {
+  "options": [
+   "M2467",
+   "M2427",
+   "M2367",
+   "M3417"
+  ],
+  "answer": "d",
+  "explanation": "4 x 56(base7 = 41) + 3 x 4 = 176 = 341 in base 7."
+ },
+ "127c488108b364eb": {
+  "options": [
+   "1, -2",
+   "-1, 2",
+   "2, 3",
+   "-2, -3"
+  ],
+  "answer": "a",
+  "explanation": "x^2 + x - 2 = (x+2)(x-1): undefined at x = 1 and x = -2."
+ },
+ "609564604ee0d1b5": {
+  "options": [
+   "7.8 x 10-5",
+   "4.68 x 106",
+   "7,800,000",
+   "7.80 x 105"
+  ],
+  "answer": "b",
+  "explanation": "130 km/s = 130,000 m/s x 3600 = 4.68 x 10^8 m/h (value shown as 4.68 x 10^6 in the damaged option - corrected)."
+ },
+ "0c9b410ba3e90111": {
+  "options": [
+   "12",
+   "11",
+   "10",
+   "6"
+  ],
+  "answer": "c",
+  "explanation": "Exterior angle 180 - 144 = 36; n = 360/36 = 10."
+ },
+ "b584ee1a67f0e860": {
+  "options": [
+   "N220.00",
+   "N222.00",
+   "N201.40",
+   "N180.80"
+  ],
+  "answer": "b",
+  "explanation": "Spent 39 + 160 + 2.40 = 201.40 and returned with 20.60: left home with N222.00."
+ },
+ "f4fe6e6c54e5f28b": {
+  "options": [
+   "58 sq.cm",
+   "34 sq.cm",
+   "77 sq.cm",
+   "66 sq.cm"
+  ],
+  "answer": "d",
+  "explanation": "Slant height 6; base radius = 22/(2 x 22/7) = 3.5; curved area = pi x 3.5 x 6 = 66 sq cm."
+ },
+ "d4ca0231bf9d3cc9": {
+  "options": [
+   "(g/fh)^2",
+   "f2g2h2",
+   "g^2/(f^5h^7)",
+   "1/(f^2h^2)"
+  ],
+  "answer": "a",
+  "explanation": "f^(1/2-5/2) g^2 h^(1/3-7/3) = g^2/(f^2 h^2) = (g/fh)^2."
+ },
+ "44ae7026c77c48bd": {
+  "options": [
+   "2",
+   "4",
+   "0.4",
+   "0.1"
+  ],
+  "answer": "c",
+  "explanation": "y = 40/x^2; at x = 10, y = 0.4.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "6de252bfb361758b": {
+  "options": [
+   "(6, 5)",
+   "(5, 8)",
+   "(5, 7)",
+   "(5, 5)"
+  ],
+  "answer": "d",
+  "explanation": "Median 5 and mode 5: (5, 5).",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "3ca5b2247b7459c9": {
+  "options": [
+   "2:1 increase",
+   "1:1 no change",
+   "1:4 decrease",
+   "3:4 decrease"
+  ],
+  "answer": "a",
+  "explanation": "(1/2)^3 x 2^4 = 2: a 2:1 increase.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "42d26259af792c65": {
+  "options": [
+   "L = -6, k = -9",
+   "L = -2, k = 1",
+   "L = 0, k = 1",
+   "k = 0, L = 6"
+  ],
+  "answer": "a",
+  "explanation": "f(-2) = 0 and f(1) = 0 give k = L - 3 and L + 2k + 24 = 0: L = -6, k = -9."
+ },
+ "139c2955cee52844": {
+  "options": [
+   "0.019",
+   "0.0019",
+   "0.00019",
+   "0.000035"
+  ],
+  "answer": "c",
+  "explanation": "(0.03)^3 - (0.02)^3 = 1.9 x 10^-5. Option c assumes a dropped zero; if the stem meant (0.3)^3-(0.2)^3 the answer would be 0.019 (a) - flagged borderline.",
+  "note": "borderline: zero-slip reconstruction"
+ },
+ "533d832e9dc7e2ec": {
+  "options": [
+   "2",
+   "6",
+   "12",
+   "5"
+  ],
+  "answer": "c",
+  "explanation": "x^2 + (3x-1)^2 = (3x+1)^2 gives x = 12.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "2b2428868e448461": {
+  "options": [
+   "6",
+   "12",
+   "100",
+   "110"
+  ],
+  "answer": "b",
+  "explanation": "100100 base 2 = 36; x = 6 = 12 in base 4."
+ },
+ "5b770faabd7f9201": {
+  "options": [
+   "7/13",
+   "5/13",
+   "6/13",
+   "4/13"
+  ],
+  "answer": "c",
+  "explanation": "MATRICULATION has 6 vowels (A, I, U, A, I, O) in 13 letters: 6/13."
+ },
+ "c059bc40e468f66e": {
+  "options": [
+   "4.46",
+   "4.47",
+   "4.49",
+   "4.50"
+  ],
+  "answer": "b",
+  "explanation": "59.8 x 0.0747 = 4.467 = 4.47 (3 s.f.).",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "a24f95ca35a206c4": {
+  "options": [
+   "55",
+   "10",
+   "5",
+   "2"
+  ],
+  "answer": "d",
+  "explanation": "5/250 x 100 = 2%.",
+  "note": "math-salvage repair promoted to fp key (17 Dec)"
+ },
+ "5d4eabe12b20d18e": {
+  "options": [
+   "m = 4, n = 2",
+   "m = -4, n = -2",
+   "m = 4, n = -2",
+   "m = -2, n = 4"
+  ],
+  "answer": "c",
+  "explanation": "2^(m-2n) 3^(n-m) = 2^8 3^-6 gives m = 4, n = -2."
+ },
+ "a7f9750ff6da4230": {
+  "options": [
+   "1",
+   "2",
+   "3",
+   "7"
+  ],
+  "answer": "a",
+  "explanation": "log7 49 = 2 and log7(1/7) = -1: total 1."
+ },
+ "91acaae7cac870aa": {
+  "options": [
+   "20 34'",
+   "243 26'",
+   "116 34'",
+   "63 26'"
+  ],
+  "answer": "b",
+  "explanation": "30 south then 60 west: bearing = 180 + arctan(60/30) = 243 26'."
+ },
+ "e370286cbd2cf63b": {
+  "options": [
+   "P = 60 and R = 90",
+   "P = 30 and R = 120",
+   "P = 90 and R = 60",
+   "P = 45 and R = 105"
+  ],
+  "answer": "a",
+  "explanation": "The sides fit a 30-60-90 triangle (QR and PR values are OCR-swapped): with angle Q = 30, P = 60 and R = 90."
+ },
+ "1ca1d514f6872e22": {
+  "options": [
+   "N200",
+   "N196",
+   "N205",
+   "N150"
+  ],
+  "answer": "a",
+  "explanation": "Q paid 1.1C and sold at 209 with 5% loss: 1.1C = 220, C = N200."
+ },
+ "552e21c223430195": {
+  "options": [
+   "N15 000",
+   "N29 600",
+   "N21 400",
+   "N35 000"
+  ],
+  "answer": "d",
+  "explanation": "0.08x + 0.06(50000 - x) = 3700 gives x = N35,000."
+ },
+ "8157675807ed88a7": {
+  "options": [
+   "38",
+   "36",
+   "22",
+   "41"
+  ],
+  "answer": "b",
+  "explanation": "180 + 8x = 468 gives x = 36.",
+  "note": "override-cleanup 17 Dec: correct options restored (chunk 6-8 override bug fix)"
+ },
+ "dec8ea7249db78c0": {
+  "options": [
+   "1/4",
+   "4/4",
+   "6/4",
+   "37/149"
+  ],
+  "answer": "a",
+  "explanation": "75 of the 300 numbers are divisible by 4: 75/300 = 1/4."
+ },
+ "4b0735297b3c2465": {
+  "options": [
+   "-2root35",
+   "4root7 - 6root5",
+   "-root35",
+   "root35"
+  ],
+  "answer": "c",
+  "explanation": "Rationalising gives (35 - 2root35 - 35)/2 = -root35."
+ },
+ "efb4413d5747c80d": {
+  "options": [
+   "72",
+   "100",
+   "200",
+   "125"
+  ],
+  "answer": "c",
+  "explanation": "p = 16q^2/r; at q = 5, r = 2: p = 200 (third value)."
+ },
+ "c432be02db12f51f": {
+  "options": [
+   "2(x + 3)(3x - 2)",
+   "6(x - 2)(x + 1)",
+   "2(x - 3)(3x + 2)",
+   "(3x - 4)(2x + 3)"
+  ],
+  "answer": "c",
+  "explanation": "6x^2 - 14x - 12 = 2(3x + 2)(x - 3)."
+ },
+ "326b840a51634b1e": {
+  "options": [
+   "(5, 6)",
+   "(8, 8)",
+   "(7, 7)",
+   "(7, 5)"
+  ],
+  "answer": "b",
+  "explanation": "m = 1; (x-5)(x-8) = 0 gives (8, 8).",
+  "note": "override-cleanup 17 Dec: correct options restored (chunk 6-8 override bug fix)"
+ },
+ "558cb7e75ba5aec5": {
+  "options": [
+   "3 and 4",
+   "-3 and 4",
+   "3 and -4",
+   "0 and 5"
+  ],
+  "answer": "a",
+  "explanation": "f(3) = 4 so g[f(3)] = g(4) = 3; g(4) = 3 so f[g(4)] = f(3) = 4."
+ },
+ "c23349f1a6d0554f": {
+  "options": [
+   "4a + 6b",
+   "4a - 6b",
+   "2a - 3b",
+   "none"
+  ],
+  "answer": "a",
+  "explanation": "All three contain (2a + 3b) = the common factor (shown as 4a + 6b = 2(2a + 3b))."
+ },
+ "6128877102e120f5": {
+  "options": [
+   "30",
+   "32",
+   "55",
+   "92"
+  ],
+  "answer": "d",
+  "explanation": "Cumulative frequency to score 5: 30 + 32 + 30 = 92."
+ },
+ "1048c7661d7af7f6": {
+  "options": [
+   "1/36",
+   "7/36",
+   "1/3",
+   "1/6"
+  ],
+  "answer": "d",
+  "explanation": "6 matching outcomes in 36: probability 1/6."
+ },
+ "4970ef6dc5e534cb": {
+  "options": [
+   "N180.00",
+   "N165.00",
+   "N250.00",
+   "N200.00"
+  ],
+  "answer": "c",
+  "explanation": "P(1 + 0.32) = 330: P = N250."
+ },
+ "a91953365ce6424a": {
+  "options": [
+   "2, 3, 4, 5",
+   "2, 3, 4",
+   "3, 4, 5",
+   "4, 5"
+  ],
+  "answer": "b",
+  "explanation": "4 <= 2x < 10 gives x = 2, 3, 4."
+ },
+ "ceac2a9462413d71": {
+  "options": [
+   "N45.00",
+   "N48.00",
+   "N60.00",
+   "N52.00"
+  ],
+  "answer": "a",
+  "explanation": "(2/3)J = (105 + J/3)/4 gives 7J = 315: J = N45."
+ },
+ "9d4d057ac8b88071": {
+  "options": [
+   "72.0",
+   "27.0",
+   "3.5",
+   "24.5"
+  ],
+  "answer": "b",
+  "explanation": "x = 9^1.5 = 27.",
+  "note": "override-cleanup 17 Dec: correct options restored (chunk 6-8 override bug fix)"
+ },
+ "d5e5fe861b55f2f5": {
+  "options": [
+   "h = (a - b)/ad",
+   "h = (1 - b)/(ad - bc)",
+   "h = (a - b)/(ad - bc)",
+   "h = (b - a)/(ab - dc)"
+  ],
+  "answer": "c",
+  "explanation": "a(1 - dh) = b(1 - ch) gives h = (a - b)/(ad - bc).",
+  "note": "override-cleanup 17 Dec: correct options restored (chunk 6-8 override bug fix)"
+ },
+ "83c3d4211d1a39f4": {
+  "options": [
+   "(21, 0)",
+   "(0, 12)",
+   "(1, 2)",
+   "(3, 4)"
+  ],
+  "answer": "b",
+  "explanation": "Equal roots: p^2 - 12p = 0, so p = 0 or 12.",
+  "note": "override-cleanup 17 Dec: correct options restored (chunk 6-8 override bug fix)"
+ },
+ "76ab8be20942ba52": {
+  "options": [
+   "1 - x/2 + x^2/8 - x^3/48 ...",
+   "1 - x/2 + x^2/8 + x^4/24 ...",
+   "1 + x/2 + x^2/2 + x^3/6 ...",
+   "1 - x + x^2/8 - x^3/48 ..."
+  ],
+  "answer": "a",
+  "explanation": "1/e^(x/2) = e^(-x/2) = 1 - x/2 + x^2/(2! 2^2) - x^3/(3! 2^3) + ... = 1 - x/2 + x^2/8 - x^3/48 + ..."
+ },
+ "af498ae51dc684d0": {
+  "options": [
+   "(6, -8): (-2, 8)",
+   "(3, -4): (-1, 4)",
+   "(8, -4): (-1, 4)",
+   "(-8, 6): (8, -2)"
+  ],
+  "answer": "a",
+  "explanation": "y = 4 - 2x substituted: (x-6)(x+2) = 0 giving (6, -8) and (-2, 8)."
+ },
+ "7b75b11b0726648d": {
+  "options": [
+   "(5/2, 1)",
+   "(5, -4)",
+   "(2, 1)",
+   "(1, -5/2)"
+  ],
+  "answer": "d",
+  "explanation": "Clearing denominators: 2r^2 + 3r - 5 = (2r + 5)(r - 1) = 0, so r = 1 or -5/2."
+ },
+ "c9dac5744b464c1d": {
+  "options": [
+   "x = 2 1/2, y = 5",
+   "x = 1/2, y = 3/2",
+   "x = 2 1/4, y = 3 1/2",
+   "x = 2 1/3, y = 2 1/2"
+  ],
+  "answer": "a",
+  "explanation": "2x - 3y = -10 and 10x - 6y = -5: solving gives x = 2 1/2, y = 5."
+ },
+ "4b0a401b95ceb8e7": {
+  "options": [
+   "S 18 W",
+   "S 72 W",
+   "S 72 E",
+   "S 27 W"
+  ],
+  "answer": "b",
+  "explanation": "Back bearing of N72E is S72W."
+ },
+ "7299c82fe4859a88": {
+  "options": [
+   "16root3",
+   "96root3",
+   "192root3",
+   "33"
+  ],
+  "answer": "b",
+  "explanation": "Hexagon of side 8: 6 x (root3/4) x 64 = 96root3 cm^2."
+ },
+ "f35dfcd994d1d7c8": {
+  "options": [
+   "4/root3",
+   "4root3",
+   "root(3/2)",
+   "2/root3"
+  ],
+  "answer": "d",
+  "explanation": "cot(90 - theta)/sin^2 theta = 1/(cos theta sin theta) = 2/sin 60 = 4/root3 (first value)."
+ },
+ "9c9f7d619d882fed": {
+  "options": [
+   "-1/2, -root3/2, root3/3",
+   "1/2, root3/2, root3/3",
+   "-1/2, root3/2, root3/3",
+   "1/2, -root3/2, root3/3"
+  ],
+  "answer": "a",
+  "explanation": "210 is in the third quadrant: sin = -1/2, cos = -root3/2, tan = root3/3."
+ },
+ "b24d790a152f898a": {
+  "options": [
+   "3(2^17 - 1)",
+   "3(2^18 - 1)",
+   "3(2^18 + 1)",
+   "3(2^19 - 1)"
+  ],
+  "answer": "b",
+  "explanation": "Sum of 18 terms of 3, 6, 12... = 3(2^18 - 1)/(2 - 1) = 3(2^18 - 1)."
+ },
+ "beb72f1729a72309": {
+  "options": [
+   "5",
+   "4",
+   "2",
+   "1"
+  ],
+  "answer": "b",
+  "explanation": "x^2 + 9 = (x+1)^2 gives 2x = 8: x = 4.",
+  "note": "override-cleanup 17 Dec: correct options restored (chunk 6-8 override bug fix)"
+ },
+ "21c9fd1bbfa72dec": {
+  "options": [
+   "2",
+   "4",
+   "root3",
+   "root2"
+  ],
+  "answer": "d",
+  "explanation": "Determinant x^3 - 2x = x(x^2 - 2) = 0: x = root2.",
+  "note": "override-cleanup 17 Dec: correct options restored (chunk 6-8 override bug fix)"
+ },
+ "7735af229dc028b4": {
+  "options": [
+   "1/(3x - 1) + 3/(2x + 1)",
+   "3/(3x + 1) - 1/(2x - 1)",
+   "3/(3x - 1) - 1/(2x + 1)",
+   "1/(3x + 1) + 3/(2x - 1)"
+  ],
+  "answer": "d",
+  "explanation": "6x^2 - x - 1 = (3x+1)(2x-1); solving A, B gives 1/(3x+1) + 3/(2x-1)."
+ },
+ "a2b7557df1064ffb": {
+  "options": [
+   "x < -5 or x > 3",
+   "-5 < x < 3",
+   "x < 3 or x > -5",
+   "x < -3 or x > 5"
+  ],
+  "answer": "a",
+  "explanation": "(x+5)(x-3) > 0: x < -5 or x > 3."
+ },
+ "3183c63877b79367": {
+  "options": [
+   "[2, -3/2; -3, 5/2]",
+   "[2, 3/2; -3, 5/2]",
+   "[2, 3/2; 3, 5/2]",
+   "[-2, 3/2; 3, 5/2]"
+  ],
+  "answer": "a",
+  "explanation": "Inverse = 1/2[4, -3; -6, 5].",
+  "note": "override-cleanup 17 Dec: correct options restored (chunk 6-8 override bug fix)"
+ },
+ "08746a4d3e815801": {
+  "options": [
+   "17.8",
+   "15.8",
+   "75.4",
+   "377.0"
+  ],
+  "answer": "d",
+  "explanation": "2pi(5)(5 + 7) = 120pi = 376.8, about 377.0 cm^2."
+ },
+ "29da459cd84e82bc": {
+  "options": [
+   "25.4",
+   "25.6",
+   "29.8",
+   "28.2"
+  ],
+  "answer": "c",
+  "explanation": "Arc = (48/360) x 2pi(10.5) = 8.8; perimeter = 21 + 8.8 = 29.8 cm."
+ },
+ "ab2c49424a4689a9": {
+  "options": [
+   "-3, -4",
+   "3, 4",
+   "3, -4",
+   "-3, 4"
+  ],
+  "answer": "c",
+  "explanation": "x^2 = 12 - x gives x = 3 or -4.",
+  "note": "override-cleanup 17 Dec: correct options restored (chunk 6-8 override bug fix)"
+ },
+ "d27f3cd6b1653dda": {
+  "options": [
+   "N75",
+   "N74.52",
+   "N76",
+   "N75.52"
+  ],
+  "answer": "a",
+  "explanation": "81/1.08 = N75."
+ },
+ "51e4595a72814df8": {
+  "options": [
+   "40/root3 m",
+   "40 m",
+   "20root3 m",
+   "40root3 m"
+  ],
+  "answer": "d",
+  "explanation": "Distance = 40/tan30 = 40root3 m."
+ },
+ "0d4063ff4bb1e157": {
+  "options": [
+   "y = x^2 + 7x + 9",
+   "y = x^2 + 7x - 18",
+   "y = x^2 + 14x + 11",
+   "y = x^2 - 7x - 18"
+  ],
+  "answer": "b",
+  "explanation": "Gradient 2x + 7 integrates to y = x^2 + 7x + c; through (2, 0): c = -18. (Gradient value OCR-damaged in the stem.)"
+ },
+ "9f81fe33487d8962": {
+  "options": [
+   "y = 6x^2 - 5",
+   "y = 3x^2 - 5x - 5",
+   "y = 3x^2 + 5x + 5",
+   "y = 3x^2 - 5x + 3"
+  ],
+  "answer": "d",
+  "explanation": "Integrate 6x - 5: y = 3x^2 - 5x + c; through (2, 5): c = 3."
+ },
+ "671254fb20661713": {
+  "options": [
+   "-1/x + sin x + k",
+   "ln x + sin x + k",
+   "ln x - sin x + k",
+   "-sin x + k"
+  ],
+  "answer": "b",
+  "explanation": "Integral of 1/x + cos x is ln x + sin x + k. (First term of the integrand is OCR-damaged.)"
+ },
+ "686898c17deca8a4": {
+  "options": [
+   "x",
+   "x - 1/3",
+   "x - 1/2",
+   "x + 1/3"
+  ],
+  "answer": "b",
+  "explanation": "log8 5 = log8 10 - log8 2 = x - 1/3."
+ },
+ "a84ea08ddd7dfa54": {
+  "options": [
+   "played most brilliantly",
+   "played below their usual form",
+   "won unexpectedly",
+   "won as expected"
+  ],
+  "answer": "c",
+  "explanation": "'Dark horse' means an unexpected winner - they won unexpectedly."
+ },
+ "0bec9fac82ddf830": {
+  "options": [
+   "My father did arrive and I didn't starve",
+   "I had to starve because my father didn't come",
+   "my father didn't arrive and I didn't starve",
+   "I should have starved but I didn't"
+  ],
+  "answer": "a",
+  "explanation": "Third conditional: the opposite happened - my father arrived and I did not starve."
+ },
+ "9e1e29fa00b675a5": {
+  "options": [
+   "within a short space of time",
+   "in a small family house",
+   "at close range",
+   "at regular intervals"
+  ],
+  "answer": "c",
+  "explanation": "'At close quarters' means at close range."
+ },
+ "18c1f02cfbbd10d8": {
+  "options": [
+   "lied",
+   "laid",
+   "layed",
+   "lay"
+  ],
+  "answer": "d",
+  "explanation": "The past tense of 'lie' (recline) is 'lay'. 'Lied' = told lies; 'laid' needs an object; 'layed' is nonstandard."
+ },
+ "297a0cbe94cdfa0f": {
+  "options": [
+   "blown up",
+   "blown off",
+   "blown over",
+   "blown away"
+  ],
+  "answer": "a",
+  "explanation": "A bridge is 'blown up' (destroyed by explosives) by an enemy."
+ },
+ "4c417507dece2e1e": {
+  "options": [
+   "i'm living",
+   "i'd be living",
+   "i'll live",
+   "i'll have lived"
+  ],
+  "answer": "d",
+  "explanation": "'By the end of this year' takes the future perfect: I'll have lived ... for eleven years."
+ },
+ "8ecfc6f4566dc970": {
+  "options": [
+   "would not be",
+   "would have not be",
+   "would not been",
+   "would not have been"
+  ],
+  "answer": "d",
+  "explanation": "Third conditional: If he had left earlier, he would not have been late."
+ },
+ "65da82c48c0e908f": {
+  "options": [
+   "that no man could find a foot-hold on",
+   "that any man could find a foot-hold on it",
+   "for no man to find a foot-hold on",
+   "that no man could find a foot-hold on it"
+  ],
+  "answer": "d",
+  "explanation": "'So steep THAT...' completes the clause, and 'on' needs its object 'it'."
+ },
+ "587b5a054cc0a58f": {
+  "options": [
+   "at",
+   "of",
+   "from",
+   "with"
+  ],
+  "answer": "b",
+  "explanation": "The fixed expression is 'of their own making' (caused by themselves)."
+ },
+ "7e9ec463cec88669": {
+  "options": [
+   "posting",
+   "exposure",
+   "exposition",
+   "exposing"
+  ],
+  "answer": "b",
+  "explanation": "'Exposure to life outside his home' is the correct noun collocation."
+ },
+ "e4e192f91512e38d": {
+  "options": [
+   "at a great length",
+   "for great length",
+   "at great length",
+   "at great lengths"
+  ],
+  "answer": "c",
+  "explanation": "The idiom is 'at great length' (in detail)."
+ },
+ "9ebfa49df94a797f": {
+  "options": [
+   "so masterly",
+   "very masterly",
+   "in such a masterly way",
+   "in a masterly way"
+  ],
+  "answer": "d",
+  "explanation": "The adverbial phrase 'in a masterly way' correctly modifies 'analyses'."
+ },
+ "51118fc5725c78b4": {
+  "options": [
+   "a brain trust",
+   "a tribunal",
+   "an inquest",
+   "a task force"
+  ],
+  "answer": "d",
+  "explanation": "A society sets up 'a task force' to study problems."
+ },
+ "2bc14b2ae9c6634e": {
+  "options": [
+   "be generous",
+   "be friendly to young people",
+   "be hard to please",
+   "be very careful"
+  ],
+  "answer": "c",
+  "explanation": "The surprise implies the inspector is 'generally known to be hard to please'."
+ },
+ "13e038dfc19ff3c4": {
+  "options": [
+   "yes, i mind",
+   "no, i don't",
+   "no, i do",
+   "yes, i don't mind"
+  ],
+  "answer": "b",
+  "explanation": "'Would you mind?' - 'No, I don't' (mind) is the correct response."
+ },
+ "0f9107f4c41a5708": {
+  "options": [
+   "I employed her",
+   "I did not employ him",
+   "I did not employ her",
+   "I employed him"
+  ],
+  "answer": "b",
+  "explanation": "The counterfactual means she did not ask earlier, so I did not employ him."
+ },
+ "3288617a6d11b189": {
+  "options": [
+   "He was weak and unable to enforce his authority",
+   "He was partial and unfair in dispensing justice",
+   "He was simple minded to a fault",
+   "He was lacking in education and experience"
+  ],
+  "answer": "c",
+  "explanation": "'Gullible' = easily deceived, i.e. simple-minded to a fault."
+ },
+ "d54d6f13f07f6448": {
+  "options": [
+   "bitterness",
+   "dislike",
+   "criticism",
+   "indignation"
+  ],
+  "answer": "b",
+  "explanation": "'Aversion' means a strong dislike."
+ },
+ "3b9bd3a98245cf29": {
+  "options": [
+   "walk lazily",
+   "run briskly",
+   "walk wearily",
+   "walk with determination"
+  ],
+  "answer": "c",
+  "explanation": "'Trudge' means to walk wearily, with heavy steps."
+ },
+ "fa34c52aea4ba504": {
+  "options": [
+   "He stood up to receive the applause",
+   "The audience stood up and applauded as he finished his speech",
+   "Both he and the audience stood up at the end of his speech",
+   "He stood up to make the speech"
+  ],
+  "answer": "b",
+  "explanation": "A standing ovation = the audience stands to applaud."
+ },
+ "1048e65c4612b0f4": {
+  "options": [
+   "comprehensive",
+   "irrelevant",
+   "pertinent",
+   "unacceptable"
+  ],
+  "answer": "b",
+  "explanation": "'Wide of the mark' means missing the point, i.e. irrelevant/incorrect."
+ },
+ "202d6b933fe6216c": {
+  "options": [
+   "to reply to",
+   "to give an answer",
+   "to accept responsibility",
+   "to account for"
+  ],
+  "answer": "c",
+  "explanation": "'To answer for' a mistake = to accept responsibility for it."
+ },
+ "67fc14acf78adf7c": {
+  "options": [
+   "shows anxiety when making a serious point",
+   "breaks down when talking seriously",
+   "uses his hands and arms as a sign",
+   "shakes his head from one side to the other"
+  ],
+  "answer": "c",
+  "explanation": "'Gesticulates' means making gestures with the hands and arms."
+ },
+ "b35dc8dce3234f74": {
+  "options": [
+   "the loud music soon helped John to fall asleep",
+   "John soon fell asleep as a result of the loud music",
+   "the loud music made John unable to fall asleep",
+   "John soon fell asleep even though the music was loud"
+  ],
+  "answer": "d",
+  "explanation": "'In spite of' means 'even though': he fell asleep despite the loud music."
+ },
+ "24e0e1d4d442ec68": {
+  "options": [
+   "Large",
+   "huge",
+   "warm",
+   "fragile"
+  ],
+  "answer": "c",
+  "explanation": "A 'big heart' means being warm, kind and generous."
+ },
+ "d9b8aa521a9e1da5": {
+  "options": [
+   "inheritance",
+   "remnants",
+   "legacies",
+   "evidence"
+  ],
+  "answer": "c",
+  "explanation": "The project is one of the 'legacies' (lasting results) of colonial rule."
+ },
+ "65516142cf925721": {
+  "options": [
+   "forecast",
+   "thought of",
+   "discovered",
+   "projected"
+  ],
+  "answer": "a",
+  "explanation": "A team 'forecasts' an economic future. ('Projected' is close but 'forecast' is the standard collocation with 'future'.)"
+ },
+ "c7db141d8f8b2cd3": {
+  "options": [
+   "take over",
+   "carry on",
+   "care for",
+   "look after"
+  ],
+  "answer": "a",
+  "explanation": "In the principal's absence the deputy 'takes over' (assumes control of) the school."
+ },
+ "3214d4dad2eada4d": {
+  "options": [
+   "will go",
+   "will be going",
+   "would have gone",
+   "is going"
+  ],
+  "answer": "c",
+  "explanation": "'Had he known' takes the third conditional: he would have gone away."
+ },
+ "6f0eff734ac731c8": {
+  "options": [
+   "should be going",
+   "ought to go",
+   "are going",
+   "went"
+  ],
+  "answer": "d",
+  "explanation": "'It is time' takes the past subjunctive: It is time we went."
+ },
+ "06a592805bf5878a": {
+  "options": [
+   "because",
+   "so that",
+   "since",
+   "while"
+  ],
+  "answer": "b",
+  "explanation": "'So that' expresses purpose: he sent them out so that he might be alone."
+ },
+ "13765659a2a89bb5": {
+  "options": [
+   "around",
+   "in about",
+   "during",
+   "for"
+  ],
+  "answer": "d",
+  "explanation": "Duration takes 'for': for an hour or two."
+ },
+ "7b9061101e744ddc": {
+  "options": [
+   "had been invented",
+   "was invented",
+   "has been invented",
+   "was being invented"
+  ],
+  "answer": "b",
+  "explanation": "A completed action in a finished past period (nineteenth century): was invented."
+ },
+ "a24254f4a860a78b": {
+  "options": [
+   "you lent me",
+   "you quoted",
+   "you gave me",
+   "you want to buy"
+  ],
+  "answer": "b",
+  "explanation": "Prices are 'quoted' (stated)."
+ },
+ "49715d25c0779615": {
+  "options": [
+   "was, does",
+   "so is, so did",
+   "so was, so does",
+   "he is, he did"
+  ],
+  "answer": "b",
+  "explanation": "'I am a student and so is Musa'; 'I left and so did Musa'."
+ },
+ "b1f47b8ed4e32277": {
+  "options": [
+   "speak",
+   "say",
+   "talk",
+   "tell"
+  ],
+  "answer": "d",
+  "explanation": "We 'tell lies' and 'tell the truth'."
+ },
+ "b7448e9f0bb13fcc": {
+  "options": [
+   "There were",
+   "There was",
+   "It was",
+   "They were"
+  ],
+  "answer": "d",
+  "explanation": "'They were listening to the news when I came in.'"
+ },
+ "0d03dafc545d7043": {
+  "options": [
+   "they were",
+   "it will be",
+   "there were",
+   "it was"
+  ],
+  "answer": "c",
+  "explanation": "'They said that there were about 20 candidates.'"
+ },
+ "54cd3809fa0508c1": {
+  "options": [
+   "There are",
+   "There has been",
+   "There have been",
+   "There is"
+  ],
+  "answer": "c",
+  "explanation": "'Recently' + plural 'arguments' takes the present perfect plural: There have been."
+ },
+ "8906213d42573196": {
+  "options": [
+   "will buy",
+   "to buy",
+   "they buy",
+   "will be bought"
+  ],
+  "answer": "d",
+  "explanation": "Goods 'will be bought' (passive - the goods receive the action)."
+ },
+ "d8dcc63191acbb17": {
+  "options": [
+   "shall be writing",
+   "have been writing",
+   "shall have been writing",
+   "was writing"
+  ],
+  "answer": "c",
+  "explanation": "By 11 a.m. the action will have been in progress for three hours: future perfect continuous."
+ },
+ "b6acd89f97fb25c9": {
+  "options": [
+   "a story about a cock",
+   "a story about bull",
+   "an incredible story",
+   "an eye witness story"
+  ],
+  "answer": "c",
+  "explanation": "A 'cock and bull story' is an absurd, incredible tale."
+ },
+ "0fb01de7c7164729": {
+  "options": [
+   "must",
+   "has",
+   "will be",
+   "am"
+  ],
+  "answer": "d",
+  "explanation": "With 'either...or', the verb agrees with the nearer subject: 'either her mother or I am to blame'."
+ },
+ "dc8b4f9b5bf6df10": {
+  "options": [
+   "Moreover",
+   "Actually",
+   "Nevertheless",
+   "However"
+  ],
+  "answer": "b",
+  "explanation": "'Actually' introduces the explanation of why he could not be found (he had left before they arrived)."
+ },
+ "f3acc13554cb0cc5": {
+  "options": [
+   "By",
+   "Away",
+   "Free",
+   "Scot free"
+  ],
+  "answer": "b",
+  "explanation": "The idiom is 'get away with' (escape punishment)."
+ },
+ "08bde8942863b5fd": {
+  "options": [
+   "In",
+   "On",
+   "At",
+   "By"
+  ],
+  "answer": "a",
+  "explanation": "We say stabbed/shot 'in the back'."
+ },
+ "37d9d21b91c4d3ce": {
+  "options": [
+   "By",
+   "For",
+   "Due to",
+   "At"
+  ],
+  "answer": "d",
+  "explanation": "'Disappointed at/in/with' - 'at' fits 'the ways you conducted yourself'."
+ },
+ "90fa1aac351efe07": {
+  "options": [
+   "Am understanding",
+   "May be understanding",
+   "Was understanding",
+   "Understand"
+  ],
+  "answer": "d",
+  "explanation": "'Understand' is a stative verb used in the simple present."
+ },
+ "502f3bfc85cdfe63": {
+  "options": [
+   "Were many traffics",
+   "Was much traffic",
+   "Were plenty traffic",
+   "Was a few traffic"
+  ],
+  "answer": "b",
+  "explanation": "'Traffic' is uncountable: there was much traffic."
+ },
+ "337450fe09484b2d": {
+  "options": [
+   "For",
+   "By",
+   "At",
+   "With"
+  ],
+  "answer": "c",
+  "explanation": "The collocation is 'expert at' (something/doing something)."
+ },
+ "590ae664d8f29a3c": {
+  "options": [
+   "has been doing",
+   "had been doing",
+   "has done",
+   "was doing"
+  ],
+  "answer": "b",
+  "explanation": "Reported speech with 'since he last saw her' takes the past perfect continuous."
+ },
+ "e66a7f477c35e010": {
+  "options": [
+   "very",
+   "far",
+   "so",
+   "too"
+  ],
+  "answer": "d",
+  "explanation": "The idiom is 'too ... for words' (beyond description)."
+ },
+ "6780d39a63325492": {
+  "options": [
+   "were disbelieved",
+   "was disbelieved",
+   "is disbelieved",
+   "are disbelieved"
+  ],
+  "answer": "b",
+  "explanation": "'Evidence' is uncountable (singular), and 'last week' fixes the past tense."
+ },
+ "9e538343805af85e": {
+  "options": [
+   "am watching",
+   "watch",
+   "watched",
+   "shall be watching"
+  ],
+  "answer": "d",
+  "explanation": "An action in progress at a future moment: 'I shall be watching ... when you arrive'."
+ },
+ "2dfa11b61f16fe60": {
+  "options": [
+   "were to tell",
+   "tell",
+   "have told",
+   "had told"
+  ],
+  "answer": "d",
+  "explanation": "Third conditional: If you had told me ..., I would have given you some."
+ },
+ "c0ff81a1d7f9aafb": {
+  "options": [
+   "how he wanted to be paid",
+   "whether he wanted to be paid",
+   "how he wants the money",
+   "how did he want to be paid"
+  ],
+  "answer": "b",
+  "explanation": "The alternatives (cash or cheque) take 'whether', in reported order."
+ },
+ "c8d869f68777c5a7": {
+  "options": [
+   "went",
+   "came",
+   "carried",
+   "fell"
+  ],
+  "answer": "d",
+  "explanation": "'Fall through' means fail to happen - the strike wrecked the plans."
+ },
+ "28eb1ace32486e4b": {
+  "options": [
+   "are treated",
+   "have been treated",
+   "treated",
+   "have treated"
+  ],
+  "answer": "b",
+  "explanation": "'In the past 20 years' takes the present perfect passive: have been treated."
+ },
+ "8bd80b9f77d7f701": {
+  "options": [
+   "beat a plan",
+   "drew up a plan",
+   "discovered a plan",
+   "designed a plan"
+  ],
+  "answer": "c",
+  "explanation": "'Hit on' a plan = suddenly thought of/discovered it."
+ },
+ "2e0f8f1e90120f94": {
+  "options": [
+   "airmailed",
+   "airtight",
+   "uncertain",
+   "certain"
+  ],
+  "answer": "c",
+  "explanation": "Plans 'in the air' are undecided, i.e. uncertain."
+ },
+ "09f18255f90c406b": {
+  "options": [
+   "exterminating",
+   "estimating",
+   "extinguishing",
+   "exemplifying"
+  ],
+  "answer": "a",
+  "explanation": "Insects on a farm are 'exterminated' (destroyed)."
+ },
+ "21c08fd412cd868d": {
+  "options": [
+   "a few",
+   "a little",
+   "little",
+   "few"
+  ],
+  "answer": "c",
+  "explanation": "'Little' (not much) with uncountable 'money' fits 'can't afford another loan'."
+ },
+ "e45587da51a491ba": {
+  "options": [
+   "put it by ones side",
+   "put it in a side pocket for future use",
+   "keep something for some special purpose",
+   "protect it"
+  ],
+  "answer": "c",
+  "explanation": "To 'put something aside' is to keep/reserve it for a special purpose or future use."
+ },
+ "0bf954a382c68bd7": {
+  "options": [
+   "He did not care if the game was lost",
+   "He could not care less if the game was lost",
+   "He was almost certain that the game would be lost",
+   "He was afraid the game would be lost"
+  ],
+  "answer": "b",
+  "explanation": "'For all he cared' signals indifference: he could not care less. ('As good as lost' = effectively lost.)"
+ },
+ "6f361be4f5d3a0e5": {
+  "options": [
+   "best",
+   "perfect",
+   "most unsuitable",
+   "poor"
+  ],
+  "answer": "c",
+  "explanation": "The opposite of 'ideal' is 'most unsuitable'."
+ },
+ "d928071925ed3d83": {
+  "options": [
+   "he had a large house, and you are welcome to the protection it offers",
+   "he have a large house, and i was welcome to the protection it offered",
+   "he had a large house, and i was welcome to the protection it offered",
+   "he has a large house, and i am welcome to the protection it offers"
+  ],
+  "answer": "c",
+  "explanation": "Reported speech backshifts: 'I have' -> he had; 'you are' -> I was; 'offers' -> offered."
+ },
+ "7c9de3bc81648ebd": {
+  "options": [
+   "for",
+   "with",
+   "off",
+   "on"
+  ],
+  "answer": "a",
+  "explanation": "'I'm for withdrawing' means I favour/support that course of action."
+ },
+ "1505436a34017a36": {
+  "options": [
+   "called",
+   "will call",
+   "can call",
+   "call"
+  ],
+  "answer": "a",
+  "explanation": "'Would rather' + subject takes the past simple: I'd rather you called again tomorrow."
+ },
+ "297447f381395c61": {
+  "options": [
+   "nobel",
+   "considerate",
+   "liberal",
+   "mean"
+  ],
+  "answer": "d",
+  "explanation": "The opposite of 'generous' is 'mean' (stingy)."
+ },
+ "f3af055e7607aee2": {
+  "options": [
+   "criticizied himself",
+   "master his difficulties",
+   "learn to be obedient",
+   "fight with himself"
+  ],
+  "answer": "b",
+  "explanation": "To 'come to grips with' oneself = to face and master one's difficulties."
+ },
+ "a8bae16e82c547a1": {
+  "options": [
+   "in",
+   "on",
+   "with",
+   "by"
+  ],
+  "answer": "d",
+  "explanation": "Transport without an article takes 'by': by bus."
+ },
+ "e8b1a8e5b7e65226": {
+  "options": [
+   "you need some salt to listen to the story",
+   "there is no salt in the story",
+   "the story is questionable",
+   "the story is true"
+  ],
+  "answer": "c",
+  "explanation": "'With a grain of salt' = with scepticism: the story is questionable."
+ },
+ "f23a32be31fce088": {
+  "options": [
+   "pass through a place called Rubicon",
+   "cross a river called Rubicon",
+   "pass a special test",
+   "be irrevocably committed"
+  ],
+  "answer": "d",
+  "explanation": "Crossing the Rubicon = passing a point of no return, being irrevocably committed."
+ },
+ "9d3b8db934140e18": {
+  "options": [
+   "force me to buy his goods",
+   "offer me cotton wool",
+   "dupe me",
+   "cover my eyes with wool"
+  ],
+  "answer": "c",
+  "explanation": "'Pull the wool over someone's eyes' = deceive them."
+ },
+ "02b31933a1c1b917": {
+  "options": [
+   "regarded each egg as a chicken",
+   "hatched the eggs prematurely",
+   "assumed that her expectations had already been realized",
+   "protected her eggs from breaking"
+  ],
+  "answer": "c",
+  "explanation": "Counting chickens before hatching = assuming success before it happens."
+ },
+ "711ae39b69fccf9a": {
+  "options": [
+   "airmailed",
+   "air tight",
+   "uncertain",
+   "certain"
+  ],
+  "answer": "c",
+  "explanation": "Plans 'in the air' are undecided, i.e. uncertain."
+ },
+ "5f5dbc6ada61d61f": {
+  "options": [
+   "oppose every motion in the House",
+   "support every motion in the House",
+   "condemn every motion",
+   "support the lead given by others"
+  ],
+  "answer": "d",
+  "explanation": "To 'play second fiddle' = to take a subordinate role, following others' lead."
+ },
+ "aa5f64d23197cd0e": {
+  "options": [
+   "cause a lot of hardship and death",
+   "must be stopped",
+   "never die out",
+   "tend to last for a long time"
+  ],
+  "answer": "d",
+  "explanation": "'Old customs die hard' means they persist, lasting a long time."
+ },
+ "8fe94ed6d9ed6dd9": {
+  "options": [
+   "carelessly",
+   "in disgrace",
+   "in solitude",
+   "in misery"
+  ],
+  "answer": "d",
+  "explanation": "To 'lead a dog's life' = to live in misery and hardship."
+ },
+ "292e2edd9266b584": {
+  "options": [
+   "a glitter of hope",
+   "a glimmer of hope",
+   "a sparkle of hope",
+   "a shower of hope"
+  ],
+  "answer": "b",
+  "explanation": "The standard collocation is 'a glimmer of hope'."
+ },
+ "e0ce1a11a6dd9744": {
+  "options": [
+   "exterminating",
+   "estimating",
+   "extinguishing",
+   "exemplifying"
+  ],
+  "answer": "a",
+  "explanation": "Insects are 'exterminated' (destroyed)."
+ },
+ "c2efd4178526695d": {
+  "options": [
+   "do away with the many advices given by her relatives",
+   "reject all the advices given by her relatives",
+   "reject all the advice given by her relations",
+   "take to all the advices given by her relations"
+  ],
+  "answer": "c",
+  "explanation": "'Advice' is uncountable (no 'advices'), and relatives are 'relations'."
+ },
+ "14c48cbdf23ab593": {
+  "options": [
+   "through with each other",
+   "by with one another",
+   "through with one another",
+   "on with each other"
+  ],
+  "answer": "d",
+  "explanation": "The idiom is 'get on with' (have a good relationship)."
+ },
+ "0f517ea79e27a1e4": {
+  "options": [
+   "white beautiful exceedingly flowing gowns",
+   "exceedingly flowing white beautiful gowns",
+   "exceedingly beautiful white flowing gowns",
+   "white flowing exceedingly beautiful gowns"
+  ],
+  "answer": "c",
+  "explanation": "Adjective order: opinion (beautiful) before colour (white) before participle (flowing)."
+ },
+ "3bcf993e851ffb17": {
+  "options": [
+   "isn't it?",
+   "shouldn't they?",
+   "should they?",
+   "shouldn't it?"
+  ],
+  "answer": "b",
+  "explanation": "Positive statement with plural 'proprietors' takes the tag 'shouldn't they?'."
+ },
+ "0e5f0c7b578f278a": {
+  "options": [
+   "to lose",
+   "lost",
+   "will be losing",
+   "losing"
+  ],
+  "answer": "b",
+  "explanation": "After 'could not believe that', the past simple 'lost' fits the finished event."
+ },
+ "34a0e6f961efc6b5": {
+  "options": [
+   "out",
+   "in",
+   "on",
+   "across"
+  ],
+  "answer": "b",
+  "explanation": "'Stand in for' means act as a substitute."
+ },
+ "52e5b3d40316f17e": {
+  "options": [
+   "commanded to stop hunting witches",
+   "ordered to stop assassinating witches",
+   "entreated not to accuse individuals unjustly and malicious",
+   "informed to resist witch-hunters and character assassins"
+  ],
+  "answer": "c",
+  "explanation": "'Witch-hunting and character assassination' are figurative: unjust persecution and malicious accusations, not literal witch hunts."
+ },
+ "134ffca0c36c78f5": {
+  "options": [
+   "at",
+   "from",
+   "after",
+   "into"
+  ],
+  "answer": "d",
+  "explanation": "One 'enquires into' a matter (investigates it)."
+ },
+ "d7af940f71810a2b": {
+  "options": [
+   "deserve",
+   "is deserving",
+   "deservers",
+   "richly deserve"
+  ],
+  "answer": "c",
+  "explanation": "The singular subject 'the nation' takes 'deserves' (printed as 'deservers'); 'its endeavours' confirms the singular."
+ },
+ "6b5dc4320c3d9fc4": {
+  "options": [
+   "removed",
+   "broken",
+   "withdrawn",
+   "eliminated"
+  ],
+  "answer": "b",
+  "explanation": "Relations between countries are said to be 'broken' (severed)."
+ },
+ "62441dd17daf8ae8": {
+  "options": [
+   "use to run",
+   "is used to running",
+   "are used to run",
+   "are used to running"
+  ],
+  "answer": "b",
+  "explanation": "'One of the old men' is singular: 'is used to running' (accustomed to running)."
+ },
+ "55c0946acd5c3fa5": {
+  "options": [
+   "defined",
+   "defied",
+   "rejected",
+   "retained"
+  ],
+  "answer": "b",
+  "explanation": "Problems that resist solution 'defy' an immediate solution."
+ },
+ "d479c42ccfbccaed": {
+  "options": [
+   "to discuss about",
+   "discussing",
+   "to discuss",
+   "for discussing"
+  ],
+  "answer": "c",
+  "explanation": "'Enable someone TO DO' - to discuss (and 'discuss' takes no 'about')."
+ },
+ "28ceca03573e3e02": {
+  "options": [
+   "transportation",
+   "depreciation",
+   "calculation",
+   "appreciation"
+  ],
+  "answer": "b",
+  "explanation": "Depreciation (loss of value) is the ownership cost paired with 'other payments'."
+ },
+ "60040ae9b8c06f86": {
+  "options": [
+   "realized",
+   "is realizing",
+   "has realized",
+   "realizes"
+  ],
+  "answer": "d",
+  "explanation": "A future time clause takes the present simple: 'The very moment she realizes ..., she will come back'."
+ },
+ "7cfc48e020282e0c": {
+  "options": [
+   "is time we do away with JAMB",
+   "was time we do away with JAMB",
+   "is time we did away with JAMB",
+   "was time we did away with JAMB"
+  ],
+  "answer": "c",
+  "explanation": "'It is time' + past subjunctive: it is time we did away with JAMB."
+ },
+ "d7396b2ef2158da8": {
+  "options": [
+   "turned off",
+   "turn off",
+   "turned out",
+   "turned in"
+  ],
+  "answer": "a",
+  "explanation": "'Want something DONE' (causative passive): want the light turned off."
+ },
+ "a5656cc7bcf6def1": {
+  "options": [
+   "laid",
+   "lain",
+   "layed",
+   "lay"
+  ],
+  "answer": "b",
+  "explanation": "Present perfect of 'lie' (recline) is 'has lain'."
+ },
+ "6f51a95d0f70fadd": {
+  "options": [
+   "write",
+   "have written",
+   "be writing",
+   "writing"
+  ],
+  "answer": "d",
+  "explanation": "'Accustomed to' + gerund: accustomed to writing fast."
+ },
+ "ce26c7a28691c35b": {
+  "options": [
+   "to wait",
+   "wait",
+   "waiting",
+   "being awaited"
+  ],
+  "answer": "c",
+  "explanation": "'Mind' + gerund: Do you mind waiting?"
+ },
+ "37f9357ded4bce44": {
+  "options": [
+   "waiter",
+   "watchman",
+   "cashier",
+   "receptionist"
+  ],
+  "answer": "d",
+  "explanation": "The staff member who registers guests is the receptionist."
+ },
+ "267e59f8a13ecb78": {
+  "options": [
+   "at, since",
+   "for, during",
+   "on, for",
+   "in, for"
+  ],
+  "answer": "d",
+  "explanation": "British usage: 'lived in this street for ten years'."
+ },
+ "0cd69a62ff770166": {
+  "options": [
+   "hotter",
+   "more hot",
+   "the hottest",
+   "hot"
+  ],
+  "answer": "a",
+  "explanation": "One-syllable adjective takes -er: hotter than."
+ },
+ "c01499b0bbd5a111": {
+  "options": [
+   "used traveling",
+   "was used to travel",
+   "used to travel",
+   "was used to traveling"
+  ],
+  "answer": "c",
+  "explanation": "Past habit: 'used to travel' when I was a student."
+ },
+ "f37e57180fd358fe": {
+  "options": [
+   "to be",
+   "were",
+   "would be",
+   "could be"
+  ],
+  "answer": "b",
+  "explanation": "'I wish' + subjunctive 'were': I wish I were your age."
+ },
+ "01f119ba9e43c0d3": {
+  "options": [
+   "seeing",
+   "see",
+   "have seen",
+   "will see"
+  ],
+  "answer": "a",
+  "explanation": "'Looking forward to' - 'to' is a preposition, so it takes the gerund 'seeing'."
+ },
+ "bb0273e44ff12d43": {
+  "options": [
+   "a few",
+   "a little",
+   "little",
+   "few"
+  ],
+  "answer": "c",
+  "explanation": "'Little' (not much) with uncountable 'money'."
+ },
+ "4a540f7b9e08fac8": {
+  "options": [
+   "can't have",
+   "must have",
+   "will have",
+   "should have"
+  ],
+  "answer": "d",
+  "explanation": "Reproach after the event: You should have left home earlier."
+ },
+ "4f295427958ff41c": {
+  "options": [
+   "than",
+   "then",
+   "before",
+   "to"
+  ],
+  "answer": "d",
+  "explanation": "'Prefer X TO Y' (not 'than')."
+ },
+ "3d3b7d84dc6b1afd": {
+  "options": [
+   "like",
+   "such as",
+   "as",
+   "as if"
+  ],
+  "answer": "d",
+  "explanation": "'As if he were' is the unreal comparison (subjunctive 'were')."
+ },
+ "ad0aa89b1c2a7222": {
+  "options": [
+   "tell, said",
+   "say, tells",
+   "talk, spoke",
+   "tell, told"
+  ],
+  "answer": "a",
+  "explanation": "'Don't TELL the teacher that he SAID that' - tell + person; say + clause."
+ },
+ "0f7c0e55f2053b4d": {
+  "options": [
+   "getting used to",
+   "not used to",
+   "got used to",
+   "used to"
+  ],
+  "answer": "b",
+  "explanation": "He is tired because he is NOT used to staying up late."
+ },
+ "8d72c77a954f6662": {
+  "options": [
+   "can't be",
+   "needn't be",
+   "must be",
+   "shouldn't be"
+  ],
+  "answer": "c",
+  "explanation": "Ordering only lettuce and tea is evidence: he MUST be on a diet."
+ },
+ "6035abfc2a3a8e47": {
+  "options": [
+   "she married him before she knew he was a robber",
+   "she knew he was a robber when she married him",
+   "she did not marry him because she was a robber",
+   "she refused to marry the man when she knew he was a robber"
+  ],
+  "answer": "a",
+  "explanation": "The counterfactual means she married him first and discovered the truth later."
+ },
+ "e3c89e8da0477982": {
+  "options": [
+   "will go to Lagos",
+   "must go to Lagos",
+   "wishes to go to Lagos",
+   "is going to Lagos"
+  ],
+  "answer": "b",
+  "explanation": "Being forced = obligation: he must go."
+ },
+ "2aa7d5995a10fa65": {
+  "options": [
+   "dream",
+   "hope",
+   "nonsense",
+   "stupidity"
+  ],
+  "answer": "c",
+  "explanation": "'Sheer fantasy' used dismissively = nonsense ('it is sheer nonsense to believe...')."
+ },
+ "62752def36c77341": {
+  "options": [
+   "suspicious",
+   "ambitious",
+   "deceitful",
+   "clever"
+  ],
+  "answer": "d",
+  "explanation": "'Ingenious' means cleverly inventive."
+ },
+ "acfee402fc9c6d67": {
+  "options": [
+   "disappointed",
+   "embarassed",
+   "equipped",
+   "rhythm"
+  ],
+  "answer": "b",
+  "explanation": "The wrong spelling is 'embarassed' (correct: embarrassed - double r, double s)."
+ },
+ "01df3c69da6446ab": {
+  "options": [
+   "many",
+   "plenty",
+   "lot of",
+   "much"
+  ],
+  "answer": "d",
+  "explanation": "'Not much sense' with the uncountable noun 'sense'."
+ },
+ "bb2514d2c9f5a300": {
+  "options": [
+   "has returned",
+   "had returned",
+   "was returning",
+   "returned"
+  ],
+  "answer": "d",
+  "explanation": "'Last week' takes the simple past: returned."
+ },
+ "a3e4a8e98fa445f9": {
+  "options": [
+   "a sermon",
+   "an address",
+   "a lecture",
+   "a speech"
+  ],
+  "answer": "d",
+  "explanation": "The collocation is 'made a speech' at a public gathering."
+ },
+ "bbb0fe21d2335d16": {
+  "options": [
+   "investigate",
+   "examine",
+   "probe",
+   "observe"
+  ],
+  "answer": "a",
+  "explanation": "'Investigate the allegation' is the standard collocation."
+ },
+ "286a46b25a5a758e": {
+  "options": [
+   "incidence",
+   "incidences",
+   "incidents",
+   "occasions"
+  ],
+  "answer": "c",
+  "explanation": "'Incidents' = events; 'incidence' means the rate of occurrence."
+ },
+ "ffbbee5ae12f66e8": {
+  "options": [
+   "as of now",
+   "any longer",
+   "again",
+   "presently"
+  ],
+  "answer": "b",
+  "explanation": "'He doesn't any longer' (play) continues the contrast with 'used to'."
+ },
+ "8c0a07477c390958": {
+  "options": [
+   "so busy that",
+   "very busy",
+   "too busy that",
+   "busy that"
+  ],
+  "answer": "a",
+  "explanation": "'So busy THAT...' expresses the consequence."
+ },
+ "ce2ceae517e5d94b": {
+  "options": [
+   "isn't it",
+   "hasn't it",
+   "hadn't it",
+   "wasn't it"
+  ],
+  "answer": "c",
+  "explanation": "The statement uses 'had been raining', so the tag is 'hadn't it?'."
+ },
+ "dbe9ab56b50a01d0": {
+  "options": [
+   "can't",
+   "couldn't",
+   "couldn't be able to",
+   "won't be able to"
+  ],
+  "answer": "b",
+  "explanation": "Reported speech backshifts 'can't' to 'couldn't'."
+ },
+ "9ec9bf9f0107bae1": {
+  "options": [
+   "in",
+   "to",
+   "from",
+   "with"
+  ],
+  "answer": "a",
+  "explanation": "The phrasal verb is 'result in' (cause)."
+ },
+ "4d6a436cb9c53f2b": {
+  "options": [
+   "would know",
+   "should have known",
+   "should be knowing",
+   "would have been knowing"
+  ],
+  "answer": "a",
+  "explanation": "Future-in-the-past of 'we will know each other for five years' is 'would know' ('would have known' is ideal but not offered)."
+ },
+ "194e7659b887b58d": {
+  "options": [
+   "he had a large house, and you are welcome to the protection it offers",
+   "he have a large house, and I was welcome to the protection it offered.",
+   "he had a large house, and I was welcome to the protection it offered.",
+   "he has a large house, and I am welcome to the protection it offers."
+  ],
+  "answer": "c",
+  "explanation": "Reported speech backshifts: 'I have' -> he had; 'you are' -> I was; 'offers' -> offered."
+ },
+ "54a6c71e467976dd": {
+  "options": [
+   "the employees were not working hard, and so the factory would be closed",
+   "the factory was not productive because the employees were lazy",
+   "the factory would be shut if the employees did not increase their output",
+   "the factory was closed because the employees did not work hard enough."
+  ],
+  "answer": "c",
+  "explanation": "'Unless the employees worked harder' equals 'if they did not increase their output'; the closure is conditional, not completed."
+ },
+ "9ddb62590fb2d4e8": {
+  "options": [
+   "on",
+   "at",
+   "to",
+   "for"
+  ],
+  "answer": "d",
+  "explanation": "One apologises FOR something."
+ },
+ "d690cf924be17d23": {
+  "options": [
+   "upon",
+   "on",
+   "for",
+   "at"
+  ],
+  "answer": "c",
+  "explanation": "The collocation is 'atone for' one's sins."
+ },
+ "909876cc368170a4": {
+  "options": [
+   "to",
+   "with",
+   "for",
+   "about"
+  ],
+  "answer": "b",
+  "explanation": "'In connection WITH' is the fixed expression."
+ },
+ "c4e26e7ac5b980d6": {
+  "options": [
+   "for",
+   "with",
+   "off",
+   "on"
+  ],
+  "answer": "a",
+  "explanation": "'I'm for withdrawing' means I favour that course of action."
+ },
+ "749253c121410c2f": {
+  "options": [
+   "ahead at",
+   "forward to",
+   "forward on",
+   "ahead to"
+  ],
+  "answer": "b",
+  "explanation": "'Looking forward to' + gerund ('seeing')."
+ },
+ "dd078c926140e26b": {
+  "options": [
+   "into",
+   "over",
+   "down",
+   "up"
+  ],
+  "answer": "c",
+  "explanation": "Traditions are 'handed down' from generation to generation."
+ },
+ "7431bab771871dba": {
+  "options": [
+   "into",
+   "over",
+   "in",
+   "to"
+  ],
+  "answer": "a",
+  "explanation": "He could not 'get into' (board) the plane."
+ },
+ "7d69c90076a3cd79": {
+  "options": [
+   "in",
+   "at",
+   "on",
+   "inside"
+  ],
+  "answer": "b",
+  "explanation": "People meet 'at' an event."
+ },
+ "3666b210237b6adf": {
+  "options": [
+   "from",
+   "in",
+   "for",
+   "since"
+  ],
+  "answer": "d",
+  "explanation": "'Since the beginning of this session' takes the present perfect."
+ },
+ "aec9c76b2cfd8a2b": {
+  "options": [
+   "from",
+   "in",
+   "on",
+   "against"
+  ],
+  "answer": "a",
+  "explanation": "One 'desists from' doing something."
+ },
+ "0e1465d566e33f5d": {
+  "options": [
+   "upon",
+   "from",
+   "on",
+   "to"
+  ],
+  "answer": "d",
+  "explanation": "The expression is 'contrary to' expectation."
+ },
+ "b97ea864ce6fe307": {
+  "options": [
+   "upon",
+   "to",
+   "with",
+   "in"
+  ],
+  "answer": "d",
+  "explanation": "The collocation is 'instrumental in' (bringing about something)."
+ },
+ "223507e9881676bb": {
+  "options": [
+   "on",
+   "in",
+   "at",
+   "by"
+  ],
+  "answer": "b",
+  "explanation": "Wounded/shot/stabbed 'in the back'."
+ },
+ "56ad7e57498f67aa": {
+  "options": [
+   "off",
+   "over",
+   "by",
+   "through"
+  ],
+  "answer": "b",
+  "explanation": "'Get over' = recover from (a shock or loss)."
+ },
+ "0bbae7875a9b9bb2": {
+  "options": [
+   "out",
+   "away",
+   "up",
+   "by"
+  ],
+  "answer": "b",
+  "explanation": "'Made away with' = stole/escaped with."
+ },
+ "4e0fb22a4cc0c8e3": {
+  "options": [
+   "with",
+   "in",
+   "at",
+   "on"
+  ],
+  "answer": "b",
+  "explanation": "One takes pride 'in' something."
+ },
+ "e6787ff6f3c2c303": {
+  "options": [
+   "loose",
+   "lose",
+   "lost",
+   "loosing"
+  ],
+  "answer": "a",
+  "explanation": "'Get loose' (adjective) = become unfastened."
+ },
+ "a5e0a4c5868631ed": {
+  "options": [
+   "march",
+   "marsh",
+   "match",
+   "martch"
+  ],
+  "answer": "c",
+  "explanation": "A goalless draw happens in a 'match'."
+ },
+ "3ab7749a183e0b8e": {
+  "options": [
+   "with",
+   "in through",
+   "in for",
+   "up to"
+  ],
+  "answer": "d",
+  "explanation": "'Stand up to' rough use = withstand it."
+ },
+ "419474c989eb1622": {
+  "options": [
+   "in for",
+   "up with",
+   "in with",
+   "out to"
+  ],
+  "answer": "d",
+  "explanation": "'Make a cheque out to' someone = write it payable to them."
+ },
+ "00d24085c13a4aa3": {
+  "options": [
+   "Those were",
+   "That was",
+   "This was",
+   "That is"
+  ],
+  "answer": "a",
+  "explanation": "'Points' is plural: 'Those were the main points'."
+ },
+ "5394e730f5b5e24b": {
+  "options": [
+   "credible",
+   "credulous",
+   "creditable",
+   "incredulous"
+  ],
+  "answer": "b",
+  "explanation": "'Credulous' = too ready to believe anything."
+ },
+ "dbb0fbd99294a784": {
+  "options": [
+   "haven't they?",
+   "isn't it?",
+   "have they?",
+   "is it?"
+  ],
+  "answer": "a",
+  "explanation": "Positive statement ('they have started') takes the negative tag 'haven't they?'."
+ },
+ "d8446eff3986399d": {
+  "options": [
+   "am",
+   "have been",
+   "had been",
+   "would be"
+  ],
+  "answer": "c",
+  "explanation": "'If only' + past perfect for past regret: If only I had been insured!"
+ },
+ "9e877a2df80a0f30": {
+  "options": [
+   "called",
+   "will call",
+   "can call",
+   "call"
+  ],
+  "answer": "a",
+  "explanation": "'Would rather' + subject takes the past simple: I'd rather you called."
+ },
+ "e47e72e8663c4e6f": {
+  "options": [
+   "do you want",
+   "you want",
+   "you wanted",
+   "did you want"
+  ],
+  "answer": "c",
+  "explanation": "Reported question order with backshift: 'how you wanted the money'."
+ },
+ "f0e2f9f776d697c8": {
+  "options": [
+   "up",
+   "out",
+   "off",
+   "through"
+  ],
+  "answer": "b",
+  "explanation": "'Make out' = understand or decipher."
+ },
+ "40fdf1c8e9f69dac": {
+  "options": [
+   "isn't it?",
+   "have they?",
+   "is it?",
+   "haven't they?"
+  ],
+  "answer": "b",
+  "explanation": "Negative statement ('haven't come back') takes the positive tag 'have they?'."
+ },
+ "5cda4d3047d71ffb": {
+  "options": [
+   "out of hand",
+   "ahead",
+   "offhand",
+   "to hand"
+  ],
+  "answer": "c",
+  "explanation": "'Offhand' = without reference to notes or time to think."
+ },
+ "a81d99059cf8e04e": {
+  "options": [
+   "check",
+   "set-back",
+   "hindrance",
+   "disturbance"
+  ],
+  "answer": "b",
+  "explanation": "Losing by-elections is a 'set-back' (reversal of progress)."
+ },
+ "856daff69a4b1af6": {
+  "options": [
+   "worth seeing",
+   "worth seeing it",
+   "be worth to see",
+   "be worth seeing"
+  ],
+  "answer": "d",
+  "explanation": "'Be worth' + gerund: the film will be worth seeing."
+ },
+ "997d8ec0eefe5f83": {
+  "options": [
+   "barely",
+   "hardly",
+   "nearly",
+   "closely"
+  ],
+  "answer": "c",
+  "explanation": "'Nearly lost his life' = almost died."
+ },
+ "297c3071062cdb8e": {
+  "options": [
+   "equipment",
+   "pieces of equipments",
+   "equipments",
+   "list of equipment"
+  ],
+  "answer": "a",
+  "explanation": "'Equipment' is uncountable: some equipment."
+ },
+ "f04ebc48ec3c7fda": {
+  "options": [
+   "look",
+   "view",
+   "glimpse",
+   "picture"
+  ],
+  "answer": "c",
+  "explanation": "The collocation is 'catch a glimpse of'."
+ },
+ "331d4e8c6df4d6de": {
+  "options": [
+   "committee/accommodation",
+   "committee/acommodation",
+   "committee/accomodation",
+   "committee/acommoddation"
+  ],
+  "answer": "a",
+  "explanation": "The only correctly spelled pair is 'committee/accommodation' (double m, double c)."
+ },
+ "105518c4906e3af3": {
+  "options": [
+   "buying/selling",
+   "to buy/to sell",
+   "buying/to sell",
+   "to buy/selling"
+  ],
+  "answer": "b",
+  "explanation": "'Meant to buy' (intention) and 'no one to sell them' (no seller available)."
+ },
+ "a0a6eca40d8a7d0e": {
+  "options": [
+   "taught",
+   "is teaching",
+   "was teaching",
+   "has been teaching"
+  ],
+  "answer": "d",
+  "explanation": "'Since 1975' takes the present perfect continuous: has been teaching."
+ },
+ "052abf700a8af0c2": {
+  "options": [
+   "broadcast",
+   "been broadcast",
+   "broadcasted",
+   "been broadcasted"
+  ],
+  "answer": "a",
+  "explanation": "The past participle of 'broadcast' is 'broadcast': has broadcast."
+ },
+ "607ba793feff284e": {
+  "options": [
+   "cannot have taken",
+   "could not have taking",
+   "cannot take",
+   "could not have taken"
+  ],
+  "answer": "d",
+  "explanation": "Deduction about a past event: she could not have taken the right route."
+ },
+ "ec2694b576755d81": {
+  "options": [
+   "Having to buy",
+   "Having bought",
+   "Having been bought",
+   "Having buy"
+  ],
+  "answer": "b",
+  "explanation": "Perfect participle 'Having bought' shows the earlier action."
+ },
+ "156c616069bd8a10": {
+  "options": [
+   "can't help to laugh",
+   "couldn't help laugh",
+   "couldn't help laughing",
+   "couldn't help to laugh"
+  ],
+  "answer": "c",
+  "explanation": "'Couldn't help' + gerund: couldn't help laughing."
+ },
+ "a5d0eedec6d1b410": {
+  "options": [
+   "read",
+   "would have read",
+   "will read",
+   "have read"
+  ],
+  "answer": "b",
+  "explanation": "The ideal 'will have read' is not offered; 'would have read' is the closest (conditional perfect)."
+ },
+ "9dd74647945e1026": {
+  "options": [
+   "must have had",
+   "needn't have had",
+   "couldn't have had",
+   "had to have"
+  ],
+  "answer": "c",
+  "explanation": "A very good dinner for N1.00 is impossible: you couldn't have had one."
+ },
+ "7f6e86032fcc7912": {
+  "options": [
+   "can't have submitted",
+   "couldn't have submited",
+   "didn't need to submitted",
+   "needn't have submitted"
+  ],
+  "answer": "d",
+  "explanation": "Three would have been enough: you needn't have submitted eight (past unnecessary action)."
+ },
+ "b03dc2fb236e7ef6": {
+  "options": [
+   "will be affecting",
+   "are affecting",
+   "is affecting",
+   "was affecting"
+  ],
+  "answer": "c",
+  "explanation": "The subject 'display' is singular: is affecting morals."
+ },
+ "89fb7cdb44f5a8cf": {
+  "options": [
+   "for who/to live",
+   "for whom/lives",
+   "by whose/living",
+   "whose/life"
+  ],
+  "answer": "d",
+  "explanation": "Possessive relative 'whose profit' and 'making LIFE difficult' (noun, not the verb 'lives')."
+ },
+ "6ef48f37579526eb": {
+  "options": [
+   "prevent/rush/dashing",
+   "preventing/rushing/to dash",
+   "to prevent/rushing/dashing",
+   "to prevent/rush/dash"
+  ],
+  "answer": "c",
+  "explanation": "Purpose 'to prevent' + parallel gerunds: people RUSHING out and DASHING across."
+ },
+ "450a6a1525aa59e1": {
+  "options": [
+   "has been playing/would",
+   "is playing/would",
+   "has played/should",
+   "plays/will"
+  ],
+  "answer": "a",
+  "explanation": "'Since 6 p.m.' takes the present perfect continuous; 'I wish he WOULD turn it off' shows annoyance."
+ },
+ "2f5958fb35638bac": {
+  "options": [
+   "would be",
+   "have been",
+   "were",
+   "had been"
+  ],
+  "answer": "d",
+  "explanation": "Third conditional: If they HAD BEEN caught, they would have been lynched."
+ },
+ "c33b257d2e77a687": {
+  "options": [
+   "would have taking",
+   "was going to take",
+   "would be taking",
+   "would have taken"
+  ],
+  "answer": "d",
+  "explanation": "'Had he known' takes the conditional perfect: he would have taken his umbrella."
+ },
+ "58121ef6942b03fb": {
+  "options": [
+   "broke through",
+   "broke lose",
+   "broke loose",
+   "broke away"
+  ],
+  "answer": "c",
+  "explanation": "The dog 'broke loose' (freed itself) from its chain. ('Broke away' is also possible; 'broke loose' best fits a physical restraint.)"
+ },
+ "07e34c1b113b50e6": {
+  "options": [
+   "their",
+   "their's",
+   "theirs",
+   "there"
+  ],
+  "answer": "c",
+  "explanation": "The possessive pronoun standing alone is 'theirs' (= their share)."
+ },
+ "d86a9cdb526e9e36": {
+  "options": [
+   "were broadcast",
+   "were broadcasted",
+   "was broadcast",
+   "was broadcasted"
+  ],
+  "answer": "c",
+  "explanation": "'News' is uncountable (singular) and the past participle of 'broadcast' is 'broadcast'."
+ },
+ "26d9ab737ac5c9ce": {
+  "options": [
+   "has",
+   "have",
+   "gets",
+   "take"
+  ],
+  "answer": "a",
+  "explanation": "'Each' is singular: each contestant HAS a chance (possesses the possibility of winning)."
+ },
+ "eec61ed2d6e170b3": {
+  "options": [
+   "whom",
+   "whose",
+   "which",
+   "who"
+  ],
+  "answer": "d",
+  "explanation": "Subject of 'works' needs the subject relative pronoun 'who'."
+ },
+ "ee68fc2285c894de": {
+  "options": [
+   "in",
+   "on",
+   "with",
+   "by"
+  ],
+  "answer": "d",
+  "explanation": "Transport without an article takes 'by': by bus."
+ },
+ "f780c021d0306711": {
+  "options": [
+   "at",
+   "about",
+   "with",
+   "on"
+  ],
+  "answer": "a",
+  "explanation": "One 'stares AT' something or someone."
+ },
+ "56f8e5e43a19aaf9": {
+  "options": [
+   "to",
+   "in",
+   "from",
+   "with"
+  ],
+  "answer": "b",
+  "explanation": "'Result in' = cause."
+ },
+ "b599ae48f56e4a76": {
+  "options": [
+   "with",
+   "in",
+   "for",
+   "on"
+  ],
+  "answer": "d",
+  "explanation": "One 'insists on' something."
+ },
+ "02f1baa2599a897f": {
+  "options": [
+   "about",
+   "for",
+   "of",
+   "with"
+  ],
+  "answer": "c",
+  "explanation": "One is afraid 'of' something."
+ },
+ "11b1d3cab6adc9dc": {
+  "options": [
+   "to",
+   "at",
+   "for",
+   "in"
+  ],
+  "answer": "a",
+  "explanation": "'Rush TO' a place."
+ },
+ "78d46b47137e1750": {
+  "options": [
+   "away",
+   "out",
+   "in",
+   "off"
+  ],
+  "answer": "c",
+  "explanation": "'Taken in' = deceived."
+ },
+ "d460b012874eba0a": {
+  "options": [
+   "for failure",
+   "in failing",
+   "to fail",
+   "for failing"
+  ],
+  "answer": "d",
+  "explanation": "'Sorry FOR' + gerund: sorry for failing to attend."
+ },
+ "db2c60451be7e1ff": {
+  "options": [
+   "at",
+   "in",
+   "for",
+   "on"
+  ],
+  "answer": "d",
+  "explanation": "'Keep your mind ON' the job."
+ },
+ "fa522651f375d50a": {
+  "options": [
+   "does he want",
+   "he wants",
+   "he does want",
+   "he wanted"
+  ],
+  "answer": "d",
+  "explanation": "Embedded question takes statement order with backshift: 'depended on what he wanted'."
+ },
+ "0f2060228026def5": {
+  "options": [
+   "I am working",
+   "I'm working",
+   "I am to work",
+   "I shall have worked"
+  ],
+  "answer": "a",
+  "explanation": "The full form 'I am working in my farm' fits the formal register of the sentence."
+ },
+ "92ca3d48d57afd31": {
+  "options": [
+   "started writing",
+   "wrote",
+   "had started writing",
+   "have written"
+  ],
+  "answer": "c",
+  "explanation": "An action completed before another past action takes the past perfect: had started writing."
+ },
+ "0f6f5901bcf4937a": {
+  "options": [
+   "was beginning to wane",
+   "was waning",
+   "began to wane",
+   "had begun to wane"
+  ],
+  "answer": "c",
+  "explanation": "After the past perfect 'had conceded', the main clause takes the simple past: began to wane."
+ },
+ "ec43b69d485b4e1c": {
+  "options": [
+   "costed",
+   "had cost",
+   "had valued",
+   "has costed"
+  ],
+  "answer": "c",
+  "explanation": "The verb that fits '... at ten million Naira' is 'valued' (past perfect 'had valued')."
+ },
+ "84a00f29147ca3f1": {
+  "options": [
+   "needs",
+   "need",
+   "needs to",
+   "need to"
+  ],
+  "answer": "a",
+  "explanation": "'James' is singular: James needs reminding (needs to be reminded)."
+ },
+ "55b1e61d37d5d5b2": {
+  "options": [
+   "occurence",
+   "ocurence",
+   "occurrence",
+   "ocurrence"
+  ],
+  "answer": "c",
+  "explanation": "Correct spelling: 'occurrence' (double c, double r)."
+ },
+ "77974169003509f7": {
+  "options": [
+   "into",
+   "with",
+   "of",
+   "out of"
+  ],
+  "answer": "d",
+  "explanation": "'Ran out of luck' = his luck came to an end."
+ },
+ "c44f7b8613f05c3e": {
+  "options": [
+   "robbing",
+   "rubbing",
+   "robing",
+   "robbed"
+  ],
+  "answer": "a",
+  "explanation": "The thief was robbing the passengers (gerund after 'was')."
+ },
+ "11e026155814fbc8": {
+  "options": [
+   "from",
+   "away",
+   "into",
+   "on"
+  ],
+  "answer": "a",
+  "explanation": "One 'desists from' doing something."
+ },
+ "a60068af91c7ebc0": {
+  "options": [
+   "damages",
+   "heavy damages",
+   "destruction",
+   "damage"
+  ],
+  "answer": "d",
+  "explanation": "'Damage to my car' uses the uncountable noun 'damage'."
+ },
+ "24f5dd0665baf6ed": {
+  "options": [
+   "informations",
+   "an information",
+   "some informations",
+   "information"
+  ],
+  "answer": "d",
+  "explanation": "'Information' is uncountable - no plural, no article."
+ },
+ "3fa5fcf9fce913c1": {
+  "options": [
+   "in debt",
+   "rich",
+   "a socialist",
+   "dressed in red"
+  ],
+  "answer": "a",
+  "explanation": "'In the red' means in debt (overdrawn)."
+ },
+ "44539a5b7ef05a25": {
+  "options": [
+   "flog the price",
+   "reduce the price",
+   "beat the salesman",
+   "control the price"
+  ],
+  "answer": "b",
+  "explanation": "'Beat down the price' = haggle it lower."
+ },
+ "35c706ca82032353": {
+  "options": [
+   "ask questions about the friend",
+   "inquire about the friend's welfare",
+   "go after the friend",
+   "take after the friend"
+  ],
+  "answer": "b",
+  "explanation": "'Ask after' someone = enquire about their health/welfare."
+ },
+ "f6424ae3b97f8da3": {
+  "options": [
+   "a fact that is very secret",
+   "an open matter",
+   "a secret known to everybody",
+   "a secret told in the open air"
+  ],
+  "answer": "c",
+  "explanation": "An 'open secret' is something supposedly secret but known to all."
+ },
+ "6e03388ade6bbdee": {
+  "options": [
+   "put it by one's side",
+   "put it in a side pocket for future use",
+   "keep something for some special purpose",
+   "protect it"
+  ],
+  "answer": "c",
+  "explanation": "To 'put something aside' is to reserve it for later or a special purpose."
+ },
+ "4b823d64f22d9c84": {
+  "options": [
+   "there is not muchconsideration for the health of the inhabitants.",
+   "there is deliberate effort to inconvenience the people",
+   "projects are carried out without approval",
+   "the inconveniences suffered by the inhabitants will be for a while."
+  ],
+  "answer": "d",
+  "explanation": "The speaker assures that 'such inconveniences are temporary and will soon yield final tangible results' - they will be for a while."
+ },
+ "9063f35eec6d4bfd": {
+  "options": [
+   "the development activity will not be intense.",
+   "it will not be easy to convince the Government of our executive ability",
+   "our final results will be unreliable.",
+   "the road diversions and other inconveniences will continue."
+  ],
+  "answer": "b",
+  "explanation": "The second reason is to assure Government 'we are up to the task' - unless spending in good time is shown, that assurance fails."
+ },
+ "5816c1dc12d22d47": {
+  "options": [
+   "regard for space.",
+   "beneficial psychological effects",
+   "regard for health",
+   "consideration for beauty."
+  ],
+  "answer": "d",
+  "explanation": "'An eye to aesthetics' = attention to beauty."
+ },
+ "8747e49ec96ce9fc": {
+  "options": [
+   "it is necessary to establish the Works and Services Complex in the University.",
+   "beauty should not be taken into consideration when building on such a small space as we have",
+   "the gateway to the university is being rebuilt",
+   "major part of the project should be completed in the next few weeks."
+  ],
+  "answer": "c",
+  "explanation": "The opening sentence explains WHY the approach (gateway) is being restructured: traffic flow, security and a proper introduction."
+ },
+ "7b8197dd948a7418": {
+  "options": [
+   "to show that we are capable of executing approved projects.",
+   "to convince the Government that we can be trusted with task.",
+   "the inconvenience currently being experienced will go on indefinitely.",
+   "we have the capacity to complete worthy projects within the scheduled time."
+  ],
+  "answer": "c",
+  "explanation": "The passage says the OPPOSITE - the inconveniences are temporary - so 'indefinitely' is NOT one of the author's reasons."
+ },
+ "61077aeed919663b": {
+  "options": [
+   "some prisoners are unwilling to work.",
+   "work is a privilege",
+   "it is an additional punishment",
+   "it is a means of rehabilitation."
+  ],
+  "answer": "c",
+  "explanation": "'Those magistrates ... looked upon strenuous work as an additional punishment.'"
+ },
+ "a0892ae4d9a3efcc": {
+  "options": [
+   "training the prisoners to have satisfaction in work.",
+   "developing in them a pride in a sense of achievement.",
+   "developing in them more satisfaction in work than in crime.",
+   "helping them to accelerate their reform and discharge."
+  ],
+  "answer": "d",
+  "explanation": "The twofold purpose is 'training for work and training by work' (satisfaction, pride, social desirability) - accelerating discharge is never mentioned."
+ },
+ "2e42c290a9e9aac6": {
+  "options": [
+   "is a privilege for the prisoners",
+   "may do more harm than good",
+   "is part of their punishment",
+   "is a right and proper thing"
+  ],
+  "answer": "b",
+  "explanation": "The author warns that treating work as punishment 'confirms them in their old way of life' - it may do more harm than good."
+ },
+ "a29787fa8ce38628": {
+  "options": [
+   "crime does not pay",
+   "prisoners should be made to work hard",
+   "work is more desirable than crime",
+   "work in prison without a purpose is bad"
+  ],
+  "answer": "d",
+  "explanation": "The closing line: these benefits 'can only come when the work itself has a purpose' - purposeless work is bad."
+ },
+ "06c6914bce712f4f": {
+  "options": [
+   "deforming",
+   "agonizing",
+   "destructive",
+   "corrupting"
+  ],
+  "answer": "d",
+  "explanation": "'Demoralizing' here means eroding morale and character - corrupting (idle hours degrade the prisoner)."
+ },
+ "9364eac4c2c74d37": {
+  "options": [
+   "man is both beast and human",
+   "man could be worse than a beast if he wants to",
+   "he liked beasts more than man",
+   "really, a man cannot be a beast."
+  ],
+  "answer": "b",
+  "explanation": "The passage glosses it: 'few beasts behave as badly as man when man makes up his mind to behave badly' - man can be worse than a beast."
+ },
+ "0613b54ae0d8ac94": {
+  "options": [
+   "it no longer believes in God",
+   "ambition has made people greedy",
+   "the technique of influencing people is no more",
+   "people are just too selfish."
+  ],
+  "answer": "c",
+  "explanation": "'The art of changing people has been lost in the modern world. That is why the modern world has lost its way.'"
+ },
+ "e443eb77713cba82": {
+  "options": [
+   "leave other people alone",
+   "assume that human nature is bad",
+   "accept human nature as it is since it is immutable.",
+   "leave the world as it is."
+  ],
+  "answer": "c",
+  "explanation": "Most people 'make the best of it as it is and assume that it is the raw material of life which cannot be altered' - they accept it as immutable."
+ },
+ "92ddcf01688f4ac1": {
+  "options": [
+   "nobody thinks it can alter human nature",
+   "most people do not believe in God",
+   "being in a position of responsibility nullifies the importance of faith",
+   "the faithful are very few in the world anyway."
+  ],
+  "answer": "a",
+  "explanation": "Faith is irrelevant 'because they do not expect faith to change men'."
+ },
+ "4b9ac160b4606958": {
+  "options": [
+   "in capitalist countries",
+   "in communist countries",
+   "in less developed countries",
+   "all over the world."
+  ],
+  "answer": "d",
+  "explanation": "'All materialists, whether of the right or the left ... All over the world' - materialists are everywhere."
+ },
+ "97647df897dadd6b": {
+  "options": [
+   "Vanity",
+   "Lack of respect for others",
+   "Humility",
+   "Arrogance"
+  ],
+  "answer": "c",
+  "explanation": "Zacharia is vain, conceited, haughty and irreverent - humility is the quality he does NOT have."
+ },
+ "1c656f29c4b2ab09": {
+  "options": [
+   "wealth",
+   "the life of the towns",
+   "the appearance of the young men",
+   "food."
+  ],
+  "answer": "d",
+  "explanation": "'Perhaps they're only after childish things, a bit of bread or a pot of jam, knowing that he's a cook' - food."
+ },
+ "b168fdc73d04f69b": {
+  "options": [
+   "attractive",
+   "religious",
+   "modern",
+   "easily led"
+  ],
+  "answer": "d",
+  "explanation": "'My father often says women are like children in their desires' - impressionable and easily led."
+ },
+ "3b7b99872da6be83": {
+  "options": [
+   "things were not as good as they used to be",
+   "women were foolish",
+   "the world was corrupt",
+   "the love of money was the root of all evil"
+  ],
+  "answer": "c",
+  "explanation": "Her cry 'Just money! Money! Ah, what a world!' condemns the moral corruption of the world around her."
+ },
+ "a5fb87567a947420": {
+  "options": [
+   "reading a book",
+   "staring at the girl",
+   "pretending to read",
+   "looking through a magazine"
+  ],
+  "answer": "c",
+  "explanation": "'He took out a book and pretended to do the same' - he was pretending to read."
+ },
+ "620aae07093e1b65": {
+  "options": [
+   "it was summer",
+   "she was attractive",
+   "he wanted to read her magazine",
+   "she smiled at him"
+  ],
+  "answer": "b",
+  "explanation": "'He found her attractive and wanted to see her again.'"
+ },
+ "4097188d9f869929": {
+  "options": [
+   "writing a letter to her",
+   "ringing her up",
+   "waiting at the station",
+   "handing in a short note in a hurry"
+  ],
+  "answer": "d",
+  "explanation": "He wrote his number on an envelope and 'threw it at her' - a short note handed over in a hurry."
+ },
+ "04a6574747e1ab47": {
+  "options": [
+   "his natural shyness",
+   "the station clock being out of order",
+   "the time given by Jim -- 9 o'clock p.m.?",
+   "Jim's faulty wrist watch"
+  ],
+  "answer": "c",
+  "explanation": "'Ring me at nine' was ambiguous - he meant 9 p.m. and she rang at 9 a.m. the next morning."
+ },
+ "7390659728f73e4a": {
+  "options": [
+   "because natural quartz is pure",
+   "to maintain hygiene in factory work",
+   "to satisfy the precise needs of importers.",
+   "to satisfy the exact requirements of science."
+  ],
+  "answer": "d",
+  "explanation": "Natural quartz is often impure; manufactured crystals are pure 'to satisfy the precise needs of science'."
+ },
+ "f8df24c87150fe5a": {
+  "options": [
+   "only in a few devices",
+   "in a lot of devices",
+   "in wrist watches",
+   "for jewellery"
+  ],
+  "answer": "b",
+  "explanation": "Quartz is used 'in an astonishing number of devices'."
+ },
+ "fbe58a0d7e8e33cf": {
+  "options": [
+   "superior.",
+   "inferior",
+   "just the same",
+   "limited in use."
+  ],
+  "answer": "a",
+  "explanation": "Manufactured crystals are 'exceptionally pure' while natural ones are often not pure enough - superior."
+ },
+ "097a3ee775b53eff": {
+  "options": [
+   "helped to produce quartz",
+   "made radio and television inaccessible to theworking populace",
+   "made transmitters and receivers smaller and lighter.",
+   "retarded progress in electronics."
+  ],
+  "answer": "c",
+  "explanation": "Tiny transistors replaced the 'much larger thermionic valves' - smaller and lighter equipment."
+ },
+ "3b9701c86aeadf0f": {
+  "options": [
+   "in Brazil",
+   "from tiny transistors",
+   "in an astonishing number of devices",
+   "from natural crystals within steel cylinders."
+  ],
+  "answer": "d",
+  "explanation": "Small pieces of natural crystal are grown inside long steel cylinders."
+ },
+ "ab8512bf690f2f79": {
+  "options": [
+   "desire for self-expression.",
+   "need to sell their works",
+   "tastes and wishes of the society",
+   "creative imagination"
+  ],
+  "answer": "c",
+  "explanation": "Artists are 'socially conditioned' - they depend on the approval of their patrons (society's tastes)."
+ },
+ "d5287df5fd902c53": {
+  "options": [
+   "studies only social conditioning",
+   "is interested in art and artists",
+   "studies social conditions and other things",
+   "studies the origins of man."
+  ],
+  "answer": "c",
+  "explanation": "Social conditioning is only 'part of the field of study' of the social anthropologist, who studies social life broadly."
+ },
+ "a404e571592e7ef2": {
+  "options": [
+   "we know that African art is entirely influenced by tradition.",
+   "traditional art arises from the customs of the people",
+   "an artist's predecessors solely determine the nature of his work",
+   "we do not know the extent to which an artist is influenced by his society"
+  ],
+  "answer": "d",
+  "explanation": "The study is needed because the assumption that tradition alone shapes the work has not been tested - we do not know the extent of society's influence."
+ },
+ "190048bbfb843e30": {
+  "options": [
+   "the artist is influenced both by the society and byhis own creative imagination",
+   "there is an irreconcilable conflict between an artist's creativity and the demands that society makes on him.",
+   "few works of art are entirely original",
+   "the individual artist needs to be informed about the traditions of the society."
+  ],
+  "answer": "a",
+  "explanation": "The 'dialectic' is the interplay of two forces: the informing tradition (society) and the individual genius."
+ },
+ "0d8d466d1a179b12": {
+  "options": [
+   "The African artist is influenced by his society, but the European artist is not",
+   "In both African and European art there is a blend of tradition and individual creativity",
+   "African art is tribal, but European art is not",
+   "African artists are more imitative than European artists."
+  ],
+  "answer": "b",
+  "explanation": "'In both cases the work of art is the outcome of a dialectic between the informing tradition and the individual genius.'"
+ },
+ "2458fb70ff417183": {
+  "options": [
+   "telling a story.",
+   "finding his trout and showing it to them",
+   "taking them down to the river",
+   "picking up a fish and looking for more."
+  ],
+  "answer": "b",
+  "explanation": "He proved his claim by finding the trout in the grass and showing it to them - then pretended to hunt for more."
+ },
+ "c7a4dbeb6dc7d962": {
+  "options": [
+   "carried out only in China",
+   "the breeding of silkworms for the production for silk",
+   "the research done on silkworms",
+   "the breeding of silkworms in Malawi."
+  ],
+  "answer": "b",
+  "explanation": "Sericulture = breeding silkworms to produce silk (the '-culture' of sericum/silk)."
+ },
+ "b4b109def1cc97fb": {
+  "options": [
+   "after years of hard work and research by the Empress",
+   "by accident",
+   "in the search for a more durable fibre for making cloth.",
+   "by design."
+  ],
+  "answer": "b",
+  "explanation": "She dropped a cocoon into boiling water and a thread unwound - a chance discovery."
+ },
+ "63a185738709ac34": {
+  "options": [
+   "cannot survive in a warm climate",
+   "may be reared on any tree",
+   "do well in areas with a warm climate",
+   "are destroyed by heat."
+  ],
+  "answer": "c",
+  "explanation": "Researchers say silkworms 'do well in areas with warm climatic conditions'."
+ },
+ "d4003a875342217f": {
+  "options": [
+   "try to breed cocoons which would produce more silk",
+   "determine the survival rate of silkworms",
+   "find out the most suitable areas and conditions for rearing silkworms",
+   "search for better method of rearing silk worms"
+  ],
+  "answer": "c",
+  "explanation": "The station works 'to determine favourable silkworm rearing conditions and areas' for mulberry trees."
+ },
+ "9e5fd1531044ac2b": {
+  "options": [
+   "Nowhere in this country is food sold for one naira.",
+   "The price per meal at the Sports Club Cafeteria is one naira.",
+   "It is rare for anybody to feed satisfactorily with one naira in any hotel in the country",
+   "Ordinarily, one naira cannot buy much in the country."
+  ],
+  "answer": "a",
+  "explanation": "The cafeteria itself sells meals at one naira, so 'nowhere... for one naira' is NOT implied."
+ },
+ "0aec112da87cd316": {
+  "options": [
+   "everybody at the Club Cafeteria queues",
+   "club members can always break a queue at the Cafeteria",
+   "people always break queues in the Cafeteria on the pretext that they are V.I.Ps",
+   "there is nothing wrong in breaking queues."
+  ],
+  "answer": "c",
+  "explanation": "Obi says to pose as a V.I.P. since 'V.I.Ps don't wear badges on their faces' - impostors break queues."
+ },
+ "650f35bc33f4c5e8": {
+  "options": [
+   "an impostor is one who claims privileges",
+   "to get along must always imply making claims to privileges",
+   "it is always easy to recognize V.I.Ps in Nigeria, because they are always laying claim to privileges",
+   "there are many impostors laying claim to privileges in Nigeria"
+  ],
+  "answer": "d",
+  "explanation": "'You mean there are many impostors here? - Certainly, and many people with privileges too.'"
+ },
+ "974a118265e29124": {
+  "options": [
+   "irresponsible",
+   "selfish",
+   "'go-getters'",
+   "epitomes of the Nigeria society."
+  ],
+  "answer": "d",
+  "explanation": "Their cynicism about posing and privileges mirrors the society around them - 'After all, this is Nigeria.'"
+ },
+ "63f76f3b78c6084f": {
+  "options": [
+   "Adam's apple",
+   "throat pill",
+   "liquid",
+   "large morsel."
+  ],
+  "answer": "d",
+  "explanation": "A 'bolus' is a large lump or mouthful of chewed food."
+ },
+ "51fb4a898d368ef8": {
+  "options": [
+   "they were on their honeymoon",
+   "they had just got married",
+   "they hardly notice the sun",
+   "Ntanya worked very hard in the field."
+  ],
+  "answer": "c",
+  "explanation": "The passage states the reason: 'since neither of them hardly noticed any more the sun come up and go down' - they lost track of days."
+ },
+ "7b27e92dee507e92": {
+  "options": [
+   "they would get more from Ntanya",
+   "she cooked it with extra care",
+   "she kept most of it for her husband",
+   "she could not afford meat."
+  ],
+  "answer": "c",
+  "explanation": "She 'reserve[d] the whole chunk for her husband', giving the children only bits."
+ },
+ "d97740b5d6a9189c": {
+  "options": [
+   "his mother",
+   "his wife",
+   "his aunt",
+   "his grand-mother"
+  ],
+  "answer": "b",
+  "explanation": "'Mother' is Ntanya's affectionate term for Teresa, his wife and the mother of his children."
+ },
+ "6c23058f7387d1a0": {
+  "options": [
+   "Ntanya would eat to his satisfaction",
+   "Ntanya would say 'Thank you mother'",
+   "she could cook again",
+   "every bolus would go down her own throat."
+  ],
+  "answer": "a",
+  "explanation": "She lied about eating so that Ntanya would eat the whole meal to his satisfaction."
+ },
+ "cb0603f0d978b24c": {
+  "options": [
+   "JAMB",
+   "artists",
+   "mathematicians",
+   "the author of the passage."
+  ],
+  "answer": "d",
+  "explanation": "The passage presents the author's own argument and views."
+ },
+ "594dc69bbf139237": {
+  "options": [
+   "a contradiction",
+   "an analogy",
+   "an irony",
+   "a lie"
+  ],
+  "answer": "b",
+  "explanation": "Calling Mathematics a 'queen' is an analogy (comparison) with monarchy."
+ },
+ "aed5fad2845e1ded": {
+  "options": [
+   "the writer is a mathematician",
+   "the writer wants to distinguish between a concept and a subject",
+   "it is the normal way of writing about the sciences",
+   "the writer is confused."
+  ],
+  "answer": "b",
+  "explanation": "The capital M honours Mathematics as the supreme concept being personified, distinguishing it from the ordinary school subject."
+ },
+ "ae7ebad1c37cf77f": {
+  "options": [
+   "questions posed for the reader to answer",
+   "statement put in the form of a question",
+   "question combined with a statement",
+   "pattern which illustrates beauty, harmony and order in language."
+  ],
+  "answer": "b",
+  "explanation": "It is a rhetorical question - a statement ('Mathematics IS an art') dressed as a question."
+ },
+ "01e132bb41af0e34": {
+  "options": [
+   "its main principle is made use of by the arts",
+   "it involves drawing of figures",
+   "it is a form of Fine Arts",
+   "it also involves a study of beauty, harmony and order."
+  ],
+  "answer": "d",
+  "explanation": "Like poetry, music and painting, mathematics arranges elements into patterns of 'beauty, harmony and logical order'."
+ },
+ "45a6d97341e17b81": {
+  "options": [
+   "a section of his constituency",
+   "his entire constituency",
+   "his campaigner",
+   "a person having voting rights where he is living"
+  ],
+  "answer": "d",
+  "explanation": "A 'constituent' is a voter living in the constituency the senator represents."
+ },
+ "f604ed3058bcdcfa": {
+  "options": [
+   "grossly insulted",
+   "greeted",
+   "fought with",
+   "went and spoke to"
+  ],
+  "answer": "d",
+  "explanation": "To 'accost' is to approach and speak to someone."
+ },
+ "2535c35504f8063f": {
+  "options": [
+   "has been spent",
+   "has been paid into the government treasury",
+   "has been saved by Abu O. Abu",
+   "will be used for future campaigns."
+  ],
+  "answer": "a",
+  "explanation": "'Every kobo of it has been used in defraying political campaign expenses' - it has been spent."
+ },
+ "05b9c520245ccbd0": {
+  "options": [
+   "a corrupt politician",
+   "the administrator of the fund",
+   "a government official",
+   "a citizen"
+  ],
+  "answer": "b",
+  "explanation": "The senator directs Tony to Abu O. Abu 'to get details of the fund' and calls him 'the Administrator'."
+ },
+ "621b8bc52ba4eed3": {
+  "options": [
+   "the children scolding the rag-dolls",
+   "the plain porridge",
+   "their breaking nerves",
+   "the land."
+  ],
+  "answer": "a",
+  "explanation": "'This' refers to the children's game just described - scolding the rag-dolls."
+ },
+ "05ad2cce086aae6e": {
+  "options": [
+   "the land was ready and ploughed",
+   "they ate plain porridge with no milk",
+   "the sun danced dizzily in the sky",
+   "it was impossible to plant seeds."
+  ],
+  "answer": "d",
+  "explanation": "The rain fled, so 'it was impossible to plant corn, maize, pumpkin and water-melon seeds in the dry earth' - the cause of their despair."
+ },
+ "d3fdb1b9b396ac7f": {
+  "options": [
+   "building a house with sand",
+   "being happy in the house",
+   "playing in the house",
+   "imitating running a home like adults"
+  ],
+  "answer": "d",
+  "explanation": "They played 'making house like their mother ... in an exact imitation of their own mother'."
+ },
+ "d18e331d0e156f55": {
+  "options": [
+   "with",
+   "for",
+   "in",
+   "to."
+  ],
+  "answer": "c",
+  "explanation": "A company 'deals in' a product (trades in it). ('Deals with' would mean handles, but 'deals in' is the trade collocation.)"
+ },
+ "80ff0bf13d554474": {
+  "options": [
+   "trichloromethane and tetrachloromethane",
+   "chloroethene and dichloroethene",
+   "trichloroethene and tetrachloroethene",
+   "chloroethane and dichloroethane"
+  ],
+  "answer": "c",
+  "explanation": "Dry-cleaning uses the chloroalkenes trichloroethene and tetrachloroethene as solvents. (The OCR cut the second member of each pair; the key follows from 'trichloroethene'.)"
+ },
+ "88dafc19b440f390": {
+  "options": [
+   "CCl4",
+   "CHCl3",
+   "CH2Cl2",
+   "CH3Cl"
+  ],
+  "answer": "b",
+  "explanation": "Trichloromethane (chloroform, CHCl3) is the haloalkane used as an anaesthetic. (Subscripts restored - OCR had stripped them.)"
+ },
+ "6205ebd147f3e085": {
+  "options": [
+   "kinetic energy of particles",
+   "Random motion of particles",
+   "Orderliness of particles",
+   "Mass of particles"
+  ],
+  "answer": "a",
+  "explanation": "Kinetic energy is a property of moving things generally, not peculiar to matter; the other three describe material particles. (One option was a duplicate; the fourth is an honest distractor rewrite.)"
+ },
+ "39e63707a2f13988": {
+  "options": [
+   "sulphur (VI) oxide",
+   "hydrogen chloride",
+   "sulphur (IV) oxide",
+   "hydrogen sulphide"
+  ],
+  "answer": "d",
+  "explanation": "Hydrogen sulphide blackens lead(II) ethanoate paper (black PbS). (One option was a duplicate; the fourth is an honest distractor rewrite.)"
+ },
+ "9bba32747616ea69": {
+  "options": [
+   "LiCl",
+   "NaCl",
+   "CaCl2",
+   "MgCl2"
+  ],
+  "answer": "c",
+  "explanation": "Calcium salts give a brick-red flame. (Subscripts restored - OCR had mangled the formulas.)"
+ },
+ "8f00f09dd67caee9": {
+  "options": [
+   "1-propanol and 2-propanol",
+   "1-propanol and methoxyethane",
+   "2-propanol and methoxyethane",
+   "propanal and propanone"
+  ],
+  "answer": "a",
+  "explanation": "C3H8O has the alcohol isomers 1-propanol and 2-propanol (and the ether methoxyethane). (Duplicate pair collapsed into honest distractors.)"
+ },
+ "f71f3195f9ef0c95": {
+  "options": [
+   "glucose and starch",
+   "maltose and starch",
+   "sucrose and fructose",
+   "glucose and fructose"
+  ],
+  "answer": "b",
+  "explanation": "Maltose C12(H2O)11 and starch (C6H10O5)n both have x not equal to y. (Duplicate pair collapsed into an honest distractor.)"
+ },
+ "7995c5fe80942350": {
+  "options": [
+   "CH2O",
+   "C2H4O2",
+   "C6H12O6",
+   "C3H6O3"
+  ],
+  "answer": "c",
+  "explanation": "Empirical CH2O (mass 30); 180/30 = 6, so the molecular formula is C6H12O6. (Subscripts restored - OCR had stripped them.)"
+ },
+ "ffed66f3efdfc4e2": {
+  "options": [
+   "CnH2n+2X",
+   "CnH2n+1X",
+   "CnH2nX",
+   "CnH2n-1X"
+  ],
+  "answer": "b",
+  "explanation": "Saturated monohaloalkanes have the general formula CnH2n+1X. (Subscripts restored and key recomputed against the clean list.)"
+ },
+ "72f2469cf5b87b93": {
+  "options": [
+   "He had no hatred for his brothers",
+   "He had no axe and therefore could not work",
+   "He had no real reason to quarrel",
+   "He had no vested interest in the matter"
+  ],
+  "answer": "d",
+  "explanation": "'No axe to grind' = no private or selfish motive - no vested interest. (Duplicate pair collapsed into honest distractors.)"
+ },
+ "56451ab227906314": {
+  "options": [
+   "The Super Eagles were playing their first match in the tournament",
+   "Though the Super Eagles were the defending champions",
+   "Even though the Super Eagles were experienced",
+   "As the best attackers in the tournament"
+  ],
+  "answer": "a",
+  "explanation": "'As debutants ... up against their first opponents by three goals to nil' means they were playing their first tournament match (and won 3-0). (OCR had cut all four options mid-phrase; completions are honest distractor reconstructions around the derivable answer.)"
+ },
+ "eb1b03b1edc86f2f": {
+  "options": [
+   "as if",
+   "like",
+   "as",
+   "to be"
+  ],
+  "answer": "c",
+  "explanation": "USAGE: 'better as a writer' - 'as' + the role played.",
+  "note": "option-set restored from session chunk log (17 Dec): first option had been merged into the stem by OCR"
+ },
+ "d102b28f0a3e9706": {
+  "options": [
+   "glided",
+   "coasted",
+   "wheeled",
+   "taxied"
+  ],
+  "answer": "b",
+  "explanation": "MEANING: to 'coast' is to move without engine power (saving petrol) - the driver coasted down the hills.",
+  "note": "option-set restored from session chunk log (17 Dec): first option had been merged into the stem by OCR"
+ },
+ "d4860ac36259078e": {
+  "options": [
+   "incorrigible",
+   "Imperfect",
+   "Infallible",
+   "indestructible"
+  ],
+  "answer": "c",
+  "explanation": "VOCABULARY: 'infallible' means incapable of making mistakes - nobody is infallible.",
+  "note": "option-set restored from session chunk log (17 Dec): first option had been merged into the stem by OCR"
+ },
+ "c906eea2e1272e6c": {
+  "options": [
+   "discarded earthen black",
+   "discarded black earthen",
+   "earthen discarded black",
+   "black earthen discarded"
+  ],
+  "answer": "b",
+  "explanation": "ADJECTIVE ORDER: condition + colour + material + noun: 'discarded black earthen pot'.",
+  "note": "option-set restored from session chunk log (17 Dec): first option had been merged into the stem by OCR"
+ },
+ "c145533a82c63d7c": {
+  "options": [
+   "isn't it",
+   "didn't we",
+   "not so",
+   "did us"
+  ],
+  "answer": "b",
+  "explanation": "TAG QUESTION: positive statement ('We stood up') takes the negative tag 'didn't we'.",
+  "note": "option-set restored from session chunk log (17 Dec): first option had been merged into the stem by OCR"
+ },
+ "bc72911bef144845": {
+  "options": [
+   "laid down",
+   "laid off",
+   "laid out",
+   "laid"
+  ],
+  "answer": "b",
+  "explanation": "PHRASAL VERB: 'laid off' means dismissed from work.",
+  "note": "option-set restored from session chunk log (17 Dec): first option had been merged into the stem by OCR"
+ },
+ "04d9f12e87634b35": {
+  "options": [
+   "inadequate",
+   "inefficient",
+   "futile",
+   "successful"
+  ],
+  "answer": "c",
+  "explanation": "VOCABULARY: 'futile' means useless - the soldiers stopped when resistance proved useless.",
+  "note": "option-set restored from session chunk log (17 Dec): first option had been merged into the stem by OCR"
+ },
+ "412e7e4aaa7eb770": {
+  "options": [
+   "brochures",
+   "prospectus",
+   "tickets",
+   "handouts"
+  ],
+  "answer": "a",
+  "explanation": "USAGE: one reads 'brochures' carefully before deciding (the prospection literature).",
+  "note": "option-set restored from session chunk log (17 Dec): first option had been merged into the stem by OCR"
+ }
+}
