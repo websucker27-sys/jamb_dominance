@@ -1510,6 +1510,7 @@ async function answerDrill(j) {
   const q = S.drill[S.i];
   const timedOut = j < 0;
   const took = timedOut ? S.speed * 1000 : Date.now() - S.t0;
+  $('#explBox').innerHTML = '<div class="muted small" role="status" aria-live="polite">Checking your answer and saving progress…</div>';
   const r = await post('/api/attempt', {qid: q.qid, chosen: timedOut ? '' : letter(j), time_ms: took});
   S.sess.total++; S.sess.ms += took;
   if (r.correct) S.sess.correct++;

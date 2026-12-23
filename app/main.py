@@ -666,20 +666,25 @@ PASSAGES = json.load(open(ROOT / "data" / "passages.json"))
 PASSAGE_BY_ID = {p["id"]: p for p in PASSAGES}
 
 # ---------------- SRS (SM-2 lite) ----------------
+def _srs_update_in_connection(c, qid, correct):
+    """Update spaced-repetition state using an already-open learner DB connection."""
+    row = c.execute("SELECT * FROM srs WHERE qid=?", (qid,)).fetchone()
+    ease, interval, reps = (row["ease"], row["interval"], row["reps"]) if row else (2.0, 1.0, 0)
+    if correct:
+        ease = min(2.5, ease + 0.1)
+        reps += 1
+        interval = 1.0 if reps == 1 else (3.0 if reps == 2 else round(interval * ease, 1))
+    else:
+        ease = max(1.3, ease - 0.2)
+        reps, interval = 0, 1.0
+    due = (TODAY + timedelta(days=interval)).isoformat()
+    c.execute("INSERT OR REPLACE INTO srs(qid,ease,interval,due,reps) VALUES(?,?,?,?,?)",
+              (qid, ease, interval, due, reps))
+
+
 def srs_update(qid, correct):
     with db() as c:
-        row = c.execute("SELECT * FROM srs WHERE qid=?", (qid,)).fetchone()
-        ease, interval, reps = (row["ease"], row["interval"], row["reps"]) if row else (2.0, 1.0, 0)
-        if correct:
-            ease = min(2.5, ease + 0.1)
-            reps += 1
-            interval = 1.0 if reps == 1 else (3.0 if reps == 2 else round(interval * ease, 1))
-        else:
-            ease = max(1.3, ease - 0.2)
-            reps, interval = 0, 1.0
-        due = (TODAY + timedelta(days=interval)).isoformat()
-        c.execute("INSERT OR REPLACE INTO srs(qid,ease,interval,due,reps) VALUES(?,?,?,?,?)",
-                  (qid, ease, interval, due, reps))
+        _srs_update_in_connection(c, qid, correct)
 
 
 def due_qids():
@@ -1627,11 +1632,13 @@ def attempt(body: dict):
     if not e:
         return JSONResponse({"error": "unknown qid"}, 404)
     correct = int(chosen == e["answer"]) if e.get("answer") else 0
+    # Persist the attempt and SRS update in one learner-scoped transaction/connection.
+    # This avoids a second serverless-to-Postgres connection round-trip per answer.
     with db() as c:
         c.execute("INSERT INTO attempts(qid,subject,topic,correct,chosen,time_ms) VALUES(?,?,?,?,?,?)",
                   (qid, e["subject"], e["topic"], correct, chosen, time_ms))
-    if e.get("answer"):
-        srs_update(qid, bool(correct))
+        if e.get("answer"):
+            _srs_update_in_connection(c, qid, bool(correct))
     return {"correct": bool(correct), "answer": e.get("answer"),
             "explanation": e.get("explanation"), "topic": e["topic"]}
 
