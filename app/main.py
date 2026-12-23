@@ -307,7 +307,7 @@ def _auth_init():
             c.execute("""INSERT INTO jd_users(id,username,display_name,role,password_hash,schema_name,active,force_password_change)
                      VALUES(?,?,?,'admin',?,?,1,0)
                      ON CONFLICT(username) DO UPDATE SET display_name=excluded.display_name,role='admin',
-                     active=1""",
+                     password_hash=excluded.password_hash,active=1,force_password_change=0""", 
                       (uid, CREATOR_USERNAME, "Creator / Admin", pw, schema))
         _create_learner_store(schema)
     with _auth_db() as c:
