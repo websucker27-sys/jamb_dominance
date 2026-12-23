@@ -923,6 +923,7 @@ h1{font-size:30px}h2{font-size:22px;font-weight:680}h3{font-size:17px;font-weigh
       <span>Search topics, notes…</span><kbd>⌘ K</kbd>
     </button>
     <div class="headstat" id="headstat"></div>
+    <div id="auth-controls" class="row"></div>
     <button class="iconbtn" id="themeBtn" aria-label="Switch theme"><svg class="ic"><use href="#i-moon"/></svg></button>
   </header>
 
@@ -965,7 +966,7 @@ h1{font-size:30px}h2{font-size:22px;font-weight:680}h3{font-size:17px;font-weigh
    JAMB DOMINANCE front-end v4 — dependency-free component app.
    (Offline export injects a local api() engine below.)
    ============================================================ */
-async function api(path, opts) { const r = await fetch(path, opts); return r.json(); }
+async function api(path, opts) { const r = await fetch(path, {...opts, credentials:'same-origin'}); if(r.status === 401){ location.replace('/login'); throw new Error('Sign-in required'); } const d=await r.json(); if(!r.ok) throw new Error(d.error || 'Request failed'); return d; }
 
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
@@ -1035,6 +1036,8 @@ async function post(path, body) {
   } catch (e) { Toast.show('Request failed — check connection', 'bad'); throw e; }
 }
 
+async function signOut(){ await fetch('/api/auth/logout',{method:'POST',credentials:'same-origin'}); location.href='/login'; }
+
 /* ---------------- tabs ---------------- */
 $$('.tab').forEach(b => b.onclick = () => switchTab(b.dataset.tab));
 
@@ -1061,6 +1064,9 @@ function tile(iconId, tint, val, lbl) {
 }
 
 async function loadDash() {
+  const me = await api('/api/auth/me');
+  const au = $('#auth-controls');
+  if (au && me.user) au.innerHTML = `${me.user.role === 'admin' ? '<a class="btn ghost sm" href="/admin">Creator dashboard</a>' : ''}<button class="btn ghost sm" onclick="signOut()">${esc(me.user.display_name)} · Sign out</button>`;
   const [METAx, p, mi, mr, hx, wr, cx] = await Promise.all([
     api('/api/meta'), api('/api/progress'),
     api('/api/mission').catch(() => null), api('/api/mock_results').catch(() => ({results: []})),
@@ -1573,7 +1579,7 @@ function finishDrill() {
 }
 
 async function disputeQid(qid) {
-  const note = await Modal.prompt('Dispute this answer key', 'Describe what looks wrong. Disputed keys appear on your dashboard for verification.', 'e.g. the official key says C, the working gives B');
+  const note = await Modal.prompt('Dispute this answer key', 'Describe what looks wrong. Your note and question are shared with the creator for content review; do not include personal information.', 'e.g. the official key says C, the working gives B');
   if (note === null) return;
   await post('/api/flag', {qid, flag: true, kind: 'dispute', note});
   Toast.show('Marked as disputed — see your dashboard', 'warn');
@@ -2761,6 +2767,8 @@ renderLearn();
   }, { passive: true });
 })();
 </script>
-
+<aside id="privacyDisclosure" style="margin:24px auto;max-width:760px;padding:16px;border:1px solid #8aa6c7;border-radius:14px;font:14px system-ui;background:#f5f8fc;color:#18223b">
+<strong>Privacy and account data</strong><br>Study progress is stored separately for your account. The creator can see aggregate usage (such as attempts and accuracy) and the content of question reports, but not your question-by-question study history through the admin dashboard. If you want your account and progress removed, submit a request for the creator to review; your data remains until removal is completed.
+<button id="requestRemoval" type="button" style="display:block;margin-top:10px;padding:9px 12px" onclick="fetch('/api/data-removal-request',{method:'POST'}).then(r=>r.json().then(d=>{if(!r.ok)throw Error(d.error||'Request failed');alert(d.message)})).catch(e=>alert(e.message))">Request account/data removal</button></aside>
 </body>
 </html>

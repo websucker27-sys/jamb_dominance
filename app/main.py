@@ -5,12 +5,12 @@ Adds over v2: per-question SRS scheduling (SM-2 lite), Rasch ability estimator,
 disputed-key workflow, per-question timing + slow-topic analytics, progress
 export/import (device migration), and exam-mock helpers.
 """
-import json, math, random, sqlite3, sys, os, re
+import json, math, random, sqlite3, sys, os, re, contextvars, hashlib, hmac, secrets, time, uuid
 from datetime import date, datetime, timezone, timedelta
 from pathlib import Path
 
-from fastapi import FastAPI
-from fastapi.responses import HTMLResponse, JSONResponse
+from fastapi import FastAPI, Request
+from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
@@ -39,7 +39,7 @@ TODAY = max(datetime.now(LAGOS).date(), date(2026, 12, 15))
 EXAM_DATE = date(2027, 3, 15)
 MOCK_DATE = date(2027, 2, 20)
 
-app = FastAPI(title="JAMB Dominance")
+app = FastAPI(title="JAMB Dominance", docs_url=None, redoc_url=None, openapi_url=None)
 SUBJECTS = ["english", "mathematics", "physics", "chemistry"]
 MOCK_SECTIONS = {"english": 60, "mathematics": 40, "physics": 40, "chemistry": 40}
 
@@ -53,6 +53,39 @@ def norm(s):
 # Vercel uses DATABASE_URL (Supabase Postgres). Local development keeps SQLite.
 DATABASE_URL = os.getenv("DATABASE_URL", "").strip()
 USE_POSTGRES = bool(DATABASE_URL)
+CREATOR_USERNAME = os.getenv("CREATOR_USERNAME", "").strip().lower()
+CREATOR_PASSWORD = os.getenv("CREATOR_PASSWORD", "")
+AUTH_ENABLED = os.getenv("AUTH_ENABLED", "1").lower() not in ("0", "false", "no")
+# Optional non-production namespace for a sandbox schema in a shared Supabase project.
+# Production keeps the existing public + learner_<id> schema names when unset.
+DB_NAMESPACE = os.getenv("JD_DB_NAMESPACE", "").strip().lower()
+if DB_NAMESPACE and not re.fullmatch(r"[a-z][a-z0-9]{0,11}", DB_NAMESPACE):
+    raise RuntimeError("JD_DB_NAMESPACE must be 1–12 lowercase letters/digits and start with a letter.")
+if DB_NAMESPACE and not USE_POSTGRES:
+    raise RuntimeError("JD_DB_NAMESPACE is only supported with PostgreSQL.")
+if DB_NAMESPACE and os.getenv("VERCEL_ENV", "").strip().lower() == "production":
+    raise RuntimeError("JD_DB_NAMESPACE is staging-only and cannot be enabled in Vercel Production.")
+AUTH_SCHEMA = f"jd_{DB_NAMESPACE}_auth" if DB_NAMESPACE else "public"
+LEGACY_SCHEMA = f"jd_{DB_NAMESPACE}_legacy" if DB_NAMESPACE else "public"
+CURRENT_SCHEMA = contextvars.ContextVar("jd_schema", default=LEGACY_SCHEMA)
+AUTH_DB_PATH = ROOT / "data" / "auth.sqlite3"
+AUTH_COOKIE = "jd_session"
+AUTH_SESSION_HOURS = 24 * 14
+if USE_POSTGRES and not AUTH_ENABLED:
+    raise RuntimeError("Authentication cannot be disabled when DATABASE_URL is configured.")
+
+
+def _learner_schema(user_id):
+    if not re.fullmatch(r"[a-f0-9]{32}", str(user_id)):
+        raise ValueError("Invalid internal learner identifier")
+    return f"jd_{DB_NAMESPACE}_learner_{user_id}" if DB_NAMESPACE else f"learner_{user_id}"
+
+
+def _valid_schema_name(schema):
+    if not DB_NAMESPACE:
+        return schema == "public" or bool(re.fullmatch(r"learner_[a-f0-9]{32}", schema))
+    prefix = re.escape(f"jd_{DB_NAMESPACE}_")
+    return bool(re.fullmatch(prefix + r"(?:auth|legacy|learner_[a-f0-9]{32})", schema))
 
 
 def _pg_sql(sql):
@@ -60,7 +93,7 @@ def _pg_sql(sql):
     q = sql.strip()
     # PostgreSQL serial columns replace SQLite AUTOINCREMENT primary keys.
     q = re.sub(r"INTEGER\s+PRIMARY\s+KEY\s+AUTOINCREMENT", "BIGSERIAL PRIMARY KEY", q, flags=re.I)
-    q = re.sub(r"\bts\s+TEXT\s+DEFAULT\s+CURRENT_TIMESTAMP", "ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP", q, flags=re.I)
+    q = re.sub(r"\b(\w+)\s+TEXT(\s+NOT NULL)?\s+DEFAULT\s+CURRENT_TIMESTAMP", lambda m: m.group(1) + " TIMESTAMPTZ" + (m.group(2) or "") + " DEFAULT CURRENT_TIMESTAMP", q, flags=re.I)
     # SQLite's INSERT OR REPLACE becomes a deterministic upsert on the natural key.
     m = re.match(r"INSERT\s+OR\s+REPLACE\s+INTO\s+(srs|flags)\s*\(([^)]+)\)\s*VALUES\s*\(([^)]+)\)", q, re.I)
     if m:
@@ -91,13 +124,80 @@ class _PgConnection:
 
 
 def db():
+    schema = CURRENT_SCHEMA.get()
     if USE_POSTGRES:
+        if not _valid_schema_name(schema):
+            raise RuntimeError("Refusing database access outside the configured schema namespace")
         import psycopg
         from psycopg.rows import dict_row
-        return _PgConnection(psycopg.connect(DATABASE_URL, row_factory=dict_row, connect_timeout=10, sslmode="require", prepare_threshold=None))
-    conn = sqlite3.connect(DB_PATH)
+        from psycopg import sql
+        conn = psycopg.connect(DATABASE_URL, row_factory=dict_row, connect_timeout=10, sslmode="require", prepare_threshold=None)
+        # Each learner has a dedicated schema; in a namespaced preview, every schema stays under JD_DB_NAMESPACE.
+        conn.execute(sql.SQL("SET search_path TO {}").format(sql.Identifier(schema)))
+        return _PgConnection(conn)
+    if AUTH_ENABLED and (schema.startswith("learner_") or (DB_NAMESPACE and schema.startswith(f"jd_{DB_NAMESPACE}_learner_"))):
+        learner_id = schema.removeprefix(f"jd_{DB_NAMESPACE}_learner_" if DB_NAMESPACE else "learner_")
+        if not re.fullmatch(r"[a-f0-9]{32}", learner_id):
+            raise RuntimeError("Invalid learner database scope")
+        path = ROOT / "data" / "learners" / f"{learner_id}.sqlite3"
+        path.parent.mkdir(parents=True, exist_ok=True)
+    else:
+        path = DB_PATH
+    conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row
     return conn
+
+
+def _assert_namespaced_role_isolated():
+    """Fail closed unless the preview DB login is not privileged and cannot create in public."""
+    if not (USE_POSTGRES and DB_NAMESPACE):
+        return
+    import psycopg
+    from psycopg.rows import dict_row
+    with psycopg.connect(DATABASE_URL, row_factory=dict_row, connect_timeout=10,
+                         sslmode="require", prepare_threshold=None) as c:
+        r = c.execute("""SELECT current_user AS role_name,
+            rolsuper AS is_superuser, rolbypassrls AS bypasses_rls,
+            has_database_privilege(current_user,current_database(),'CREATE') AS can_create_schema,
+            has_schema_privilege(current_user,'public','CREATE') AS can_create_public,
+            pg_has_role(current_user,'postgres','MEMBER') AS member_postgres,
+            pg_has_role(current_user,'service_role','MEMBER') AS member_service,
+            pg_has_role(current_user,'anon','MEMBER') AS member_anon,
+            pg_has_role(current_user,'authenticated','MEMBER') AS member_authenticated
+            FROM pg_roles WHERE rolname=current_user""").fetchone()
+        if not r:
+            raise RuntimeError("Could not verify preview database role")
+        if (r["role_name"] in ("postgres", "service_role", "anon", "authenticated") or
+            r["is_superuser"] or r["bypasses_rls"] or not r["can_create_schema"] or
+            r["can_create_public"] or r["member_postgres"] or r["member_service"] or
+            r["member_anon"] or r["member_authenticated"]):
+            raise RuntimeError("JD_DB_NAMESPACE requires a restricted PostgreSQL login: no superuser/BYPASSRLS, no public-schema CREATE, no membership in Supabase privileged roles, and CREATE DATABASE privilege for isolated schemas.")
+        # Existing public progress tables must be protected by RLS with no policies.
+        unsafe = c.execute("""SELECT COUNT(*) n FROM pg_class t JOIN pg_namespace n ON n.oid=t.relnamespace
+            WHERE n.nspname='public' AND t.relkind IN ('r','p')
+              AND (NOT t.relrowsecurity OR EXISTS (
+                SELECT 1 FROM pg_policy p WHERE p.polrelid=t.oid)
+                OR has_table_privilege(current_user, format('%I.%I',n.nspname,t.relname),'SELECT')
+                OR has_table_privilege(current_user, format('%I.%I',n.nspname,t.relname),'INSERT')
+                OR has_table_privilege(current_user, format('%I.%I',n.nspname,t.relname),'UPDATE')
+                OR has_table_privilege(current_user, format('%I.%I',n.nspname,t.relname),'DELETE')
+                OR has_table_privilege(current_user, format('%I.%I',n.nspname,t.relname),'TRUNCATE'))""").fetchone()["n"]
+        if unsafe:
+            raise RuntimeError("Preview namespace refused: public tables are not protected from this role by policy-free RLS and missing table grants.")
+
+
+def _ensure_namespace_schemas():
+    if not (USE_POSTGRES and DB_NAMESPACE):
+        return
+    if not _valid_schema_name(AUTH_SCHEMA) or not _valid_schema_name(LEGACY_SCHEMA):
+        raise RuntimeError("Invalid preview schema namespace")
+    import psycopg
+    from psycopg import sql
+    with psycopg.connect(DATABASE_URL, connect_timeout=10, sslmode="require", prepare_threshold=None) as c:
+        for schema in (AUTH_SCHEMA, LEGACY_SCHEMA):
+            ident = sql.Identifier(schema)
+            c.execute(sql.SQL("CREATE SCHEMA IF NOT EXISTS {}").format(ident))
+            c.execute(sql.SQL("REVOKE ALL ON SCHEMA {} FROM PUBLIC, anon, authenticated, service_role").format(ident))
 
 
 def init_db():
@@ -120,6 +220,10 @@ def init_db():
                 minutes DOUBLE PRECISION, ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)""")
             c.execute("""CREATE TABLE IF NOT EXISTS mistake_causes(
                 id BIGSERIAL PRIMARY KEY, qid TEXT, cause TEXT, ts TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP)""")
+            schema = CURRENT_SCHEMA.get()
+            if not _valid_schema_name(schema):
+                raise RuntimeError("Invalid database schema scope")
+            c.execute(f'REVOKE ALL ON ALL TABLES IN SCHEMA "{schema}" FROM PUBLIC, anon, authenticated, service_role')
         return
     with db() as c:
         c.execute("""CREATE TABLE IF NOT EXISTS attempts(
@@ -143,7 +247,405 @@ def init_db():
         c.execute("""CREATE TABLE IF NOT EXISTS study_log(
             id INTEGER PRIMARY KEY AUTOINCREMENT, subject TEXT, topic TEXT,
             minutes REAL, ts TEXT DEFAULT CURRENT_TIMESTAMP)""")
+_assert_namespaced_role_isolated()
+_ensure_namespace_schemas()
 init_db()
+
+# ---------------- invite-only accounts and creator admin ----------------
+def _auth_db():
+    if USE_POSTGRES:
+        if not _valid_schema_name(AUTH_SCHEMA):
+            raise RuntimeError("Invalid authentication database schema")
+        import psycopg
+        from psycopg.rows import dict_row
+        from psycopg import sql
+        conn = psycopg.connect(DATABASE_URL, row_factory=dict_row, connect_timeout=10,
+                               sslmode="require", prepare_threshold=None)
+        conn.execute(sql.SQL("SET search_path TO {}").format(sql.Identifier(AUTH_SCHEMA)))
+        return _PgConnection(conn)
+    AUTH_DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(AUTH_DB_PATH)
+    conn.row_factory = sqlite3.Row
+    return conn
+
+
+def _auth_init():
+    if not AUTH_ENABLED:
+        return
+    with _auth_db() as c:
+        if USE_POSTGRES:
+            if not _valid_schema_name(AUTH_SCHEMA):
+                raise RuntimeError("Invalid authentication schema")
+            c.execute(f'CREATE SCHEMA IF NOT EXISTS "{AUTH_SCHEMA}"')
+        c.execute("""CREATE TABLE IF NOT EXISTS jd_users(
+            id TEXT PRIMARY KEY, username TEXT UNIQUE NOT NULL, display_name TEXT NOT NULL,
+            role TEXT NOT NULL CHECK(role IN ('admin','learner')), password_hash TEXT NOT NULL,
+            schema_name TEXT NOT NULL UNIQUE, active INTEGER NOT NULL DEFAULT 1,
+            force_password_change INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)""")
+        c.execute("""CREATE TABLE IF NOT EXISTS jd_sessions(
+            id TEXT PRIMARY KEY, user_id TEXT NOT NULL, expires_at REAL NOT NULL,
+            revoked INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)""")
+        c.execute("""CREATE TABLE IF NOT EXISTS jd_login_throttle(
+            key_hash TEXT PRIMARY KEY, fail_count INTEGER NOT NULL DEFAULT 0,
+            window_start REAL NOT NULL, blocked_until REAL NOT NULL DEFAULT 0)""")
+        c.execute("CREATE TABLE IF NOT EXISTS jd_legacy_imports(user_id TEXT PRIMARY KEY, imported_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP, counts_json TEXT NOT NULL DEFAULT '{}')")
+        c.execute("CREATE TABLE IF NOT EXISTS jd_content_reports(id TEXT PRIMARY KEY, qid TEXT NOT NULL, kind TEXT NOT NULL, note TEXT NOT NULL DEFAULT '', status TEXT NOT NULL DEFAULT 'open', created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)")
+        c.execute("CREATE TABLE IF NOT EXISTS jd_data_requests(id TEXT PRIMARY KEY, user_id TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'open', created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)")
+        if USE_POSTGRES:
+            for table in ("jd_users", "jd_sessions", "jd_login_throttle", "jd_legacy_imports", "jd_content_reports", "jd_data_requests"):
+                c.execute(f'ALTER TABLE "{AUTH_SCHEMA}".{table} ENABLE ROW LEVEL SECURITY')
+                c.execute(f'REVOKE ALL ON TABLE "{AUTH_SCHEMA}".{table} FROM PUBLIC, anon, authenticated, service_role')
+    if CREATOR_USERNAME and CREATOR_PASSWORD:
+        if _safe_username(CREATOR_USERNAME) != CREATOR_USERNAME or len(CREATOR_USERNAME) < 3:
+            raise RuntimeError("CREATOR_USERNAME must be 3–40 lowercase letters/numbers, dot, underscore, or hyphen.")
+        if len(CREATOR_PASSWORD) < 16 or len(CREATOR_PASSWORD) > 256:
+            raise RuntimeError("CREATOR_PASSWORD must be 16 to 256 characters; store it as a Vercel secret.")
+        uid = uuid.uuid5(uuid.NAMESPACE_URL, "jamb-dominance-admin:" + CREATOR_USERNAME).hex
+        schema = _learner_schema(uid)
+        pw = _hash_password(CREATOR_PASSWORD)
+        with _auth_db() as c:
+            c.execute("""INSERT INTO jd_users(id,username,display_name,role,password_hash,schema_name,active,force_password_change)
+                     VALUES(?,?,?,'admin',?,?,1,0)
+                     ON CONFLICT(username) DO UPDATE SET display_name=excluded.display_name,role='admin',
+                     active=1""",
+                      (uid, CREATOR_USERNAME, "Creator / Admin", pw, schema))
+        _create_learner_store(schema)
+    with _auth_db() as c:
+        has_admin = c.execute("SELECT COUNT(*) n FROM jd_users WHERE role='admin' AND active=1").fetchone()["n"]
+    if not has_admin:
+        raise RuntimeError("No active creator/admin account. Set CREATOR_USERNAME and CREATOR_PASSWORD before deployment.")
+
+
+def _hash_password(password, salt=None):
+    salt = salt or secrets.token_bytes(16)
+    digest = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, 310000)
+    return "pbkdf2_sha256$310000$" + salt.hex() + "$" + digest.hex()
+
+
+def _verify_password(password, encoded):
+    try:
+        scheme, rounds, salt_hex, expected = encoded.split("$")
+        if scheme != "pbkdf2_sha256" or int(rounds) != 310000:
+            return False
+        actual = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), bytes.fromhex(salt_hex), int(rounds)).hex()
+        return hmac.compare_digest(actual, expected)
+    except Exception:
+        return False
+
+
+def _create_learner_store(schema):
+    if USE_POSTGRES:
+        if not _valid_schema_name(schema) or schema in ("public", AUTH_SCHEMA, LEGACY_SCHEMA):
+            raise RuntimeError("Refusing to initialize an invalid or shared schema")
+        import psycopg
+        from psycopg import sql
+        with psycopg.connect(DATABASE_URL, connect_timeout=10, sslmode="require", prepare_threshold=None) as c:
+            ident = sql.Identifier(schema)
+            c.execute(sql.SQL("CREATE SCHEMA IF NOT EXISTS {}").format(ident))
+            c.execute(sql.SQL("REVOKE ALL ON SCHEMA {} FROM PUBLIC, anon, authenticated, service_role").format(ident))
+    tok = CURRENT_SCHEMA.set(schema)
+    try:
+        init_db()
+    finally:
+        CURRENT_SCHEMA.reset(tok)
+
+
+def _issue_session(user_id):
+    sid = secrets.token_urlsafe(32)
+    digest = hashlib.sha256(sid.encode("utf-8")).hexdigest()
+    with _auth_db() as c:
+        c.execute("INSERT INTO jd_sessions(id,user_id,expires_at) VALUES(?,?,?)",
+                  (digest, user_id, time.time() + AUTH_SESSION_HOURS * 3600))
+    return sid
+
+
+def _current_user(request):
+    sid = request.cookies.get(AUTH_COOKIE)
+    if not sid or len(sid) > 120:
+        return None
+    digest = hashlib.sha256(sid.encode("utf-8")).hexdigest()
+    with _auth_db() as c:
+        row = c.execute("""SELECT u.id,u.username,u.display_name,u.role,u.schema_name,u.active,
+                          u.force_password_change,s.expires_at,s.revoked
+                          FROM jd_sessions s JOIN jd_users u ON u.id=s.user_id WHERE s.id=?""", (digest,)).fetchone()
+    if not row or not row["active"] or row["revoked"] or row["expires_at"] < time.time():
+        return None
+    return dict(row) | {"session_id": digest}
+
+
+@app.middleware("http")
+async def authenticate_and_scope(request: Request, call_next):
+    if not AUTH_ENABLED or not request.url.path.startswith("/api/") or request.url.path.startswith("/api/auth/"):
+        return await call_next(request)
+    user = _current_user(request)
+    if not user:
+        return JSONResponse({"error": "authentication_required"}, status_code=401)
+    request.state.user = user
+    if user.get("force_password_change"):
+        return JSONResponse({"error": "password_change_required"}, status_code=403)
+    if request.method in ("POST", "PUT", "PATCH", "DELETE"):
+        origin = request.headers.get("origin")
+        if origin:
+            from urllib.parse import urlparse
+            if urlparse(origin).netloc.lower() != request.url.netloc.lower():
+                return JSONResponse({"error": "origin_not_allowed"}, status_code=403)
+    token = CURRENT_SCHEMA.set(user["schema_name"])
+    try:
+        return await call_next(request)
+    finally:
+        CURRENT_SCHEMA.reset(token)
+
+
+def _require_admin(request):
+    user = getattr(request.state, "user", None)
+    if not user or user.get("role") != "admin":
+        return None
+    return user
+
+
+def _safe_username(value):
+    value = re.sub(r"[^a-z0-9_.-]", "", (value or "").strip().lower())
+    return value[:40]
+
+
+@app.post("/api/auth/login")
+def auth_login(body: dict, request: Request):
+    origin = request.headers.get("origin")
+    if origin:
+        from urllib.parse import urlparse
+        if urlparse(origin).netloc.lower() != request.url.netloc.lower():
+            return JSONResponse({"error": "origin_not_allowed"}, status_code=403)
+    username = _safe_username(body.get("username"))
+    password = str(body.get("password") or "")
+    if not username or not password or len(password) > 256:
+        return JSONResponse({"error": "Invalid username or password"}, status_code=401)
+    client_ip = request.client.host if request.client else "unknown"
+    throttle_key = hashlib.sha256((client_ip + "|" + username).encode("utf-8")).hexdigest()
+    now = time.time()
+    with _auth_db() as c:
+        throttle = c.execute("SELECT * FROM jd_login_throttle WHERE key_hash=?", (throttle_key,)).fetchone()
+        if throttle and throttle["blocked_until"] > now:
+            return JSONResponse({"error": "Too many sign-in attempts. Try again later."}, status_code=429)
+        user = c.execute("SELECT * FROM jd_users WHERE username=? AND active=1", (username,)).fetchone()
+    if not user or not _verify_password(password, user["password_hash"]):
+        with _auth_db() as c:
+            if not throttle or now-throttle["window_start"] > 900:
+                c.execute("INSERT INTO jd_login_throttle(key_hash,fail_count,window_start,blocked_until) VALUES(?,1,?,0) ON CONFLICT(key_hash) DO UPDATE SET fail_count=1,window_start=excluded.window_start,blocked_until=0", (throttle_key,now))
+            else:
+                count=throttle["fail_count"]+1
+                c.execute("UPDATE jd_login_throttle SET fail_count=?,blocked_until=? WHERE key_hash=?", (count,now+900 if count>=8 else 0,throttle_key))
+        time.sleep(0.2)
+        return JSONResponse({"error": "Invalid username or password"}, status_code=401)
+    with _auth_db() as c:
+        c.execute("DELETE FROM jd_login_throttle WHERE key_hash=?", (throttle_key,))
+    sid = _issue_session(user["id"])
+    out = JSONResponse({"ok": True, "user": {"username": user["username"], "display_name": user["display_name"], "role": user["role"], "force_password_change": bool(user["force_password_change"])}})
+    out.set_cookie(AUTH_COOKIE, sid, httponly=True, secure=bool(USE_POSTGRES), samesite="strict",
+                   max_age=AUTH_SESSION_HOURS * 3600, path="/")
+    return out
+
+
+@app.get("/api/auth/me")
+def auth_me(request: Request):
+    user = _current_user(request)
+    if not user:
+        return JSONResponse({"authenticated": False}, status_code=401)
+    return {"authenticated": True, "user": {"username": user["username"], "display_name": user["display_name"],
+            "role": user["role"], "force_password_change": bool(user["force_password_change"])}}
+
+
+@app.post("/api/auth/logout")
+def auth_logout(request: Request):
+    sid = request.cookies.get(AUTH_COOKIE)
+    if sid:
+        with _auth_db() as c:
+            c.execute("UPDATE jd_sessions SET revoked=1 WHERE id=?", (hashlib.sha256(sid.encode("utf-8")).hexdigest(),))
+    out = JSONResponse({"ok": True})
+    out.delete_cookie(AUTH_COOKIE, path="/")
+    return out
+
+
+@app.post("/api/auth/password")
+def auth_change_password(request: Request, body: dict):
+    user = _current_user(request)
+    if not user:
+        return JSONResponse({"error": "authentication_required"}, status_code=401)
+    new_password = str(body.get("new_password") or "")
+    if len(new_password) < 12 or len(new_password) > 256:
+        return JSONResponse({"error": "Use a password at least 12 characters long."}, status_code=400)
+    with _auth_db() as c:
+        c.execute("UPDATE jd_users SET password_hash=?,force_password_change=0 WHERE id=?",
+                  (_hash_password(new_password), user["id"]))
+        c.execute("UPDATE jd_sessions SET revoked=1 WHERE user_id=? AND id<>?", (user["id"], user["session_id"]))
+    return {"ok": True}
+
+
+@app.get("/api/admin/summary")
+def admin_summary(request: Request):
+    if not _require_admin(request):
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    with _auth_db() as c:
+        learners = [dict(r) for r in c.execute("SELECT schema_name FROM jd_users WHERE role='learner' AND active=1")]
+        sessions = c.execute("SELECT COUNT(*) n FROM jd_sessions WHERE revoked=0 AND expires_at>?", (time.time(),)).fetchone()["n"]
+    attempts = 0
+    for u in learners:
+        tok=CURRENT_SCHEMA.set(u["schema_name"])
+        try:
+            with db() as c: attempts += c.execute("SELECT COUNT(*) n FROM attempts").fetchone()["n"]
+        except Exception: pass
+        finally: CURRENT_SCHEMA.reset(tok)
+    legacy=0
+    if USE_POSTGRES:
+        tok=CURRENT_SCHEMA.set(LEGACY_SCHEMA)
+        try:
+            with db() as c: legacy=c.execute("SELECT COUNT(*) n FROM attempts").fetchone()["n"]
+        except Exception: pass
+        finally: CURRENT_SCHEMA.reset(tok)
+    elif DB_PATH.exists():
+        try:
+            con=sqlite3.connect(DB_PATH); legacy=con.execute("SELECT COUNT(*) FROM attempts").fetchone()[0];con.close()
+        except Exception: pass
+    return {"learners":len(learners),"attempts":attempts,"sessions":sessions,"legacy_attempts":legacy}
+
+
+@app.get("/api/admin/learners")
+def admin_learners(request: Request):
+    admin = _require_admin(request)
+    if not admin:
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    with _auth_db() as c:
+        users = [dict(r) for r in c.execute("SELECT id,username,display_name,active,created_at,schema_name FROM jd_users WHERE role='learner' ORDER BY created_at DESC")]
+        imported = {r["user_id"] for r in c.execute("SELECT user_id FROM jd_legacy_imports")}
+    result = []
+    for u in users:
+        tok = CURRENT_SCHEMA.set(u["schema_name"])
+        try:
+            with db() as c:
+                n = c.execute("SELECT COUNT(*) n FROM attempts").fetchone()["n"]
+                correct = c.execute("SELECT COALESCE(SUM(correct),0) n FROM attempts").fetchone()["n"]
+            result.append({"id": u["id"], "username": u["username"], "display_name": u["display_name"],
+                           "active": bool(u["active"]), "created_at": str(u["created_at"]), "attempts": n,
+                           "accuracy": round(correct/n, 3) if n else None, "legacy_imported": u["id"] in imported})
+        except Exception:
+            result.append({"id": u["id"], "username": u["username"], "display_name": u["display_name"],
+                           "active": bool(u["active"]), "created_at": str(u["created_at"]), "attempts": 0, "accuracy": None, "legacy_imported": u["id"] in imported})
+        finally:
+            CURRENT_SCHEMA.reset(tok)
+    return {"learners": result}
+
+
+@app.post("/api/admin/learners")
+def admin_create_learner(request: Request, body: dict):
+    admin = _require_admin(request)
+    if not admin:
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    username = _safe_username(body.get("username"))
+    display = str(body.get("display_name") or username).strip()[:80]
+    password = str(body.get("temporary_password") or "")
+    if len(username) < 3 or len(password) < 16 or len(password) > 256:
+        return JSONResponse({"error": "Username must be 3+ characters; temporary password must be 16+ characters."}, status_code=400)
+    uid = uuid.uuid4().hex
+    schema = _learner_schema(uid)
+    try:
+        with _auth_db() as c:
+            if c.execute("SELECT 1 FROM jd_users WHERE username=?", (username,)).fetchone():
+                return JSONResponse({"error": "That username is already in use."}, status_code=409)
+        _create_learner_store(schema)
+        with _auth_db() as c:
+            c.execute("INSERT INTO jd_users(id,username,display_name,role,password_hash,schema_name,active,force_password_change) VALUES(?,?,?,'learner',?,?,1,1)",
+                      (uid, username, display, _hash_password(password), schema))
+    except Exception:
+        return JSONResponse({"error": "Could not create learner; check database health and username."}, status_code=409)
+    return {"ok": True, "learner": {"id": uid, "username": username, "display_name": display},
+            "note": "Give the temporary password to the learner securely; it is not shown again."}
+
+
+@app.post("/api/admin/learners/{learner_id}/import-legacy")
+def admin_import_legacy(learner_id: str, request: Request, body: dict):
+    if not _require_admin(request):
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    if DB_NAMESPACE:
+        return JSONResponse({"error": "Legacy-data import is disabled in a namespaced preview."}, status_code=403)
+    if body.get("confirm_owner") is not True:
+        return JSONResponse({"error": "Explicit ownership confirmation is required."}, status_code=400)
+    with _auth_db() as c:
+        learner = c.execute("SELECT id,schema_name FROM jd_users WHERE id=? AND role='learner'", (learner_id,)).fetchone()
+        existing = c.execute("SELECT user_id FROM jd_legacy_imports WHERE user_id=?", (learner_id,)).fetchone()
+    if not learner:
+        return JSONResponse({"error": "Learner not found."}, status_code=404)
+    if existing:
+        return JSONResponse({"error": "Legacy records were already imported for this learner."}, status_code=409)
+    specs = {
+        "attempts": ("qid,subject,topic,correct,chosen,time_ms,ts", "INSERT INTO attempts(qid,subject,topic,correct,chosen,time_ms,ts) VALUES(?,?,?,?,?,?,?)"),
+        "flags": ("qid,flag,kind,note,ts", "INSERT OR REPLACE INTO flags(qid,flag,kind,note,ts) VALUES(?,?,?,?,?)"),
+        "srs": ("qid,ease,interval,due,reps,ts", "INSERT OR REPLACE INTO srs(qid,ease,interval,due,reps,ts) VALUES(?,?,?,?,?,?)"),
+        "mock_results": ("score,correct,total,minutes_used,detail,ts", "INSERT INTO mock_results(score,correct,total,minutes_used,detail,ts) VALUES(?,?,?,?,?,?)"),
+        "study_log": ("subject,topic,minutes,ts", "INSERT INTO study_log(subject,topic,minutes,ts) VALUES(?,?,?,?)"),
+        "mistake_causes": ("qid,cause,ts", "INSERT INTO mistake_causes(qid,cause,ts) VALUES(?,?,?)"),
+    }
+    source_token = CURRENT_SCHEMA.set(LEGACY_SCHEMA)
+    data = {}
+    try:
+        for table, (cols, _) in specs.items():
+            try:
+                with db() as c:
+                    data[table] = [tuple(r[k] for k in cols.split(",")) for r in c.execute(f"SELECT {cols} FROM {table}")]
+            except Exception:
+                data[table] = []
+    finally:
+        CURRENT_SCHEMA.reset(source_token)
+    dest_token = CURRENT_SCHEMA.set(learner["schema_name"])
+    counts = {}
+    try:
+        with db() as c:
+            for table, (_, query) in specs.items():
+                counts[table] = 0
+                for row in data[table]:
+                    c.execute(query, row)
+                    counts[table] += 1
+    except Exception:
+        return JSONResponse({"error": "Import failed; no source records were deleted."}, status_code=500)
+    finally:
+        CURRENT_SCHEMA.reset(dest_token)
+    with _auth_db() as c:
+        c.execute("INSERT INTO jd_legacy_imports(user_id,counts_json) VALUES(?,?)", (learner_id, json.dumps(counts)))
+    return {"ok": True, "copied": counts, "source_preserved": True}
+
+
+@app.post("/api/admin/learners/{learner_id}/reset-password")
+def admin_reset_password(learner_id: str, request: Request, body: dict):
+    if not _require_admin(request):
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    password = str(body.get("temporary_password") or "")
+    if len(password) < 16 or len(password) > 256:
+        return JSONResponse({"error": "Temporary password must be 16+ characters."}, status_code=400)
+    with _auth_db() as c:
+        cur = c.execute("UPDATE jd_users SET password_hash=?,force_password_change=1 WHERE id=? AND role='learner'",
+                        (_hash_password(password), learner_id))
+        if cur.rowcount == 0:
+            return JSONResponse({"error": "Learner not found."}, status_code=404)
+        c.execute("UPDATE jd_sessions SET revoked=1 WHERE user_id=?", (learner_id,))
+    return {"ok": True, "message": "Password reset; learner must change it at next sign-in."}
+
+
+@app.post("/api/admin/learners/{learner_id}/disable")
+def admin_disable_learner(learner_id: str, request: Request):
+    if not _require_admin(request):
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    with _auth_db() as c:
+        c.execute("UPDATE jd_users SET active=0 WHERE id=? AND role='learner'", (learner_id,))
+        c.execute("UPDATE jd_sessions SET revoked=1 WHERE user_id=?", (learner_id,))
+    return {"ok": True}
+
+
+_AUTH_INIT = False
+if AUTH_ENABLED:
+    try:
+        _auth_init()
+        _AUTH_INIT = True
+    except Exception:
+        # Do not silently serve private data without a working auth store.
+        raise
 
 BY_QID = {e["qid"]: e for e in BANK if e.get("qid")}
 for _e in BANK:
@@ -1178,11 +1680,17 @@ def hunter():
 
 
 @app.post("/api/flag")
-def flag(body: dict):
-    qid = body.get("qid", "")
+def flag(body: dict, request: Request):
+    qid = str(body.get("qid", ""))[:80]
     on = bool(body.get("flag", True))
-    kind = body.get("kind", "redrill")
-    note = (body.get("note") or "")[:500]
+    kind = str(body.get("kind", "redrill"))[:30]
+    note = str(body.get("note") or "")[:500]
+    if kind == "dispute" and on:
+        if qid not in BY_QID:
+            return JSONResponse({"error": "Unknown question."}, status_code=404)
+        rid = uuid.uuid4().hex
+        with _auth_db() as ac:
+            ac.execute("INSERT INTO jd_content_reports(id,qid,kind,note) VALUES(?,?,?,?)", (rid,qid,kind,note))
     with db() as c:
         if on:
             c.execute("INSERT OR REPLACE INTO flags(qid,flag,kind,note) VALUES(?,?,?,?)",
@@ -1190,6 +1698,98 @@ def flag(body: dict):
         else:
             c.execute("DELETE FROM flags WHERE qid=?", (qid,))
     return {"qid": qid, "flag": on, "kind": kind}
+
+
+@app.get("/api/admin/reports")
+def admin_reports(request: Request):
+    if not _require_admin(request):
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    with _auth_db() as c:
+        rows = [dict(r) for r in c.execute("SELECT id,qid,kind,note,status,created_at FROM jd_content_reports ORDER BY created_at DESC LIMIT 500")]
+    for r in rows:
+        r["question"] = q_public(BY_QID[r["qid"]]) if r["qid"] in BY_QID else None
+    return {"reports": rows}
+
+
+@app.post("/api/admin/reports/{report_id}/resolve")
+def admin_resolve_report(report_id: str, request: Request):
+    if not _require_admin(request):
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    with _auth_db() as c:
+        cur = c.execute("UPDATE jd_content_reports SET status='reviewed' WHERE id=?", (report_id,))
+    if not cur.rowcount:
+        return JSONResponse({"error": "Report not found."}, status_code=404)
+    return {"ok": True}
+
+
+@app.get("/api/admin/data-requests")
+def admin_data_requests(request: Request):
+    if not _require_admin(request):
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    with _auth_db() as c:
+        rows = [dict(r) for r in c.execute("SELECT r.id,r.status,r.created_at,u.username,u.display_name FROM jd_data_requests r JOIN jd_users u ON u.id=r.user_id ORDER BY r.created_at DESC")]
+    return {"requests": rows}
+
+
+@app.post("/api/admin/data-requests/{request_id}/fulfill")
+def admin_fulfill_data_request(request_id: str, request: Request):
+    if not _require_admin(request):
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    with _auth_db() as c:
+        req = c.execute("SELECT user_id FROM jd_data_requests WHERE id=? AND status='open'", (request_id,)).fetchone()
+        if not req:
+            return JSONResponse({"error": "Open request not found."}, status_code=404)
+        user = c.execute("SELECT schema_name FROM jd_users WHERE id=? AND role='learner'", (req["user_id"],)).fetchone()
+        if not user:
+            return JSONResponse({"error": "Learner not found."}, status_code=404)
+        schema = user["schema_name"]
+        if not _valid_schema_name(schema) or schema in ("public", AUTH_SCHEMA, LEGACY_SCHEMA):
+            return JSONResponse({"error": "Unsafe learner data scope; removal refused."}, status_code=500)
+    try:
+        if USE_POSTGRES:
+            import psycopg
+            from psycopg import sql
+            with psycopg.connect(DATABASE_URL, connect_timeout=10, sslmode="require", prepare_threshold=None) as c:
+                c.execute(sql.SQL("DROP SCHEMA {} CASCADE").format(sql.Identifier(schema)))
+        else:
+            uid = schema.removeprefix(f"jd_{DB_NAMESPACE}_learner_" if DB_NAMESPACE else "learner_")
+            if not re.fullmatch(r"[a-f0-9]{32}", uid):
+                raise RuntimeError("Invalid learner data identifier")
+            path = ROOT / "data" / "learners" / f"{uid}.sqlite3"
+            if path.exists(): path.unlink()
+        with _auth_db() as c:
+            c.execute("DELETE FROM jd_sessions WHERE user_id=?", (req["user_id"],))
+            c.execute("DELETE FROM jd_legacy_imports WHERE user_id=?", (req["user_id"],))
+            c.execute("DELETE FROM jd_users WHERE id=? AND role='learner'", (req["user_id"],))
+            c.execute("UPDATE jd_data_requests SET status='fulfilled' WHERE id=?", (request_id,))
+    except Exception:
+        return JSONResponse({"error": "Removal failed; request remains available for retry. Check database health."}, status_code=500)
+    return {"ok": True, "removed": True}
+
+
+@app.get("/api/admin/health")
+def admin_health(request: Request):
+    if not _require_admin(request):
+        return JSONResponse({"error": "forbidden"}, status_code=403)
+    checks = {"auth_store": False, "learner_store": False, "question_bank": bool(BANK)}
+    try:
+        with _auth_db() as c: c.execute("SELECT 1")
+        checks["auth_store"] = True
+        with db() as c: c.execute("SELECT 1")
+        checks["learner_store"] = True
+    except Exception:
+        pass
+    return {"status": "ok" if all(checks.values()) else "degraded", "checks": checks, "checked_at": datetime.now(timezone.utc).isoformat()}
+
+
+@app.post("/api/data-removal-request")
+def data_removal_request(request: Request):
+    user = _current_user(request)
+    if not user or user.get("role") != "learner":
+        return JSONResponse({"error": "learner_authentication_required"}, status_code=401)
+    with _auth_db() as c:
+        c.execute("INSERT INTO jd_data_requests(id,user_id) VALUES(?,?)", (uuid.uuid4().hex,user["id"]))
+    return {"ok": True, "message": "Request sent to the creator for review. Your account and progress remain until the request is completed."}
 
 
 @app.get("/api/progress")
@@ -1250,5 +1850,59 @@ def progress_import(body: dict):
 
 
 @app.get("/", response_class=HTMLResponse)
-def home():
+def home(request: Request):
+    user = _current_user(request)
+    if user and user.get("force_password_change"):
+        return RedirectResponse("/change-password", status_code=303)
     return HTML_PATH.read_text()
+
+
+@app.get("/login", response_class=HTMLResponse)
+def login_page():
+    return HTMLResponse(_login_html())
+
+
+@app.get("/change-password", response_class=HTMLResponse)
+def change_password_page(request: Request):
+    user = _current_user(request)
+    if not user:
+        return RedirectResponse("/login", status_code=303)
+    return HTMLResponse(_change_password_html())
+
+
+@app.get("/admin", response_class=HTMLResponse)
+def admin_page(request: Request):
+    user = _current_user(request)
+    if not user:
+        return RedirectResponse("/login", status_code=303)
+    if user.get("force_password_change"):
+        return RedirectResponse("/change-password", status_code=303)
+    if user["role"] != "admin":
+        return HTMLResponse("<h1>Not authorized</h1><p><a href='/'>Return to learning app</a></p>", status_code=403)
+    return HTMLResponse(_admin_html())
+
+
+def _login_html():
+    return '''<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1"><meta charset="utf-8"><title>Sign in · JAMB Dominance</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f4f5fb;color:#18223b;font:16px system-ui}main{width:min(92vw,420px);padding:28px;background:white;border-radius:22px;box-shadow:0 18px 60px #101a3322}h1{margin:0 0 8px}p{color:#606b7d;line-height:1.5}label{display:block;font-weight:700;margin:16px 0 6px}input{box-sizing:border-box;width:100%;padding:14px;border:1px solid #ccd2df;border-radius:12px;font-size:16px}button{margin-top:20px;width:100%;padding:14px;border:0;border-radius:12px;background:#6554e8;color:white;font-weight:800;font-size:16px}#msg{color:#b42318;min-height:1.4em}.hint{font-size:13px}</style>
+<main><h1>JAMB Dominance</h1><p>Sign in to open your personal study progress.</p><form id="f"><label for="u">Username</label><input id="u" autocomplete="username" required maxlength="40"><label for="p">Password</label><input id="p" type="password" autocomplete="current-password" required><button>Sign in</button></form><p id="msg" role="status"></p><p class="hint">Your study data is private to your account. Ask the app creator for an invite if you do not have a login.</p></main>
+<script>document.getElementById('f').onsubmit=async e=>{e.preventDefault();const m=document.getElementById('msg');m.textContent='Signing in…';try{const r=await fetch('/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:document.getElementById('u').value,password:document.getElementById('p').value})});const d=await r.json();if(!r.ok)throw Error(d.error||'Sign-in failed');location.href=d.user.force_password_change?'/change-password':(d.user.role==='admin'?'/admin':'/');}catch(x){m.textContent=x.message;}};</script></html>'''
+
+
+def _change_password_html():
+    return '''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Change password · JAMB Dominance</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f4f5fb;color:#18223b;font:16px system-ui}main{width:min(92vw,440px);padding:28px;background:#fff;border-radius:20px;box-shadow:0 16px 50px #101a3322}input,button{box-sizing:border-box;width:100%;padding:14px;margin:8px 0;border-radius:11px;font-size:16px}input{border:1px solid #ccd2df}button{border:0;background:#6554e8;color:white;font-weight:800}#msg{min-height:1.4em;color:#a22}</style><main><h1>Set a new password</h1><p>Your temporary password must be replaced before using the study app.</p><form id="f"><input id="p1" type="password" minlength="12" autocomplete="new-password" placeholder="New password (12+ characters)" required><input id="p2" type="password" minlength="12" autocomplete="new-password" placeholder="Repeat new password" required><button>Save password</button></form><p id="msg"></p></main><script>document.getElementById('f').onsubmit=async e=>{e.preventDefault();const a=p1.value,b=p2.value,m=document.getElementById('msg');if(a!==b){m.textContent='Passwords do not match.';return}try{const r=await fetch('/api/auth/password',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({new_password:a})});const d=await r.json();if(!r.ok)throw Error(d.error||'Could not update password');location.href='/'}catch(x){m.textContent=x.message}};</script></html>'''
+
+
+def _admin_html():
+    return '''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Creator dashboard · JAMB Dominance</title>
+<style>body{margin:0;background:#f4f5fb;color:#18223b;font:15px system-ui}main{max-width:980px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center;gap:12px}h1{margin:0}section{background:white;border:1px solid #e0e4ee;border-radius:18px;padding:20px;margin:16px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}.metric{background:#f5f4ff;padding:16px;border-radius:12px}.metric b{display:block;font-size:25px}input{padding:12px;border:1px solid #ccd2df;border-radius:10px;font-size:16px;margin:5px 5px 5px 0}button,.btn{padding:11px 15px;border:0;border-radius:10px;background:#6554e8;color:white;font-weight:700;cursor:pointer}button.secondary{background:#e9e8ff;color:#4537bb}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px;border-bottom:1px solid #e8eaf0}small{color:#5d687a}.warn{background:#fff8e6;padding:14px;border-radius:12px;line-height:1.5}#msg{color:#126b4e;min-height:1.5em}@media(max-width:600px){main{padding:14px}table{font-size:13px}}</style>
+<main><header><div><h1>Creator dashboard</h1><small>Invite learners · aggregate study health · no access to question-by-question histories</small></div><div><a class="btn" href="/change-password">Change password</a> <button class="secondary" onclick="logout()">Sign out</button></div></header>
+<section class="warn"><b>Legacy shared records are preserved.</b> Existing shared progress has not been assigned to any learner. New learner accounts start isolated; do not delete legacy records until you decide whether to keep or import them.</section>
+<section><h2>Overview</h2><div id="summary" class="grid">Loading…</div></section>
+<section><h2>Create a learner account</h2><p><small>Use a temporary password of at least 16 characters and send it privately. The learner will be asked to change it after first sign-in.</small></p><form id="create"><input id="un" placeholder="Username" minlength="3" required><input id="dn" placeholder="Display name"><input id="pw" placeholder="Temporary password (16+ chars)" minlength="16" required><button>Create learner</button></form><p id="msg"></p></section>
+<section><h2>Learners</h2><div id="learners">Loading…</div></section>
+<section><h2>Question reports · content review</h2><p><small>Reports omit learner identity and progress history.</small></p><div id="reports">Loading…</div></section>
+<section><h2>App health</h2><div id="health">Checking…</div></section>
+<section><h2>Data-removal requests</h2><p><small>Review and contact the learner before removing their account and progress.</small></p><div id="removalRequests">Loading…</div></section></main>
+<script>async function req(path,opts={}){const r=await fetch(path,{...opts,headers:{'Content-Type':'application/json',...(opts.headers||{})}});if(r.status===401){location.href='/login';throw Error('Session expired')}const d=await r.json();if(!r.ok)throw Error(d.error||'Request failed');return d}async function render(){const d=await req('/api/admin/summary');document.getElementById('summary').innerHTML=`<div class="metric"><b>${d.learners}</b>Learners</div><div class="metric"><b>${d.attempts}</b>Saved attempts</div><div class="metric"><b>${d.sessions}</b>Active sessions</div><div class="metric"><b>${d.legacy_attempts}</b>Legacy shared attempts (unassigned)</div>`;const l=await req('/api/admin/learners');document.getElementById('learners').innerHTML=l.learners.length?`<table><thead><tr><th>Name</th><th>Username</th><th>Attempts</th><th>Accuracy</th><th>Status</th><th></th></tr></thead><tbody>${l.learners.map(x=>`<tr><td>${esc(x.display_name)}</td><td>${esc(x.username)}</td><td>${x.attempts}</td><td>${x.accuracy==null?'—':Math.round(x.accuracy*100)+'%'}</td><td>${x.active?'Active':'Disabled'}</td><td>${(d.legacy_attempts>0&&!x.legacy_imported)?`<button class="secondary" onclick="claimLegacy('${x.id}')">Import shared data</button> `:''}<button class="secondary" onclick="resetPassword('${x.id}')">Reset password</button> ${x.active?`<button class="secondary" onclick="disableUser('${x.id}')">Disable</button>`:''}</td></tr>`).join('')}</tbody></table>`:'No learner accounts yet.'}function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}document.getElementById('create').onsubmit=async e=>{e.preventDefault();const m=document.getElementById('msg');try{await req('/api/admin/learners',{method:'POST',body:JSON.stringify({username:document.getElementById('un').value,display_name:document.getElementById('dn').value,temporary_password:document.getElementById('pw').value})});m.textContent='Created. Securely share the temporary password; it will not be shown again.';e.target.reset();render()}catch(x){m.textContent=x.message}};async function claimLegacy(id){if(!confirm('This copies ALL legacy shared progress into this learner account. It will not delete the source. Only continue if you confirm those old answers belong to this learner; shared data may contain other people’s work.'))return;try{const d=await req('/api/admin/learners/'+id+'/import-legacy',{method:'POST',body:JSON.stringify({confirm_owner:true})});alert('Copied records: '+JSON.stringify(d.copied));render()}catch(e){alert(e.message)}}async function resetPassword(id){const p=prompt('Enter a new temporary password of at least 16 characters. Share it privately.');if(!p)return;try{await req('/api/admin/learners/'+id+'/reset-password',{method:'POST',body:JSON.stringify({temporary_password:p})});alert('Password reset. The learner must change it after sign-in.')}catch(e){alert(e.message)}}async function disableUser(id){if(!confirm('Disable this learner’s sign-in? Existing data will be retained.'))return;await req('/api/admin/learners/'+id+'/disable',{method:'POST'});render()}async function logout(){await fetch('/api/auth/logout',{method:'POST'});location.href='/login'}async function renderExtra(){try{const x=await req('/api/admin/reports');document.getElementById('reports').innerHTML=x.reports.length?x.reports.map(r=>`<article style="padding:12px;border-bottom:1px solid #ddd"><b>${esc(r.qid)} · ${esc(r.kind)} · ${esc(r.status)}</b><p>${esc(r.note)}</p>${r.question?`<p>${esc(r.question.question||'Question available')}</p>`:'<p>Question unavailable</p>'}${r.status==='open'?`<button onclick="resolveReport('${r.id}')">Mark reviewed</button>`:''}</article>`).join(''):'No reports.';const h=await req('/api/admin/health');document.getElementById('health').textContent=JSON.stringify(h);const d=await req('/api/admin/data-requests');document.getElementById('removalRequests').innerHTML=d.requests.length?d.requests.map(r=>`<p>${esc(r.display_name)} (${esc(r.username)}) · ${esc(r.status)} · ${esc(r.created_at)} ${r.status==='open'?`<button onclick=\"fulfillRemoval('${r.id}')\">Permanently remove account and progress</button>`:''}</p>`).join(''):'No requests.'}catch(e){document.getElementById('reports').textContent=e.message}}async function fulfillRemoval(id){if(!confirm('Permanently delete this learner account and all progress in its isolated store? This cannot be undone.'))return;await req('/api/admin/data-requests/'+id+'/fulfill',{method:'POST'});renderExtra();render()}async function resolveReport(id){await req('/api/admin/reports/'+id+'/resolve',{method:'POST'});renderExtra()}render().catch(e=>document.getElementById('learners').textContent=e.message);renderExtra();</script></html>'''
